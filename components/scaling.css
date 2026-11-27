@@ -1,0 +1,15 @@
+/* Scaling laws: the trend colours, the scorecard's verdicts and the chart tooltip. */
+.scaling{display:flex;flex-direction:column;gap:12px;--sc-point:#5aa6a0;--sc-lead:#d6457f;--sc-fit:var(--chart-line);--sc-epoch:var(--chart-alt);--sc-proj:var(--chart-level)}
+.scaling .lede-text{font-size:13px;line-height:1.5;color:var(--ink-2);max-width:980px}
+.sc-verdict{font-size:11px;font-weight:700;padding:0 6px;border:1px solid var(--line);white-space:nowrap}
+.sc-verdict.in-line{color:var(--pos);background:var(--ok-bg);border-color:var(--ok-line)}
+.sc-verdict.faster{color:var(--link);border-color:var(--link)}
+.sc-verdict.slower{color:var(--warn);background:var(--warn-bg);border-color:var(--warn-line)}
+.sc-group th{background:var(--head);font-size:12px;text-transform:uppercase;letter-spacing:.02em}
+.sc-tip{border:1px solid var(--rule);background:var(--bg);color:var(--ink);font-size:11px;padding:3px 6px;max-width:280px}
+.sc-facts{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:12px}
+.sc-facts b{font-weight:700}
+.sc-list{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px;font-size:13px;line-height:1.45}
+.scaling .tbl td.wrap{white-space:normal;min-width:240px}
+.chart-key i.dot{width:8px;height:8px;border-radius:50%}
+.chart-key i.ring{width:8px;height:8px;border-radius:50%;background:none;border:1.5px solid}

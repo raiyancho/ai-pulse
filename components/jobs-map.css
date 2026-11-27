@@ -1,0 +1,19 @@
+/* Where the jobs are (Employment): supersector blocks, each split into its sub-sector tiles, positioned from the treemap
+   layout. The block outlines sit on top (ignoring the mouse) so every block reads as one piece. */
+.jobs-map{position:relative;width:100%;overflow:hidden;background:var(--bg)}
+.jobs-tile,.jobs-head{all:unset;box-sizing:border-box;position:absolute;overflow:hidden;cursor:pointer;color:var(--ink);font-size:11px;line-height:1.25}
+.jobs-tile{display:flex;flex-direction:column;gap:1px;padding:3px 4px;border:1px solid var(--bg)}
+.jobs-tile:hover,.jobs-head:hover{filter:brightness(.93)}
+.jobs-tile:focus-visible,.jobs-head:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
+.jobs-tile.ai{outline:1.5px dashed var(--ink-2);outline-offset:-4px}
+.jobs-tile.picked .jobs-name{text-decoration:underline}
+.jobs-name{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.jobs-val{color:var(--ink-2);font-variant-numeric:tabular-nums;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.jobs-head{display:flex;align-items:center;gap:6px;padding:0 5px;white-space:nowrap;border-bottom:1px solid var(--bg)}
+.jobs-head strong{overflow:hidden;text-overflow:ellipsis}
+.jobs-head span{color:var(--ink-2);font-variant-numeric:tabular-nums}
+.jobs-block{position:absolute;box-sizing:border-box;border:2px solid var(--bg);pointer-events:none}
+.jobs-legend{display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin-top:6px;font-size:11px;font-variant-numeric:tabular-nums}
+.jobs-legend i{display:inline-block;width:18px;height:10px;border:1px solid var(--line)}
+.jobs-legend .muted{margin-left:6px}
+.jobs-legend-ai{margin-left:10px;padding:0 4px;outline:1.5px dashed var(--ink-2);outline-offset:-1px}

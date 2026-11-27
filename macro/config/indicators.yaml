@@ -1,0 +1,1387 @@
+# =============================================================================
+# Indicator registry: the single source of truth for data series, derived
+# indicators, heatmap layout and the generated docs/data_dictionary.md.
+#
+#   providers:   upstream data providers (endpoint, credentials, terms)
+#   series:      raw upstream series stored in the database (one CSV each)
+#   yahoo:       Yahoo Finance tickers (expanded into series automatically)
+#   baskets:     equal-weight baskets built from Yahoo series
+#   indicators:  heatmap rows, in display order, grouped by section
+#
+# Prediction-market rows are configured separately in config/markets.yaml.
+#
+# Classification:  EXACT_OR_CLOSE | PROXY | UNAVAILABLE
+# Color direction: up_good | down_good | neutral
+# Color scale:     history (trailing p10/p50/p90) | window (displayed columns) | fixed [lo, mid, hi]
+# =============================================================================
+
+sections:
+  - Equities
+  - Artificial Intelligence
+  - Energy & Geopolitics
+  - Rates & Credit
+  - Macro & Liquidity
+  - Politics & Prediction Markets
+
+providers:
+  fred:
+    name: Federal Reserve Bank of St. Louis - FRED
+    endpoint: "https://api.stlouisfed.org/fred/series/observations (with FRED_API_KEY) or https://fred.stlouisfed.org/graph/fredgraph.csv?id=<ID> (keyless)"
+    credentials: "Optional free FRED_API_KEY; keyless CSV download used otherwise"
+    terms: "FRED terms of use; some series (ICE BofA indices) are copyrighted by the original source, available on FRED for a rolling ~3-year window, and must not be redistributed publicly."
+  eia:
+    name: U.S. Energy Information Administration
+    endpoint: "https://api.eia.gov/v2/seriesid/<V1 ID> (with EIA_API_KEY) or https://www.eia.gov/dnav/<pet|ng>/hist_xls/<ID><freq>.xls (keyless)"
+    credentials: "Optional free EIA_API_KEY; official history spreadsheets used otherwise"
+    terms: "U.S. government public-domain data; EIA asks for attribution."
+  yahoo:
+    name: Yahoo Finance via yfinance
+    endpoint: "query1/query2.finance.yahoo.com chart API (unofficial, via the yfinance library)"
+    credentials: none
+    terms: "Unofficial interface intended for personal/research use under Yahoo's terms; data must not be redistributed. Availability can change without notice."
+  spy_holdings:
+    name: State Street Global Advisors - SPY daily holdings
+    endpoint: "https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spy.xlsx"
+    credentials: none
+    terms: "Publicly posted fund holdings file; used only to identify the S&P 500 constituent universe."
+  nyfed:
+    name: Federal Reserve Bank of New York - Markets Data API
+    endpoint: "https://markets.newyorkfed.org/api/rates/{secured/sofr|unsecured/effr}/search.json"
+    credentials: none
+    terms: "Public reference-rate data; NY Fed terms of use apply (attribution)."
+  nyfed_acm:
+    name: Federal Reserve Bank of New York - ACM Treasury term premia
+    endpoint: "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls"
+    credentials: none
+    terms: "Research data published by the NY Fed (Adrian, Crump & Moench model). Model estimates are revised as the model is re-estimated."
+  clevfed:
+    name: Federal Reserve Bank of Cleveland - Inflation Nowcasting
+    endpoint: "https://www.clevelandfed.org/-/media/files/webcharts/inflationnowcasting/nowcast_year.json"
+    credentials: none
+    terms: "Public data file behind the Cleveland Fed's nowcasting chart (not a versioned API; format may change)."
+  vast:
+    name: Vast.ai GPU marketplace (public offer search)
+    endpoint: "https://console.vast.ai/api/v0/bundles/?q=<json filter>"
+    credentials: none
+    terms: "Public marketplace listing; values are advertised asking prices at retrieval time, not transaction prices."
+  ornn:
+    name: Ornn Data public indices (OCPI GPU rental, OTPI token price)
+    endpoint: "https://data.ornn.com/api/public-index/gpu/<GPU>/index-history and /api/public-index/otpi?lab=<lab>"
+    credentials: none (free Index tier, no account)
+    terms: "Free tier: trailing 3 months daily, internal/personal use. Redistribution or publishing requires an Ornn commercial license with attribution - keep outputs private."
+  sec:
+    name: U.S. SEC EDGAR XBRL frames API
+    endpoint: "https://data.sec.gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY<YYYY>Q<q>.json"
+    credentials: "none; SEC asks automated clients to identify themselves (optional SEC_CONTACT_EMAIL in .env)"
+    terms: "U.S. government public data; SEC fair-access policy (max 10 requests/second, declared User-Agent)."
+  openrouter:
+    name: OpenRouter public model catalogue
+    endpoint: "https://openrouter.ai/api/v1/models"
+    credentials: none
+    terms: "Public catalogue of list prices per token as shown by OpenRouter at retrieval time."
+  kalshi:
+    name: Kalshi public market data API
+    endpoint: "https://api.elections.kalshi.com/trade-api/v2/markets/<ticker> and /series/<series>/markets/<ticker>/candlesticks"
+    credentials: none (public market data)
+    terms: "Kalshi API terms; market data for personal use."
+  polymarket:
+    name: Polymarket Gamma + CLOB public APIs
+    endpoint: "https://gamma-api.polymarket.com/markets/<id> and https://clob.polymarket.com/prices-history"
+    credentials: none
+    terms: "Polymarket API terms; read-only public market data."
+  polymarket_compute:
+    name: Polymarket compute markets (GPU rental price ladders, Gamma public API)
+    endpoint: "https://gamma-api.polymarket.com/events?series_slug=<chip>-average-rental-price&closed=false"
+    credentials: none
+    terms: "Polymarket API terms; read-only public market data. The contracts settle on Ornn's OCPI indices (see ornn)."
+  computed:
+    name: Computed in this project from the inputs listed
+    endpoint: "n/a"
+    credentials: none
+    terms: "Derived values; inherit the terms of their inputs."
+
+# --------------------------------------------------------------------------
+# Raw series (non-Yahoo). release_lag_days = typical delay between the
+# observation date and public availability; used so a dashboard column never
+# shows a statistic before it was actually published.
+# --------------------------------------------------------------------------
+series:
+  # ---- FRED ----
+  - {key: "fred:DGS10", provider: fred, id: DGS10, name: "10-Year Treasury Constant Maturity Rate", unit: percent, frequency: daily, bounds: [-5, 25]}
+  - {key: "fred:DGS2", provider: fred, id: DGS2, name: "2-Year Treasury Constant Maturity Rate", unit: percent, frequency: daily, bounds: [-5, 25]}
+  - {key: "fred:DFII10", provider: fred, id: DFII10, name: "10-Year Treasury Inflation-Indexed Security, Constant Maturity", unit: percent, frequency: daily, bounds: [-5, 15]}
+  - {key: "fred:T5YIE", provider: fred, id: T5YIE, name: "5-Year Breakeven Inflation Rate", unit: percent, frequency: daily, bounds: [-5, 15]}
+  - {key: "fred:BAMLC0A0CM", provider: fred, id: BAMLC0A0CM, name: "ICE BofA US Corporate Index Option-Adjusted Spread", unit: percent, frequency: daily, bounds: [0, 15], notes: "ICE BofA data; FRED shows a rolling ~3-year window only."}
+  - {key: "fred:BAMLH0A0HYM2", provider: fred, id: BAMLH0A0HYM2, name: "ICE BofA US High Yield Index Option-Adjusted Spread", unit: percent, frequency: daily, bounds: [0, 30], notes: "ICE BofA data; FRED shows a rolling ~3-year window only."}
+  - {key: "fred:IORB", provider: fred, id: IORB, name: "Interest Rate on Reserve Balances", unit: percent, frequency: daily, bounds: [-1, 20]}
+  - {key: "fred:DGS3MO", provider: fred, id: DGS3MO, name: "3-Month Treasury Bill Constant Maturity Rate", unit: percent, frequency: daily, bounds: [-5, 25]}
+  - {key: "fred:BAMLH0A3HYC", provider: fred, id: BAMLH0A3HYC, name: "ICE BofA CCC & Lower US High Yield Index Option-Adjusted Spread", unit: percent, frequency: daily, bounds: [0, 60], notes: "ICE BofA data; FRED shows a rolling ~3-year window only."}
+  - {key: "fred:T5YIFR", provider: fred, id: T5YIFR, name: "5-Year, 5-Year Forward Inflation Expectation Rate", unit: percent, frequency: daily, bounds: [-3, 10]}
+  - {key: "fred:MORTGAGE30US", provider: fred, id: MORTGAGE30US, name: "30-Year Fixed Rate Mortgage Average (Freddie Mac PMMS, Thursdays)", unit: percent, frequency: weekly, bounds: [1, 20]}
+  - {key: "fred:NFCI", provider: fred, id: NFCI, name: "Chicago Fed National Financial Conditions Index (week ending Friday, released Wednesday)", unit: index, frequency: weekly, release_lag_days: 5, bounds: [-3, 10]}
+  - {key: "fred:WALCL", provider: fred, id: WALCL, name: "Federal Reserve total assets, Wednesday level (H.4.1, released Thursday)", unit: "USD millions", frequency: weekly, release_lag_days: 1, bounds: [1000000, 20000000]}
+  - {key: "fred:RRPONTSYD", provider: fred, id: RRPONTSYD, name: "Overnight reverse repurchase agreements: Treasuries sold by the Fed", unit: "USD billions", frequency: daily, bounds: [0, 5000]}
+  - {key: "fred:WRESBAL", provider: fred, id: WRESBAL, name: "Reserve balances with Federal Reserve Banks, week average (H.4.1, released Thursday)", unit: "USD millions", frequency: weekly, release_lag_days: 1, bounds: [100000, 10000000]}
+  - {key: "fred:ICSA", provider: fred, id: ICSA, name: "Initial unemployment insurance claims, seasonally adjusted (week ending Saturday, released Thursday)", unit: persons, frequency: weekly, release_lag_days: 5, bounds: [50000, 7000000]}
+  - {key: "fred:WEI", provider: fred, id: WEI, name: "NY Fed Weekly Economic Index (week ending Saturday, released Thursday)", unit: percent, frequency: weekly, release_lag_days: 5, bounds: [-20, 20]}
+  - {key: "fred:USEPUINDXD", provider: fred, id: USEPUINDXD, name: "Economic Policy Uncertainty Index for United States (daily, newspaper-based)", unit: index, frequency: daily, bounds: [0, 2000]}
+  - {key: "fred:DTWEXBGS", provider: fred, id: DTWEXBGS, name: "Nominal Broad U.S. Dollar Index (Fed H.10)", unit: index, frequency: daily, bounds: [50, 250], release_lag_days: 0, stale_after_days: 10, max_age_days: 24, notes: "Daily values published weekly (H.10, Mondays)."}
+  # ---- EIA (v1 series id used for API v2 /seriesid and for the hist_xls file name) ----
+  - {key: "eia:RWTC", provider: eia, id: "PET.RWTC.D", xls: "pet/hist_xls/RWTCd.xls", name: "Cushing, OK WTI Spot Price FOB", unit: "USD/bbl", frequency: daily, bounds: [-50, 300], stale_after_days: 6}
+  - {key: "eia:RBRTE", provider: eia, id: "PET.RBRTE.D", xls: "pet/hist_xls/RBRTEd.xls", name: "Europe Brent Spot Price FOB", unit: "USD/bbl", frequency: daily, bounds: [0, 300], stale_after_days: 6}
+  - {key: "eia:WCESTUS1", provider: eia, id: "PET.WCESTUS1.W", xls: "pet/hist_xls/WCESTUS1w.xls", name: "Weekly U.S. Ending Stocks excluding SPR of Crude Oil", unit: "thousand bbl", frequency: weekly, release_lag_days: 5, bounds: [200000, 700000]}
+  - {key: "eia:CUSHING", provider: eia, id: "PET.W_EPC0_SAX_YCUOK_MBBL.W", xls: "pet/hist_xls/W_EPC0_SAX_YCUOK_MBBLw.xls", name: "Weekly Cushing, OK Ending Stocks excluding SPR of Crude Oil", unit: "thousand bbl", frequency: weekly, release_lag_days: 5, bounds: [5000, 120000]}
+  - {key: "eia:DIESEL_RETAIL", provider: eia, id: "PET.EMD_EPD2D_PTE_NUS_DPG.W", xls: "pet/hist_xls/EMD_EPD2D_PTE_NUS_DPGw.xls", name: "Weekly U.S. No 2 Diesel Retail Prices", unit: "USD/gal", frequency: weekly, release_lag_days: 1, bounds: [0.5, 15]}
+  - {key: "eia:GASOLINE_RETAIL", provider: eia, id: "PET.EMM_EPM0_PTE_NUS_DPG.W", xls: "pet/hist_xls/EMM_EPM0_PTE_NUS_DPGw.xls", name: "Weekly U.S. All Grades All Formulations Retail Gasoline Prices", unit: "USD/gal", frequency: weekly, release_lag_days: 1, bounds: [0.5, 15]}
+  - {key: "eia:ULSD_NYH", provider: eia, id: "PET.EER_EPD2DXL0_PF4_Y35NY_DPG.D", xls: "pet/hist_xls/EER_EPD2DXL0_PF4_Y35NY_DPGd.xls", name: "New York Harbor Ultra-Low Sulfur No 2 Diesel Spot Price", unit: "USD/gal", frequency: daily, bounds: [0.2, 15], stale_after_days: 6}
+  - {key: "eia:RNGWHHD", provider: eia, id: "NG.RNGWHHD.D", xls: "ng/hist_xls/RNGWHHDd.xls", name: "Henry Hub Natural Gas Spot Price", unit: "USD/MMBtu", frequency: daily, bounds: [-5, 100], stale_after_days: 6}
+  # ---- NY Fed ----
+  - {key: "nyfed:SOFR", provider: nyfed, id: "secured/sofr:percentRate", name: "Secured Overnight Financing Rate", unit: percent, frequency: daily, bounds: [-1, 20], release_lag_days: 0, notes: "Rate for business day T, published by the NY Fed at 8am on T+1; shown under T like other market rates (the newest column carries the prior day until publication)."}
+  - {key: "nyfed:SOFR99", provider: nyfed, id: "secured/sofr:percentPercentile99", name: "SOFR 99th percentile (FRED: SOFR99)", unit: percent, frequency: daily, bounds: [-1, 25], release_lag_days: 0, notes: "Rate for business day T, published by the NY Fed at 8am on T+1; shown under T like other market rates (the newest column carries the prior day until publication)."}
+  - {key: "nyfed:EFFR", provider: nyfed, id: "unsecured/effr:percentRate", name: "Effective Federal Funds Rate", unit: percent, frequency: daily, bounds: [-1, 20], release_lag_days: 0, notes: "Rate for business day T, published by the NY Fed at 8am on T+1; shown under T like other market rates (the newest column carries the prior day until publication)."}
+  - {key: "nyfed_acm:ACMTP10", provider: nyfed_acm, id: ACMTP10, name: "ACM 10-year Treasury term premium", unit: percent, frequency: daily, bounds: [-5, 10], revision_policy: overwrite, notes: "Model estimate; the NY Fed re-estimates history, so only the latest vintage is kept."}
+  # ---- Cleveland Fed ----
+  - {key: "clevfed:CPI_YOY", provider: clevfed, id: "CPI Inflation", name: "Cleveland Fed nowcast: CPI inflation, y/y, current calendar month", unit: percent, frequency: daily, bounds: [-5, 20]}
+  - {key: "clevfed:CORE_CPI_YOY", provider: clevfed, id: "Core CPI Inflation", name: "Cleveland Fed nowcast: core CPI inflation, y/y, current calendar month", unit: percent, frequency: daily, bounds: [-5, 20]}
+  # ---- GPU rental + token price indices (Ornn OCPI / OTPI, trailing 3 months free) ----
+  - {key: "ornn:H100_SXM", provider: ornn, id: "gpu:H100 SXM", name: "Ornn Compute Price Index (OCPI), H100 SXM rental, USD per GPU-hour, daily settle 4pm ET", unit: "USD/GPU-hr", frequency: daily, bounds: [0.1, 50], stale_after_days: 5}
+  - {key: "ornn:A100_SXM4", provider: ornn, id: "gpu:A100 SXM4", name: "Ornn Compute Price Index (OCPI), A100 SXM4 rental, USD per GPU-hour", unit: "USD/GPU-hr", frequency: daily, bounds: [0.05, 30], stale_after_days: 5}
+  - {key: "ornn:H200", provider: ornn, id: "gpu:H200", name: "Ornn Compute Price Index (OCPI), H200 rental, USD per GPU-hour", unit: "USD/GPU-hr", frequency: daily, bounds: [0.1, 60], stale_after_days: 5}
+  - {key: "ornn:B200", provider: ornn, id: "gpu:B200", name: "Ornn Compute Price Index (OCPI), B200 rental, USD per GPU-hour", unit: "USD/GPU-hr", frequency: daily, bounds: [0.5, 100], stale_after_days: 5}
+  - {key: "ornn:B300", provider: ornn, id: "gpu:B300", name: "Ornn Compute Price Index (OCPI), B300 rental, USD per GPU-hour", unit: "USD/GPU-hr", frequency: daily, bounds: [0.5, 120], stale_after_days: 5}
+  - {key: "ornn:OTPI_ANTHROPIC", provider: ornn, id: "otpi:anthropic", name: "Ornn Token Price Index (OTPI), Anthropic, USD per million tokens", unit: "USD/M tokens", frequency: daily, bounds: [0.001, 500], stale_after_days: 5}
+  - {key: "ornn:OTPI_OPENAI", provider: ornn, id: "otpi:openai", name: "Ornn Token Price Index (OTPI), OpenAI, USD per million tokens", unit: "USD/M tokens", frequency: daily, bounds: [0.001, 500], stale_after_days: 5}
+  - {key: "ornn:OTPI_GOOGLE", provider: ornn, id: "otpi:google", name: "Ornn Token Price Index (OTPI), Google, USD per million tokens", unit: "USD/M tokens", frequency: daily, bounds: [0.001, 500], stale_after_days: 5}
+  # ---- GPU rental forward curve (Polymarket compute markets: PIRP 12 months ahead, one snapshot per run; `spot` is the
+  #      chip's Ornn index, shown beside the curve on AI Pulse's Compute curve view) ----
+  - {key: "polymarket_compute:H100_12M", provider: polymarket_compute, id: "h100-average-rental-price", tenor_days: 365, chip: H100, spot: "ornn:H100_SXM", name: "Polymarket-implied H100 rental price (PIRP) 12 months ahead, USD per GPU-hour, interpolated between contract months", unit: "USD/GPU-hr", frequency: snapshot, bounds: [0.05, 50], revision_policy: overwrite}
+  - {key: "polymarket_compute:H200_12M", provider: polymarket_compute, id: "h200-average-rental-price", tenor_days: 365, chip: H200, spot: "ornn:H200", name: "Polymarket-implied H200 rental price (PIRP) 12 months ahead, USD per GPU-hour, interpolated between contract months", unit: "USD/GPU-hr", frequency: snapshot, bounds: [0.05, 60], revision_policy: overwrite}
+  - {key: "polymarket_compute:B200_12M", provider: polymarket_compute, id: "b200-average-rental-price", tenor_days: 365, chip: B200, spot: "ornn:B200", name: "Polymarket-implied B200 rental price (PIRP) 12 months ahead, USD per GPU-hour, interpolated between contract months", unit: "USD/GPU-hr", frequency: snapshot, bounds: [0.1, 100], revision_policy: overwrite}
+  - {key: "polymarket_compute:B300_12M", provider: polymarket_compute, id: "b300-average-rental-price", tenor_days: 365, chip: B300, spot: "ornn:B300", name: "Polymarket-implied B300 rental price (PIRP) 12 months ahead, USD per GPU-hour, interpolated between contract months", unit: "USD/GPU-hr", frequency: snapshot, bounds: [0.1, 120], revision_policy: overwrite}
+  # ---- LLM token list prices (snapshots) ----
+  - {key: "openrouter:anthropic/claude-opus-5.5", provider: openrouter, id: "anthropic/claude-opus-5.5", name: "OpenRouter list price, Claude Opus 5.5, blended 3:1 input:output", unit: "USD/M tokens", frequency: snapshot, bounds: [0.001, 1000], revision_policy: overwrite}
+  - {key: "openrouter:openai/gpt-6-sol", provider: openrouter, id: "openai/gpt-6-sol", name: "OpenRouter list price, GPT-6 Sol, blended 3:1 input:output", unit: "USD/M tokens", frequency: snapshot, bounds: [0.001, 1000], revision_policy: overwrite}
+  - {key: "openrouter:google/gemini-4-argon", provider: openrouter, id: "google/gemini-4-argon", name: "OpenRouter list price, Gemini 4 Argon, blended 3:1 input:output", unit: "USD/M tokens", frequency: snapshot, bounds: [0.001, 1000], revision_policy: overwrite}
+  # ---- Computed raw series (persisted because their inputs are not stored) ----
+  - {key: "computed:SPX_PCT_ABOVE_50DMA", provider: computed, id: breadth_50, name: "% of current S&P 500 constituents (SPY holdings) closing above their 50-day SMA", unit: percent, frequency: daily, bounds: [0, 100], revision_policy: settle}
+  - {key: "computed:SPX_PCT_ABOVE_200DMA", provider: computed, id: breadth_200, name: "% of current S&P 500 constituents (SPY holdings) closing above their 200-day SMA", unit: percent, frequency: daily, bounds: [0, 100], revision_policy: settle}
+  - {key: "computed:SPX_FWD_PE", provider: computed, id: fwd_pe, name: "S&P 500 forward P/E built from Yahoo consensus EPS of current constituents (NTM blend of FY1/FY2)", unit: x, frequency: daily, bounds: [3, 80], revision_policy: settle, stale_after_days: 5}
+  - {key: "computed:SPX_FWD_EPS_GROWTH", provider: computed, id: fwd_eps_growth, name: "S&P 500 consensus EPS growth, next FY vs current FY, aggregated from constituents (Yahoo)", unit: percent, frequency: daily, bounds: [-60, 150], revision_policy: settle, stale_after_days: 5}
+  - {key: "computed:SPX_TTM_EARNINGS_GROWTH", provider: computed, id: ttm_earnings_growth, name: "S&P 500 constituents' aggregate trailing-12-month GAAP net income growth, y/y (SEC XBRL, matched sample)", unit: percent, frequency: quarterly, release_lag_days: 50, bounds: [-90, 300], revision_policy: overwrite}
+  - {key: "computed:WTI_M1_M2", provider: computed, id: wti_m1_m2, name: "NYMEX WTI front-month minus second-month futures settlement (Yahoo contract quotes)", unit: "USD/bbl", frequency: daily, bounds: [-60, 60], revision_policy: settle}
+
+# --------------------------------------------------------------------------
+# Yahoo Finance tickers. `ohlc` stores close/high/low (unadjusted, index level);
+# `close` stores the unadjusted close; `adjclose` stores the dividend- and
+# split-adjusted close (total-return proxy). All use revision_policy overwrite.
+# --------------------------------------------------------------------------
+yahoo:
+  history_start: "2000-01-01"   # long history for ^GSPC all-time high
+  ohlc:
+    "^GSPC": "S&P 500 index"
+  close:
+    "^VIX": "Cboe Volatility Index"
+    "^SPXEW": "S&P 500 Equal Weighted index"
+    "GC=F": "COMEX gold front-month futures"
+    "^VIX3M": "Cboe S&P 500 3-Month Volatility Index"
+    "^MOVE": "ICE BofAML MOVE Index (Treasury implied volatility)"
+    "HG=F": "COMEX copper front-month futures (USD/lb)"
+    "BTC-USD": "Bitcoin in US dollars"
+    "JPY=X": "US dollar / Japanese yen exchange rate"
+  adjclose:
+    SPY: "SPDR S&P 500 ETF"
+    RSP: "Invesco S&P 500 Equal Weight ETF"
+    IEF: "iShares 7-10 Year Treasury Bond ETF"
+    TLT: "iShares 20+ Year Treasury Bond ETF"
+    GLD: "SPDR Gold Shares"
+    HYG: "iShares iBoxx $ High Yield Corporate Bond ETF"
+    SOXX: "iShares Semiconductor ETF"
+    SMH: "VanEck Semiconductor ETF"
+    OWL: "Blue Owl Capital Inc."
+    ORCL: "Oracle Corp."
+    AAPL: "Apple"
+    MSFT: "Microsoft"
+    GOOGL: "Alphabet (Class A)"
+    AMZN: "Amazon"
+    META: "Meta Platforms"
+    NVDA: "NVIDIA"
+    TSLA: "Tesla"
+    AVGO: "Broadcom"
+    AMD: "Advanced Micro Devices"
+    TSM: "Taiwan Semiconductor (ADR)"
+    MU: "Micron Technology"
+    ANET: "Arista Networks"
+    VRT: "Vertiv"
+    CEG: "Constellation Energy"
+    VST: "Vistra"
+    IWM: "iShares Russell 2000 ETF"
+    XLY: "Consumer Discretionary Select Sector SPDR"
+    XLP: "Consumer Staples Select Sector SPDR"
+    EFA: "iShares MSCI EAFE ETF (developed ex-US)"
+    EEM: "iShares MSCI Emerging Markets ETF"
+
+baskets:
+  mag7:
+    name: "Magnificent Seven, equal weight (daily rebalanced)"
+    members: [AAPL, MSFT, GOOGL, AMZN, META, NVDA, TSLA]
+  ai_infra:
+    name: "AI infrastructure basket, equal weight (daily rebalanced)"
+    members: [NVDA, AVGO, AMD, TSM, MU, ANET, VRT, ORCL, CEG, VST]
+
+# --------------------------------------------------------------------------
+# Heatmap rows (display order). `inputs` reference series keys:
+#   fred:/eia:/... raw series, yahoo:<TICKER>:<close|high|low|adjclose>,
+#   basket:<name> (equal-weight basket index)
+# --------------------------------------------------------------------------
+indicators:
+  # =========================== EQUITIES ===========================
+  - id: spx_level
+    define: "The S&P 500 index: the combined market value of 500 large U.S. companies, weighted by size, at the daily close (price only, without dividends)."
+    why: "The headline level of U.S. large-cap stocks. On its own it says little; the rows below say whether a move is broad or narrow, cheap or expensive, calm or stressed."
+    section: Equities
+    label: S&P 500 (close)
+    inputs: {x: "yahoo:^GSPC:close"}
+    transform: level
+    unit: index
+    fmt: int
+    color: {direction: up_good, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "S&P 500 price index daily close."
+  - id: spx_chg_1w
+    why: "The week's momentum. A drop of 3% or more in a week usually comes with a jump in the VIX and wider credit spreads; check those rows to tell a wobble from real stress."
+    section: Equities
+    label: S&P 500 1-wk change
+    inputs: {x: "yahoo:^GSPC:close"}
+    transform: pct_change
+    params: {days: 7}
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: up_good, scale: fixed, thresholds: [-3, 0, 3]}
+    classification: EXACT_OR_CLOSE
+    method: "Close / close as of 7 calendar days earlier - 1 (equals Friday-to-Friday in the weekly view)."
+  - id: spx_range_1w
+    why: "How far prices swung within the week, even if they ended flat. Wide ranges mean uncertainty and forced buying or selling; steady rallies come with narrow ones."
+    section: Equities
+    label: S&P 500 weekly range (high-low)
+    inputs: {high: "yahoo:^GSPC:high", low: "yahoo:^GSPC:low", close: "yahoo:^GSPC:close"}
+    transform: range_pct
+    params: {days: 7}
+    unit: "%"
+    fmt: pct1
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "(Highest intraday high - lowest intraday low over the trailing 7 calendar days) / close 7 days earlier. In the weekly view this is the Monday-Friday range."
+  - id: spx_dd_ath
+    why: "How far stocks are below their record. Near 0% is a market at its highs; by convention -10% is a correction and -20% a bear market. Deep, long drawdowns mean investors are pricing in serious risk."
+    section: Equities
+    label: S&P 500 % from all-time high
+    inputs: {x: "yahoo:^GSPC:close"}
+    transform: drawdown_ath
+    unit: "%"
+    fmt: pct1
+    color: {direction: up_good, scale: fixed, thresholds: [-15, -5, 0]}
+    classification: EXACT_OR_CLOSE
+    method: "Close / running maximum close since 2000-01-01 - 1 (index ATHs are all after 2000)."
+  - id: spx_dd_52w
+    why: "The same drawdown measured against the past year's high only, so it reacts sooner after a long rally and shows how much of the year's gain has been given back."
+    section: Equities
+    label: S&P 500 % from 52-wk high
+    inputs: {x: "yahoo:^GSPC:close"}
+    transform: drawdown_window
+    params: {days: 365}
+    unit: "%"
+    fmt: pct1
+    color: {direction: up_good, scale: fixed, thresholds: [-15, -5, 0]}
+    classification: EXACT_OR_CLOSE
+    method: "Close / max close over trailing 365 calendar days - 1."
+  - id: spx_fwd_pe
+    why: "What investors pay for each dollar of expected next-year earnings. A high multiple means a lot of optimism is already priced in: lower expected long-run returns and more sensitivity to earnings misses and to higher real yields. A valuation gauge, not a timing signal."
+    section: Equities
+    label: S&P 500 forward P/E (bottom-up consensus)
+    inputs: {x: "computed:SPX_FWD_PE"}
+    transform: level
+    unit: x
+    fmt: dec1
+    color: {direction: down_good, scale: history}
+    classification: PROXY
+    method: "Sum of constituents' market caps / sum of next-12-month consensus earnings. Per company NTM EPS = time-weighted blend of current- and next-fiscal-year consensus (Yahoo Finance); share classes de-duplicated. History: Yahoo's consensus 7/30/60/90 days ago at those days' closes, then one value per session."
+    timmer_match: "FactSet/LSEG forward P/E use their own consensus and float-adjusted index weights; levels can differ by ~0.5-1.5 turns, direction of change is comparable."
+  - id: spx_eps_ttm_growth
+    why: "Whether profits are actually growing. Rising earnings can justify rising prices; prices climbing while earnings stall means the gain is coming from a higher multiple, which is less durable."
+    section: Equities
+    label: S&P 500 trailing 12-mo earnings growth (SEC filings)
+    inputs: {x: "computed:SPX_TTM_EARNINGS_GROWTH"}
+    transform: level
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: up_good, scale: fixed, thresholds: [-10, 0, 15]}
+    classification: PROXY
+    method: "Aggregate GAAP net income (us-gaap:NetIncomeLoss, SEC XBRL frames) of current constituents with 8 quarters of filings: TTM vs TTM a year earlier. Updates as each quarter's filings reach 75% coverage; shown 50 days after quarter end."
+    timmer_match: "Index EPS growth uses operating EPS and the index divisor; this uses GAAP net income dollars, so one-off items can move it more."
+  - id: spx_eps_fwd_growth
+    why: "The growth analysts expect next fiscal year over this one. Upward revisions support stocks; falling expectations often come before an earnings recession."
+    section: Equities
+    label: S&P 500 forward EPS growth (next FY vs current FY)
+    inputs: {x: "computed:SPX_FWD_EPS_GROWTH"}
+    transform: level
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: up_good, scale: fixed, thresholds: [0, 8, 16]}
+    classification: PROXY
+    method: "Sum over constituents of shares x next-fiscal-year consensus EPS / sum of shares x current-fiscal-year consensus EPS - 1 (same consensus basis, Yahoo Finance)."
+    timmer_match: "FactSet's forward 12-month growth compares NTM estimates with trailing actuals; this compares consecutive fiscal-year estimates."
+  - id: spx_breadth_50
+    why: "How many stocks are joining in over the short term. An index rising while fewer stocks are above their 50-day average is being carried by a few large names, which is fragile. Readings above about 70% are broad strength; below about 20% are washed-out selling that often comes near short-term lows."
+    section: Equities
+    label: "% of S&P 500 above 50-day MA"
+    inputs: {x: "computed:SPX_PCT_ABOVE_50DMA"}
+    transform: level
+    unit: "%"
+    fmt: pct0
+    color: {direction: up_good, scale: fixed, thresholds: [20, 50, 80]}
+    classification: EXACT_OR_CLOSE
+    method: "Share of current SPY holdings (S&P 500 constituents) whose close is above their own 50-day simple moving average of closes. Survivorship bias in backfilled history (see methodology)."
+  - id: spx_breadth_200
+    define: "The share of S&P 500 members whose daily close is above their own 200-day moving average."
+    why: "The share of stocks in their own long-term uptrends. Above about 60% is a healthy bull market; below 40% means most stocks are falling even if the index looks fine."
+    section: Equities
+    label: "% of S&P 500 above 200-day MA"
+    inputs: {x: "computed:SPX_PCT_ABOVE_200DMA"}
+    transform: level
+    unit: "%"
+    fmt: pct0
+    color: {direction: up_good, scale: fixed, thresholds: [20, 50, 80]}
+    classification: EXACT_OR_CLOSE
+    method: "As above with a 200-day SMA."
+  - id: cnn_fear_greed
+    why: "A popular sentiment gauge built from seven market measures. CNN's data is proprietary and there is no free, licensed copy, so the row stays empty rather than estimated; the VIX, breadth and credit spreads here cover the same ground."
+    section: Equities
+    label: CNN Fear & Greed Index
+    transform: unavailable
+    unit: index
+    fmt: int
+    classification: UNAVAILABLE
+    method: "Proprietary CNN composite of 7 indicators."
+    unavailable_reason: "CNN offers no public/documented API; the only machine access is an undocumented internal endpoint, which this project does not use (no compliant access)."
+  - id: vix
+    define: "The Cboe Volatility Index: how much the S&P 500 is expected to move over the next 30 days, implied by option prices, in annualized percent."
+    why: "The 30-day volatility the options market expects for the S&P 500: the fear gauge. Below about 15 is calm, 20 to 30 is elevated, above 30 is stress. Spikes come with sell-offs; a very low VIX for a long time can mean complacency."
+    section: Equities
+    label: VIX
+    inputs: {x: "yahoo:^VIX:close"}
+    transform: level
+    unit: index
+    fmt: dec1
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "Cboe VIX daily close."
+  - id: ew_vs_cw_13w
+    why: "Whether the average stock keeps up with the giants. Negative means the largest companies are doing the work, a narrow market with concentration risk; positive means gains are broadening out."
+    section: Equities
+    label: Equal- vs cap-weight S&P, 13-wk rel.
+    inputs: {a: "yahoo:^SPXEW:close", b: "yahoo:^GSPC:close"}
+    transform: relative_return
+    params: {days: 91}
+    unit: pp
+    fmt: chg_pp1
+    color: {direction: up_good, scale: fixed, thresholds: [-4, 0, 4]}
+    classification: EXACT_OR_CLOSE
+    method: "13-week price return of S&P 500 Equal Weight index minus 13-week price return of S&P 500, in percentage points."
+  - id: small_vs_large_13w
+    why: "Small companies are more domestic, more indebted and more sensitive to interest rates. Their outperformance signals confidence in the economy and easier credit; underperformance points to tight financing or growth worries."
+    section: Equities
+    label: Small vs large caps (IWM vs SPY), 13-wk rel.
+    inputs: {a: "yahoo:IWM:adjclose", b: "yahoo:SPY:adjclose"}
+    transform: relative_return
+    params: {days: 91}
+    unit: pp
+    fmt: chg_pp1
+    color: {direction: up_good, scale: fixed, thresholds: [-6, 0, 6]}
+    classification: EXACT_OR_CLOSE
+    method: "13-week total return of the Russell 2000 ETF minus that of SPY (percentage points); positive = broadening into small caps."
+  - id: cyclical_vs_defensive_13w
+    why: "Consumer discretionary (cars, retail, travel) against consumer staples (food, household goods). Positive means investors expect consumers to keep spending; negative means they are positioning for a slowdown."
+    section: Equities
+    label: Cyclicals vs defensives (XLY vs XLP), 13-wk rel.
+    inputs: {a: "yahoo:XLY:adjclose", b: "yahoo:XLP:adjclose"}
+    transform: relative_return
+    params: {days: 91}
+    unit: pp
+    fmt: chg_pp1
+    color: {direction: up_good, scale: fixed, thresholds: [-8, 0, 8]}
+    classification: PROXY
+    method: "13-week total return of consumer discretionary minus consumer staples sector ETFs; a risk-appetite gauge."
+  - id: efa_vs_spy_13w
+    why: "Whether money is rotating from the U.S. to other developed markets (Europe, Japan). It includes currency moves, so a weaker dollar flatters it. A rotation signal, not good or bad."
+    section: Equities
+    label: Developed ex-US vs US (EFA vs SPY), 13-wk rel.
+    inputs: {a: "yahoo:EFA:adjclose", b: "yahoo:SPY:adjclose"}
+    transform: relative_return
+    params: {days: 91}
+    unit: pp
+    fmt: chg_pp1
+    color: {direction: neutral, scale: fixed, thresholds: [-6, 0, 6]}
+    classification: EXACT_OR_CLOSE
+    method: "13-week total return of MSCI EAFE ETF minus SPY, in USD (includes currency effects)."
+  - id: eem_vs_spy_13w
+    why: "Emerging markets against the U.S. They tend to do better when the dollar weakens, commodities are strong and China is growing. A rotation signal."
+    section: Equities
+    label: Emerging markets vs US (EEM vs SPY), 13-wk rel.
+    inputs: {a: "yahoo:EEM:adjclose", b: "yahoo:SPY:adjclose"}
+    transform: relative_return
+    params: {days: 91}
+    unit: pp
+    fmt: chg_pp1
+    color: {direction: neutral, scale: fixed, thresholds: [-6, 0, 6]}
+    classification: EXACT_OR_CLOSE
+    method: "13-week total return of MSCI Emerging Markets ETF minus SPY, in USD."
+  - id: vix_term_structure
+    why: "Near-term expected volatility against three-month expected volatility. Normally below 1, because longer protection costs more. Above 1 means acute fear about the next few weeks; such spikes have often come near short-term market lows."
+    section: Equities
+    label: VIX term structure (VIX / VIX3M)
+    inputs: {a: "yahoo:^VIX:close", b: "yahoo:^VIX3M:close"}
+    transform: ratio
+    unit: ratio
+    fmt: dec2
+    color: {direction: down_good, scale: fixed, thresholds: [0.85, 0.95, 1.05]}
+    classification: EXACT_OR_CLOSE
+    method: "Spot VIX divided by 3-month VIX. Below 1 (contango) is normal; above 1 (backwardation) signals acute stress."
+  - id: spx_rvol_13w
+    define: "How much the S&P 500 actually moved over the last 13 weeks: the annualized standard deviation of its daily returns."
+    why: "How much stocks have actually moved, as opposed to what options imply (the VIX). The VIX well above realized volatility means investors are paying up for protection; low realized volatility comes with steady uptrends."
+    section: Equities
+    label: S&P 500 13-wk realized vol
+    inputs: {x: "yahoo:^GSPC:close"}
+    transform: realized_vol
+    params: {days: 91}
+    unit: "%"
+    fmt: pct1
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "Std. dev. of daily log returns over the trailing 91 calendar days (~63 sessions) x sqrt(252)."
+
+  # ===================== ARTIFICIAL INTELLIGENCE =====================
+  - id: h100_rental
+    why: "What it costs to rent NVIDIA's workhorse AI chip by the hour, from executed trades. Rising prices mean compute is scarce, demand running ahead of supply; falling prices mean capacity is catching up or newer chips are taking over. A direct read on the AI build-out's supply and demand."
+    section: Artificial Intelligence
+    label: H100 rental, $/GPU-hr (Ornn OCPI)
+    inputs: {x: "ornn:H100_SXM"}
+    transform: level
+    unit: "$/GPU-hr"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "Ornn Compute Price Index for H100 SXM: daily settled rental price from executed trades (USD per GPU-hour), settled 4:00 pm ET."
+    timmer_match: "A published GPU rental price index; other indices (Silicon Data SDH100RT, SemiAnalysis) use different samples and can differ in level."
+  - id: h100_pirp_12m
+    define: "Where Polymarket's traders expect the H100 rental price (Ornn's index) to be a year from now: Polymarket's implied price for each contract month, interpolated to exactly 12 months ahead."
+    why: "The market's forecast of compute prices, not today's price. Below the spot row means traders expect rents to fall as supply catches up or newer chips take over, which matters for neoclouds and for loans backed by GPUs."
+    section: Artificial Intelligence
+    label: H100 rental 12 mo ahead, $/GPU-hr (Polymarket)
+    inputs: {x: "polymarket_compute:H100_12M"}
+    transform: level
+    unit: "$/GPU-hr"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: PROXY
+    method: "Polymarket-implied Rental Price (PIRP) 12 months after the run date. Each contract month is a ladder of 'Above $X' markets settling on that month's average Ornn OCPI-H100. Its PIRP is the mean of the 20th to 80th percentiles of the distribution the ladder implies (Yes prices, made non-increasing, interpolated linearly between strikes). The two months around the target date are interpolated, each placed mid-month. One snapshot per run (Gamma API)."
+    timmer_match: "polymarket.com/compute shows the PIRP for each contract month (this method matched it to the cent on Nov 26, 2026). This row interpolates to a fixed 12-month horizon, so it sits between the two months the site shows around that date."
+  - id: h100_pirp_vs_spot
+    define: "Polymarket's implied H100 rental price 12 months ahead, as a percent above (+) or below (−) today's Ornn H100 index."
+    why: "The slope of the compute curve. Negative means the market expects H100 rents to fall over the year, the usual path as a chip ages. A slope turning less negative, or positive, means traders now expect the scarcity to last."
+    section: Artificial Intelligence
+    label: H100 12 mo ahead vs now, % (Polymarket)
+    inputs: {a: "polymarket_compute:H100_12M", b: "ornn:H100_SXM"}
+    transform: pct_diff
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: neutral, scale: fixed, thresholds: [-30, 0, 30]}
+    classification: PROXY
+    method: "(PIRP 12 months ahead / Ornn OCPI H100 SXM as of the same date - 1) x 100. polymarket.com/compute shows the same comparison, month by month, against the current Ornn index."
+  - id: a100_rental
+    define: "The price to rent one NVIDIA A100 GPU for an hour, from executed trades (Ornn Compute Price Index)."
+    why: "The previous-generation chip. Its price falls as newer chips arrive; the speed of that fall shows how fast AI hardware loses value, which matters for data centers financed with the chips as collateral."
+    section: Artificial Intelligence
+    label: A100 rental, $/GPU-hr (Ornn OCPI)
+    inputs: {x: "ornn:A100_SXM4"}
+    transform: level
+    unit: "$/GPU-hr"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "Ornn Compute Price Index for A100 SXM4 (USD per GPU-hour)."
+  - id: h200_rental
+    define: "The price to rent one NVIDIA H200 GPU for an hour, from executed trades (Ornn Compute Price Index)."
+    why: "The H100's successor, with more memory for running large models. Its premium over the H100 shows how much buyers pay for the newest capacity."
+    section: Artificial Intelligence
+    label: H200 rental, $/GPU-hr (Ornn OCPI)
+    inputs: {x: "ornn:H200"}
+    transform: level
+    unit: "$/GPU-hr"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "Ornn Compute Price Index for H200 (USD per GPU-hour)."
+  - id: h200_pirp_12m
+    define: "Where Polymarket's traders expect the H200 rental price (Ornn's index) to be 12 months from now."
+    why: "The market's forecast for the H200. Compare it with the H100's: a faster expected fall for the H200 means traders think the extra memory will stop earning a premium once Blackwell capacity arrives."
+    section: Artificial Intelligence
+    label: H200 rental 12 mo ahead, $/GPU-hr (Polymarket)
+    inputs: {x: "polymarket_compute:H200_12M"}
+    transform: level
+    unit: "$/GPU-hr"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: PROXY
+    method: "As for the H100: the PIRP 12 months ahead, from the H200 ladders settling on Ornn OCPI-H200."
+  - id: h200_pirp_vs_spot
+    define: "Polymarket's implied H200 rental price 12 months ahead, as a percent above (+) or below (−) today's Ornn H200 index."
+    why: "The slope of the H200's curve: negative when traders expect its rent to fall over the year."
+    section: Artificial Intelligence
+    label: H200 12 mo ahead vs now, % (Polymarket)
+    inputs: {a: "polymarket_compute:H200_12M", b: "ornn:H200"}
+    transform: pct_diff
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: neutral, scale: fixed, thresholds: [-30, 0, 30]}
+    classification: PROXY
+    method: "(PIRP 12 months ahead / Ornn OCPI H200 as of the same date - 1) x 100."
+  - id: b200_rental
+    define: "The price to rent one NVIDIA B200 GPU for an hour, from executed trades (Ornn Compute Price Index)."
+    why: "NVIDIA's current-generation Blackwell chip, where most new AI capacity is going. Polymarket's B200 contracts settle on this index."
+    section: Artificial Intelligence
+    label: B200 rental, $/GPU-hr (Ornn OCPI)
+    inputs: {x: "ornn:B200"}
+    transform: level
+    unit: "$/GPU-hr"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "Ornn Compute Price Index for B200 (USD per GPU-hour)."
+  - id: b200_pirp_12m
+    define: "Where Polymarket's traders expect the B200 rental price (Ornn's index) to be 12 months from now."
+    why: "The market's forecast for the chip most new capacity is built on. A steep expected fall means traders see a wave of B200 supply, or the B300 and Rubin taking over."
+    section: Artificial Intelligence
+    label: B200 rental 12 mo ahead, $/GPU-hr (Polymarket)
+    inputs: {x: "polymarket_compute:B200_12M"}
+    transform: level
+    unit: "$/GPU-hr"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: PROXY
+    method: "As for the H100: the PIRP 12 months ahead, from the B200 ladders settling on Ornn OCPI-B200."
+  - id: b200_pirp_vs_spot
+    define: "Polymarket's implied B200 rental price 12 months ahead, as a percent above (+) or below (−) today's Ornn B200 index."
+    why: "The slope of the B200's curve: negative when traders expect its rent to fall over the year."
+    section: Artificial Intelligence
+    label: B200 12 mo ahead vs now, % (Polymarket)
+    inputs: {a: "polymarket_compute:B200_12M", b: "ornn:B200"}
+    transform: pct_diff
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: neutral, scale: fixed, thresholds: [-30, 0, 30]}
+    classification: PROXY
+    method: "(PIRP 12 months ahead / Ornn OCPI B200 as of the same date - 1) x 100."
+  - id: b300_rental
+    define: "The price to rent one NVIDIA B300 GPU for an hour, from executed trades (Ornn Compute Price Index)."
+    why: "Blackwell Ultra, the newest chip Ornn prices. Its premium over the B200 is what buyers pay for the latest capacity. Polymarket's B300 contracts settle on this index."
+    section: Artificial Intelligence
+    label: B300 rental, $/GPU-hr (Ornn OCPI)
+    inputs: {x: "ornn:B300"}
+    transform: level
+    unit: "$/GPU-hr"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "Ornn Compute Price Index for B300 (USD per GPU-hour)."
+  - id: b300_pirp_12m
+    define: "Where Polymarket's traders expect the B300 rental price (Ornn's index) to be 12 months from now."
+    why: "The market's forecast for the newest chip. The newest chip usually holds its price best; a forecast near spot says traders expect demand to keep absorbing new supply."
+    section: Artificial Intelligence
+    label: B300 rental 12 mo ahead, $/GPU-hr (Polymarket)
+    inputs: {x: "polymarket_compute:B300_12M"}
+    transform: level
+    unit: "$/GPU-hr"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: PROXY
+    method: "As for the H100: the PIRP 12 months ahead, from the B300 ladders settling on Ornn OCPI-B300."
+  - id: b300_pirp_vs_spot
+    define: "Polymarket's implied B300 rental price 12 months ahead, as a percent above (+) or below (−) today's Ornn B300 index."
+    why: "The slope of the B300's curve: negative when traders expect its rent to fall over the year."
+    section: Artificial Intelligence
+    label: B300 12 mo ahead vs now, % (Polymarket)
+    inputs: {a: "polymarket_compute:B300_12M", b: "ornn:B300"}
+    transform: pct_diff
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: neutral, scale: fixed, thresholds: [-30, 0, 30]}
+    classification: PROXY
+    method: "(PIRP 12 months ahead / Ornn OCPI B300 as of the same date - 1) x 100."
+  - id: otpi_anthropic
+    why: "The average price per million tokens across Anthropic's models. Falling prices widen AI adoption but squeeze the lab's margins; steady prices while usage grows point to pricing power."
+    section: Artificial Intelligence
+    label: Anthropic token price index, $/M tok (Ornn OTPI)
+    inputs: {x: "ornn:OTPI_ANTHROPIC"}
+    transform: level
+    unit: "$/M tok"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: PROXY
+    method: "Ornn Token Price Index for Anthropic: daily effective price per million tokens across the lab's models (Ornn methodology)."
+  - id: otpi_openai
+    define: "OpenAI's average price per million tokens across its models (Ornn Token Price Index)."
+    why: "The average price per million tokens across OpenAI's models. Falling prices widen adoption but squeeze margins; steady prices while usage grows point to pricing power."
+    section: Artificial Intelligence
+    label: OpenAI token price index, $/M tok (Ornn OTPI)
+    inputs: {x: "ornn:OTPI_OPENAI"}
+    transform: level
+    unit: "$/M tok"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: PROXY
+    method: "Ornn Token Price Index for OpenAI (USD per million tokens)."
+  - id: otpi_google
+    define: "Google's average price per million tokens across its models (Ornn Token Price Index)."
+    why: "The average price per million tokens across Google's models. Google runs much of its AI on its own chips (TPUs), so its prices are a check on the others' pricing power."
+    section: Artificial Intelligence
+    label: Google token price index, $/M tok (Ornn OTPI)
+    inputs: {x: "ornn:OTPI_GOOGLE"}
+    transform: level
+    unit: "$/M tok"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: PROXY
+    method: "Ornn Token Price Index for Google (USD per million tokens)."
+  - id: llm_price_opus
+    why: "The list price of Anthropic's top model, weighting input and output tokens 3 to 1 as real workloads roughly do. List prices change rarely and on purpose; a cut signals competition or cheaper serving."
+    section: Artificial Intelligence
+    label: Claude Opus 5.5, $/M tokens (3:1 blend)
+    inputs: {x: "openrouter:anthropic/claude-opus-5.5"}
+    transform: level
+    unit: "$/M tok"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: PROXY
+    method: "OpenRouter list price, (3 x input + 1 x output) / 4 per million tokens. Snapshot; constant model ID so observations are comparable over time."
+  - id: llm_price_gpt
+    define: "OpenAI's flagship model's list price on OpenRouter: (3 × the input price + 1 × the output price) ÷ 4, per million tokens."
+    why: "The list price of OpenAI's flagship model on the same 3-to-1 basis. A cut signals competition or cheaper serving; compare it with the other labs' flagships."
+    section: Artificial Intelligence
+    label: GPT-6 Sol, $/M tokens (3:1 blend)
+    inputs: {x: "openrouter:openai/gpt-6-sol"}
+    transform: level
+    unit: "$/M tok"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: PROXY
+    method: "As above."
+  - id: llm_price_gemini
+    define: "Google's flagship model's list price on OpenRouter: (3 × the input price + 1 × the output price) ÷ 4, per million tokens."
+    why: "The list price of Google's flagship model on the same 3-to-1 basis. A cut signals competition or cheaper serving; compare it with the other labs' flagships."
+    section: Artificial Intelligence
+    label: Gemini 4 Argon, $/M tokens (3:1 blend)
+    inputs: {x: "openrouter:google/gemini-4-argon"}
+    transform: level
+    unit: "$/M tok"
+    fmt: usd2
+    color: {direction: neutral, scale: window}
+    classification: PROXY
+    method: "As above."
+  - id: mag7_ret_13w
+    why: "The seven largest U.S. tech companies, most of the AI trade and about a third of the S&P 500's value. Their momentum largely sets the index's direction."
+    section: Artificial Intelligence
+    label: Mag 7 (equal wt) 13-wk return
+    inputs: {x: "basket:mag7"}
+    transform: pct_change
+    params: {days: 91}
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: up_good, scale: fixed, thresholds: [-10, 0, 10]}
+    classification: EXACT_OR_CLOSE
+    method: "13-week total return of an equal-weight, daily-rebalanced basket of AAPL, MSFT, GOOGL, AMZN, META, NVDA, TSLA (adjusted closes)."
+  - id: mag7_corr_spx_13w
+    why: "How closely the Mag 7 move with the whole market. High correlation means the index is effectively a bet on these names; low correlation means the rest of the market is going its own way."
+    section: Artificial Intelligence
+    label: Mag 7 vs S&P 500 13-wk correlation
+    inputs: {a: "basket:mag7", b: "yahoo:SPY:adjclose"}
+    transform: corr_weekly
+    params: {weeks: 13}
+    unit: corr
+    fmt: corr2
+    color: {direction: neutral, scale: fixed, thresholds: [0, 0.6, 1]}
+    classification: EXACT_OR_CLOSE
+    method: "Pearson correlation of 13 non-overlapping weekly (7-calendar-day) total returns: Mag 7 equal-weight basket vs SPY."
+  - id: soxx_ret_13w
+    why: "Chip stocks: the market's most direct read on AI hardware demand. They are cyclical and tend to move first when expectations for tech spending change."
+    section: Artificial Intelligence
+    label: Semiconductors (SOXX) 13-wk return
+    inputs: {x: "yahoo:SOXX:adjclose"}
+    transform: pct_change
+    params: {days: 91}
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: up_good, scale: fixed, thresholds: [-15, 0, 15]}
+    classification: EXACT_OR_CLOSE
+    method: "13-week total return of iShares Semiconductor ETF."
+  - id: smh_rel_spy_13w
+    why: "Whether semiconductors are leading or lagging the market. Leadership means investors are still paying up for the AI build-out; lagging means doubts about its pace or payoff."
+    section: Artificial Intelligence
+    label: SMH vs SPY, 13-wk rel.
+    inputs: {a: "yahoo:SMH:adjclose", b: "yahoo:SPY:adjclose"}
+    transform: relative_return
+    params: {days: 91}
+    unit: pp
+    fmt: chg_pp1
+    color: {direction: up_good, scale: fixed, thresholds: [-10, 0, 10]}
+    classification: EXACT_OR_CLOSE
+    method: "13-week total return of SMH minus that of SPY (percentage points)."
+  - id: ai_vs_ew_13w
+    why: "AI infrastructure (chips, networking, cooling, power) against the average stock. A wide positive gap shows how concentrated enthusiasm is in the build-out; a reversal would be an early sign of fading conviction."
+    section: Artificial Intelligence
+    label: AI infra basket vs equal-wt S&P, 13-wk
+    inputs: {a: "basket:ai_infra", b: "yahoo:RSP:adjclose"}
+    transform: relative_return
+    params: {days: 91}
+    unit: pp
+    fmt: chg_pp1
+    color: {direction: up_good, scale: fixed, thresholds: [-10, 0, 10]}
+    classification: PROXY
+    method: "13-week total return of the configured AI infrastructure basket (NVDA, AVGO, AMD, TSM, MU, ANET, VRT, ORCL, CEG, VST; equal weight) minus RSP (equal-weight S&P 500 ETF)."
+    timmer_match: "Basket composition is this project's choice (config/indicators.yaml -> baskets.ai_infra)."
+
+  # ===================== ENERGY & GEOPOLITICS =====================
+  - id: wti_spot
+    define: "The spot price of West Texas Intermediate crude at Cushing, Oklahoma, in dollars per barrel."
+    why: "The U.S. oil benchmark. Higher oil raises inflation and squeezes consumers' budgets and companies' margins (red when high), though it helps producers. Sudden spikes usually mean a supply shock or geopolitical risk."
+    section: Energy & Geopolitics
+    label: WTI crude spot ($/bbl)
+    inputs: {x: "eia:RWTC"}
+    transform: level
+    unit: "$/bbl"
+    fmt: usd2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "EIA Cushing WTI spot price FOB (not a futures price)."
+  - id: brent_spot
+    define: "The spot price of Brent crude from the North Sea, in dollars per barrel."
+    why: "The global oil benchmark, against which most of the world's crude is priced; it reacts most to Middle East and Russian supply news. The gap to WTI reflects transport costs and regional supply."
+    section: Energy & Geopolitics
+    label: Brent crude spot ($/bbl)
+    inputs: {x: "eia:RBRTE"}
+    transform: level
+    unit: "$/bbl"
+    fmt: usd2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "EIA Europe Brent spot price FOB."
+  - id: wti_chg_1w
+    why: "The week's oil move: supply shocks and geopolitical scares show up here first."
+    section: Energy & Geopolitics
+    label: WTI spot 1-wk change
+    inputs: {x: "eia:RWTC"}
+    transform: pct_change
+    params: {days: 7}
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: down_good, scale: fixed, thresholds: [-8, 0, 8]}
+    classification: EXACT_OR_CLOSE
+    method: "WTI spot / WTI spot as of 7 calendar days earlier - 1."
+  - id: wti_chg_13w
+    why: "The quarter's trend in oil, which reaches gasoline, freight costs and headline inflation over the following months."
+    section: Energy & Geopolitics
+    label: WTI spot 13-wk change
+    inputs: {x: "eia:RWTC"}
+    transform: pct_change
+    params: {days: 91}
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: down_good, scale: fixed, thresholds: [-25, 0, 25]}
+    classification: EXACT_OR_CLOSE
+    method: "WTI spot / WTI spot as of 91 calendar days earlier - 1."
+  - id: wti_m1m2
+    why: "The shape of the futures curve. Positive (backwardation) means oil for delivery now costs more than next month's: supply is tight. Negative (contango) means oversupply, with storage filling up."
+    section: Energy & Geopolitics
+    label: WTI futures M1-M2 spread ($/bbl)
+    inputs: {x: "computed:WTI_M1_M2"}
+    transform: level
+    unit: "$/bbl"
+    fmt: chg_usd2
+    color: {direction: down_good, scale: fixed, thresholds: [-1, 0, 2]}
+    classification: EXACT_OR_CLOSE
+    method: "Front-month minus second-month NYMEX WTI futures (CL) close from Yahoo contract tickers (e.g. CLX26.NYM). Front month = first contract whose CME last trade date is on/after the observation date. Positive = backwardation. History only exists for contracts still listed on Yahoo, so it accumulates going forward."
+  - id: crude_stocks
+    why: "Commercial U.S. crude in storage. Building stocks mean supply is running ahead of demand, which weighs on prices; drawing stocks mean a tightening market. Green when higher, because inventories cushion price spikes."
+    section: Energy & Geopolitics
+    label: US crude inventories ex-SPR (mn bbl)
+    inputs: {x: "eia:WCESTUS1"}
+    transform: level
+    params: {scale: 0.001}
+    unit: mn bbl
+    fmt: dec1
+    color: {direction: up_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "EIA weekly ending stocks excluding SPR, thousand barrels / 1000. Week ending Friday, released the following Wednesday."
+  - id: crude_stocks_pctile
+    why: "Where U.S. inventories sit within the last five years: low percentiles mean a tight market vulnerable to price spikes. Not seasonally adjusted, and stocks normally build in spring and draw in summer."
+    section: Energy & Geopolitics
+    label: Crude inventories, 5-yr percentile
+    inputs: {x: "eia:WCESTUS1"}
+    transform: percentile
+    params: {years: 5}
+    unit: pctile
+    fmt: pct0
+    color: {direction: up_good, scale: fixed, thresholds: [10, 50, 90]}
+    classification: EXACT_OR_CLOSE
+    method: "Percentile rank (0-100) of the latest weekly level within the trailing 5 years of weekly observations (no look-ahead; not seasonally adjusted)."
+  - id: cushing_stocks
+    why: "Stocks at Cushing, Oklahoma, where WTI futures are delivered. Very low levels can squeeze the front-month price up; very high levels can crush it, as in April 2020 when it briefly went negative."
+    section: Energy & Geopolitics
+    label: Cushing crude stocks (mn bbl)
+    inputs: {x: "eia:CUSHING"}
+    transform: level
+    params: {scale: 0.001}
+    unit: mn bbl
+    fmt: dec1
+    color: {direction: up_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "EIA weekly Cushing, OK ending stocks, thousand barrels / 1000 (the WTI delivery hub)."
+  - id: diesel_retail
+    why: "Diesel moves freight, farms and construction, so its price feeds into the cost of almost everything; high diesel acts as a tax on the goods economy."
+    section: Energy & Geopolitics
+    label: US retail diesel ($/gal)
+    inputs: {x: "eia:DIESEL_RETAIL"}
+    transform: level
+    unit: "$/gal"
+    fmt: usd2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "EIA weekly U.S. No. 2 diesel retail price (Monday survey)."
+  - id: ulsd_wholesale
+    why: "The wholesale diesel price in New York Harbor. It leads retail prices by a few weeks, and a gap over crude means refineries are tight."
+    section: Energy & Geopolitics
+    label: NY Harbor ULSD spot, wholesale ($/gal)
+    inputs: {x: "eia:ULSD_NYH"}
+    transform: level
+    unit: "$/gal"
+    fmt: usd2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "EIA New York Harbor ultra-low-sulfur No. 2 diesel spot price (wholesale, not retail)."
+  - id: gasoline_retail
+    why: "What drivers pay at the pump: one of the most visible prices in the economy, shaping inflation expectations and consumer sentiment."
+    section: Energy & Geopolitics
+    label: US retail gasoline ($/gal)
+    inputs: {x: "eia:GASOLINE_RETAIL"}
+    transform: level
+    unit: "$/gal"
+    fmt: usd2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "EIA weekly U.S. all grades, all formulations retail gasoline price."
+  - id: henry_hub
+    define: "The spot price of natural gas at the Henry Hub in Louisiana, in dollars per million British thermal units."
+    why: "The U.S. natural gas benchmark. Gas is the largest fuel for U.S. electricity, so its price drives power and heating costs and many industrial inputs; data centers' power demand adds to gas demand."
+    section: Energy & Geopolitics
+    label: Henry Hub natural gas spot ($/MMBtu)
+    inputs: {x: "eia:RNGWHHD"}
+    transform: level
+    unit: "$/MMBtu"
+    fmt: usd2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "EIA Henry Hub natural gas spot price."
+  - id: gold
+    why: "The classic haven and inflation hedge, also bought by central banks. Rising alongside stocks often reflects worries about deficits or currency debasement; rising while stocks fall is fear."
+    section: Energy & Geopolitics
+    label: Gold, COMEX front-month ($/oz)
+    inputs: {x: "yahoo:GC=F:close"}
+    transform: level
+    unit: "$/oz"
+    fmt: usd0
+    color: {direction: neutral, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "COMEX gold continuous front-month futures close (Yahoo GC=F); a futures price, not LBMA spot."
+  - id: usd_broad
+    why: "The dollar against the currencies of major trading partners. A strong dollar tightens financial conditions worldwide (dollar debts get dearer), lowers U.S. multinationals' overseas profits and weighs on commodities; a weak dollar does the opposite."
+    section: Energy & Geopolitics
+    label: Broad trade-weighted US dollar
+    inputs: {x: "fred:DTWEXBGS"}
+    transform: level
+    unit: index
+    fmt: dec1
+    color: {direction: neutral, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "Federal Reserve nominal broad dollar index (Jan 2006 = 100), FRED DTWEXBGS."
+  - id: copper_gold
+    why: "Copper, an industrial metal tied to growth, against gold, a haven. Rising means markets lean toward growth and risk; falling means defensiveness. It has tended to move with the 10-year Treasury yield."
+    section: Energy & Geopolitics
+    label: Copper / gold ratio (x1000)
+    inputs: {a: "yahoo:HG=F:close", b: "yahoo:GC=F:close"}
+    transform: ratio
+    params: {scale: 1000}
+    unit: ratio
+    fmt: dec2
+    color: {direction: up_good, scale: history}
+    classification: PROXY
+    method: "COMEX copper (USD/lb) / COMEX gold (USD/oz) front-month futures x 1000; rising = growth optimism, falling = defensiveness."
+  - id: usdjpy
+    why: "Dollar against yen. The yen funds many global carry trades (borrow cheaply in yen, invest elsewhere); a sharp yen rally, USD/JPY falling, can force those trades to unwind and shake markets, as in August 2024."
+    section: Energy & Geopolitics
+    label: USD / JPY
+    inputs: {x: "yahoo:JPY=X:close"}
+    transform: level
+    unit: yen
+    fmt: dec1
+    color: {direction: neutral, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "US dollar in Japanese yen (Yahoo FX close); a carry-trade and BoJ-policy gauge."
+  - id: bitcoin
+    why: "A round-the-clock gauge of speculative appetite and liquidity, and often the first market to react on weekends."
+    section: Energy & Geopolitics
+    label: Bitcoin (USD)
+    inputs: {x: "yahoo:BTC-USD:close"}
+    transform: level
+    unit: "$"
+    fmt: usd0
+    color: {direction: neutral, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "Bitcoin price in USD (Yahoo, 24/7 market; value at each date's last print)."
+  - id: france_cds
+    why: "The cost of insuring French government debt against default: a gauge of European fiscal and political risk. Quotes come from dealers and data vendors with no free source, so the row stays empty."
+    section: Energy & Geopolitics
+    label: France 5-yr sovereign CDS
+    transform: unavailable
+    unit: bp
+    fmt: bp0
+    classification: UNAVAILABLE
+    method: "Sovereign CDS quotes come from dealer/IHS Markit data."
+    unavailable_reason: "No lawful free source of CDS quotes was found (S&P Global/IHS Markit, Bloomberg, LSEG are paid). No proxy is shown under this label."
+
+  # =========================== RATES & CREDIT ===========================
+  - id: ust10y
+    define: "The yield on 10-year U.S. Treasury notes (constant maturity), in percent a year."
+    why: "The anchor for mortgages, corporate borrowing and stock valuations. Higher yields tighten financial conditions and lower what future profits are worth today (red when high). It moves with expected Fed policy, inflation and the term premium."
+    section: Rates & Credit
+    label: 10-yr Treasury yield
+    inputs: {x: "fred:DGS10"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "FRED DGS10 (H.15 constant-maturity yield, percent)."
+  - id: ust2y
+    define: "The yield on 2-year U.S. Treasury notes (constant maturity), in percent a year."
+    why: "The bond market's forecast of Fed policy over the next two years: it moves as expectations for rate cuts or hikes change."
+    section: Rates & Credit
+    label: 2-yr Treasury yield
+    inputs: {x: "fred:DGS2"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "FRED DGS2."
+  - id: ust_10s2s
+    why: "The yield curve. Negative (inverted) when two-year yields exceed ten-year ones, which has preceded most U.S. recessions; the recession has often begun after the curve turns positive again, so a re-steepening from inversion is not an all-clear."
+    section: Rates & Credit
+    label: 10-yr minus 2-yr spread (bp)
+    inputs: {a: "fred:DGS10", b: "fred:DGS2"}
+    transform: spread
+    params: {scale: 100}
+    unit: bp
+    fmt: chg_bp0
+    color: {direction: neutral, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "(DGS10 - DGS2) x 100, basis points (equivalent to FRED T10Y2Y x 100)."
+  - id: tips10y
+    define: "The yield on 10-year Treasury Inflation-Protected Securities: the return above inflation, in percent a year."
+    why: "The inflation-adjusted yield: the real cost of money. High real yields weigh on growth stocks, gold and anything valued on distant cash flows."
+    section: Rates & Credit
+    label: 10-yr real (TIPS) yield
+    inputs: {x: "fred:DFII10"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "FRED DFII10."
+  - id: ust10y_nominal_real
+    why: "The 10-year breakeven: the average inflation the bond market expects over ten years. Drifting higher means inflation expectations are loosening, which the Fed watches closely."
+    section: Rates & Credit
+    label: 10-yr nominal minus real yield (bp)
+    inputs: {a: "fred:DGS10", b: "fred:DFII10"}
+    transform: spread
+    params: {scale: 100}
+    unit: bp
+    fmt: bp0
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "(DGS10 - DFII10) x 100 bp: the 10-year breakeven inflation rate implied by on-the-run constant-maturity yields."
+  - id: breakeven5y
+    define: "The 5-year Treasury yield minus the 5-year TIPS yield: the average yearly inflation the bond market expects over five years."
+    why: "Expected inflation over the next five years, more sensitive than the 10-year to oil prices and near-term inflation news."
+    section: Rates & Credit
+    label: 5-yr breakeven inflation
+    inputs: {x: "fred:T5YIE"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "FRED T5YIE."
+  - id: acm_tp10
+    define: "The estimated extra yield on a 10-year Treasury over the expected path of short-term rates (the New York Fed's Adrian-Crump-Moench model), in percent."
+    why: "The extra yield investors demand to hold a 10-year bond rather than rolling short-term bills: pay for uncertainty about inflation, deficits and bond supply. A rising term premium pushes long-term rates up even when the Fed holds still."
+    section: Rates & Credit
+    label: 10-yr term premium (NY Fed ACM)
+    inputs: {x: "nyfed_acm:ACMTP10"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "Adrian-Crump-Moench 10-year term premium, daily, percent (NY Fed ACMTermPremium.xls, sheet 'ACM Daily', column ACMTP10)."
+  - id: cpi_nowcast
+    why: "A daily estimate of this month's CPI inflation (year on year) before it is published, built from oil and gasoline prices and recent inflation. Higher readings make Fed cuts less likely."
+    section: Rates & Credit
+    label: CPI y/y nowcast (Cleveland Fed)
+    inputs: {x: "clevfed:CPI_YOY"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "Cleveland Fed daily nowcast of headline CPI y/y for the current calendar month, as published on each date (real-time vintage)."
+  - id: core_cpi_nowcast
+    define: "The Cleveland Fed's daily estimate of this month's core CPI inflation (excluding food and energy), year on year."
+    why: "The same nowcast for core CPI, excluding food and energy: the underlying trend the Fed focuses on."
+    section: Rates & Credit
+    label: Core CPI y/y nowcast (Cleveland Fed)
+    inputs: {x: "clevfed:CORE_CPI_YOY"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "As above for core CPI."
+  - id: effr
+    define: "The effective federal funds rate: the median rate banks pay to borrow reserves from each other overnight, in percent."
+    why: "The Fed's policy rate in practice: what banks pay to borrow reserves overnight. It moves when the Fed changes its target range."
+    section: Rates & Credit
+    label: Effective fed funds rate
+    inputs: {x: "nyfed:EFFR"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: neutral, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "NY Fed EFFR (volume-weighted median), percent."
+  - id: sofr
+    define: "The Secured Overnight Financing Rate: what it costs to borrow cash overnight against Treasury collateral, in percent."
+    why: "The main overnight rate for borrowing against Treasuries, the benchmark behind trillions of dollars of loans and derivatives. It sits near the Fed's range; jumps mean cash is short in funding markets."
+    section: Rates & Credit
+    label: SOFR
+    inputs: {x: "nyfed:SOFR"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: neutral, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "NY Fed SOFR, percent."
+  - id: sofr99
+    why: "What the most pressed borrowers pay in repo. A jump in the 99th percentile while SOFR itself is calm is an early sign of funding strain at some institutions."
+    section: Rates & Credit
+    label: SOFR 99th percentile
+    inputs: {x: "nyfed:SOFR99"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: down_good, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "99th percentile of SOFR transaction rates, published by the NY Fed (same data as FRED SOFR99)."
+  - id: sofr_iorb
+    why: "SOFR against the rate the Fed pays banks on reserves. SOFR trading above it means cash is getting scarce in repo, usually as reserves shrink; a persistent positive gap was the warning before the September 2019 repo spike."
+    section: Rates & Credit
+    label: SOFR minus IORB (bp)
+    inputs: {a: "nyfed:SOFR", b: "fred:IORB"}
+    transform: spread
+    params: {scale: 100}
+    unit: bp
+    fmt: chg_bp0
+    color: {direction: down_good, scale: fixed, thresholds: [-10, 0, 10]}
+    classification: EXACT_OR_CLOSE
+    method: "(SOFR - interest on reserve balances) x 100 bp; a repo funding-pressure gauge."
+  - id: ig_oas
+    define: "The extra yield of U.S. investment-grade corporate bonds over Treasuries (option-adjusted spread), in basis points (100 bp = 1%)."
+    why: "The extra yield investment-grade companies pay over Treasuries: the market price of corporate credit risk. Widening means lenders want more compensation (stress); tight spreads mean easy credit."
+    section: Rates & Credit
+    label: Investment-grade OAS (bp)
+    inputs: {x: "fred:BAMLC0A0CM"}
+    transform: level
+    params: {scale: 100}
+    unit: bp
+    fmt: bp0
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "ICE BofA US Corporate OAS (FRED BAMLC0A0CM, percent) x 100 = basis points."
+  - id: ig_oas_chg_1w
+    why: "How fast investment-grade spreads are moving: sharp weekly widening is how credit stress first shows."
+    section: Rates & Credit
+    label: IG OAS 1-wk change (bp)
+    inputs: {x: "fred:BAMLC0A0CM"}
+    transform: change
+    params: {days: 7, scale: 100}
+    unit: bp
+    fmt: chg_bp0
+    color: {direction: down_good, scale: fixed, thresholds: [-8, 0, 8]}
+    classification: EXACT_OR_CLOSE
+    method: "(OAS - OAS as of 7 calendar days earlier) x 100 bp."
+  - id: hy_oas
+    define: "The extra yield of U.S. high-yield (junk) corporate bonds over Treasuries (option-adjusted spread), in basis points."
+    why: "The spread on high-yield (junk) bonds, far more sensitive to the economy than investment grade. Above about 500 bp has gone with recessions and credit scares; below about 300 bp is very easy credit."
+    section: Rates & Credit
+    label: High-yield OAS (bp)
+    inputs: {x: "fred:BAMLH0A0HYM2"}
+    transform: level
+    params: {scale: 100}
+    unit: bp
+    fmt: bp0
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "ICE BofA US High Yield OAS (FRED BAMLH0A0HYM2, percent) x 100 = basis points."
+  - id: hy_oas_chg_1w
+    why: "The weekly change in junk-bond spreads: how fast credit risk is being repriced."
+    section: Rates & Credit
+    label: HY OAS 1-wk change (bp)
+    inputs: {x: "fred:BAMLH0A0HYM2"}
+    transform: change
+    params: {days: 7, scale: 100}
+    unit: bp
+    fmt: chg_bp0
+    color: {direction: down_good, scale: fixed, thresholds: [-25, 0, 25]}
+    classification: EXACT_OR_CLOSE
+    method: "(HY OAS - HY OAS as of 7 calendar days earlier) x 100 bp."
+  - id: ust_10s3m
+    why: "The yield-curve measure with the best recession record, used in the NY Fed's recession model. Inversion has come before each U.S. recession of the past 50 years, typically 6 to 18 months ahead: a long-lead warning, not a timer."
+    section: Rates & Credit
+    label: 10-yr minus 3-mo spread (bp)
+    inputs: {a: "fred:DGS10", b: "fred:DGS3MO"}
+    transform: spread
+    params: {scale: 100}
+    unit: bp
+    fmt: chg_bp0
+    color: {direction: neutral, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "(DGS10 - DGS3MO) x 100 bp; the curve measure in the NY Fed's recession-probability model. Negative = inverted."
+  - id: mortgage30
+    why: "What new home buyers pay to borrow: the channel through which rates reach housing activity, home prices and household budgets."
+    section: Rates & Credit
+    label: 30-yr mortgage rate
+    inputs: {x: "fred:MORTGAGE30US"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "Freddie Mac Primary Mortgage Market Survey, 30-year fixed average (weekly, Thursdays)."
+  - id: breakeven5y5y
+    why: "Expected average inflation for the five years starting five years from now, which strips out near-term noise. The Fed reads it as a gauge of whether long-run expectations stay anchored near 2%."
+    section: Rates & Credit
+    label: 5y5y forward inflation expectation
+    inputs: {x: "fred:T5YIFR"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "FRED T5YIFR: expected average inflation over the five years starting five years from now (from TIPS breakevens)."
+  - id: move
+    why: "Expected volatility of Treasuries from options: the bond market's fear gauge. A high MOVE means deep uncertainty about rates, which spilled into stocks and credit in 2022 and in the March 2023 banking stress."
+    section: Rates & Credit
+    label: MOVE index (Treasury volatility)
+    inputs: {x: "yahoo:^MOVE:close"}
+    transform: level
+    unit: index
+    fmt: dec1
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "ICE BofAML MOVE index: options-implied volatility of Treasuries (the bond market's VIX)."
+  - id: ccc_oas
+    why: "Spreads on the weakest borrowers, the first to blow out when credit tightens. CCC spreads widening while the rest of high yield holds steady is an early warning of defaults."
+    section: Rates & Credit
+    label: CCC & lower OAS (bp)
+    inputs: {x: "fred:BAMLH0A3HYC"}
+    transform: level
+    params: {scale: 100}
+    unit: bp
+    fmt: bp0
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "ICE BofA CCC & lower US high-yield OAS (FRED BAMLH0A3HYC, percent) x 100 = basis points; the riskiest credit tier."
+  - id: hyg_ret_13w
+    why: "The most traded high-yield bond ETF. Falling returns show credit stress in real time, including on days when the underlying bonds barely trade."
+    section: Rates & Credit
+    label: High-yield ETF (HYG) 13-wk return
+    inputs: {x: "yahoo:HYG:adjclose"}
+    transform: pct_change
+    params: {days: 91}
+    unit: "%"
+    fmt: chg_pct1
+    color: {direction: up_good, scale: fixed, thresholds: [-3, 0, 3]}
+    classification: EXACT_OR_CLOSE
+    method: "13-week total return of HYG (adjusted close)."
+  - id: hyg_dd_52w
+    why: "How far high-yield bonds are below their past-year high: a running tally of credit losses being priced in."
+    section: Rates & Credit
+    label: HYG % from 52-wk high
+    inputs: {x: "yahoo:HYG:adjclose"}
+    transform: drawdown_window
+    params: {days: 365}
+    unit: "%"
+    fmt: pct1
+    color: {direction: up_good, scale: fixed, thresholds: [-8, -2, 0]}
+    classification: EXACT_OR_CLOSE
+    method: "Total-return drawdown of HYG from its trailing 365-day high."
+  - id: gold_tlt_corr_13w
+    why: "Whether gold and long Treasuries move together. Positive means both are acting as havens from the same fear; negative means investors are choosing between them, often over inflation or deficits."
+    section: Rates & Credit
+    label: Gold vs long Treasuries 13-wk corr.
+    inputs: {a: "yahoo:GLD:adjclose", b: "yahoo:TLT:adjclose"}
+    transform: corr_weekly
+    params: {weeks: 13}
+    unit: corr
+    fmt: corr2
+    color: {direction: neutral, scale: fixed, thresholds: [-0.6, 0, 0.6]}
+    classification: EXACT_OR_CLOSE
+    method: "Pearson correlation of 13 weekly (7-calendar-day) total returns, GLD vs TLT (20+ yr Treasuries)."
+  - id: spx_ust_corr_13w
+    why: "Whether bonds still hedge stocks. Negative (bonds rise when stocks fall) is what makes a stock-and-bond portfolio work. Positive means they fall together, usually when inflation is the main risk, as in 2022."
+    section: Rates & Credit
+    label: S&P 500 vs Treasuries 13-wk corr.
+    inputs: {a: "yahoo:SPY:adjclose", b: "yahoo:IEF:adjclose"}
+    transform: corr_weekly
+    params: {weeks: 13}
+    unit: corr
+    fmt: corr2
+    color: {direction: down_good, scale: fixed, thresholds: [-0.6, 0, 0.6]}
+    classification: EXACT_OR_CLOSE
+    method: "Pearson correlation of 13 weekly (7-calendar-day) total returns, SPY vs IEF (7-10 yr Treasuries). Positive = bonds not hedging equities."
+  - id: owl_dd_52w
+    why: "Blue Owl is a large private-credit lender and data-center financier. Its share price is a traded proxy for sentiment toward private credit, an opaque corner of finance that funds much of the AI build-out."
+    section: Rates & Credit
+    label: Blue Owl (OWL) % from 52-wk high
+    inputs: {x: "yahoo:OWL:adjclose"}
+    transform: drawdown_window
+    params: {days: 365}
+    unit: "%"
+    fmt: pct1
+    color: {direction: up_good, scale: fixed, thresholds: [-40, -15, 0]}
+    classification: PROXY
+    method: "Total-return drawdown of Blue Owl Capital stock from its 365-day high; a market-traded gauge of private-credit sentiment."
+  - id: orcl_dd_52w
+    why: "Oracle has borrowed heavily to build data centers for AI customers such as OpenAI. Its share price is a gauge of how markets view debt-funded AI spending."
+    section: Rates & Credit
+    label: Oracle (ORCL) % from 52-wk high
+    inputs: {x: "yahoo:ORCL:adjclose"}
+    transform: drawdown_window
+    params: {days: 365}
+    unit: "%"
+    fmt: pct1
+    color: {direction: up_good, scale: fixed, thresholds: [-40, -15, 0]}
+    classification: PROXY
+    method: "Total-return drawdown of Oracle stock from its 365-day high (equity, not credit)."
+  - id: orcl_cds
+    why: "The cost of insuring Oracle's debt: the most direct read on credit worries about debt-funded AI spending. Quotes come from dealers and data vendors with no free source, so the row stays empty."
+    section: Rates & Credit
+    label: Oracle 5-yr CDS
+    transform: unavailable
+    unit: bp
+    fmt: bp0
+    classification: UNAVAILABLE
+    method: "Single-name CDS spreads are dealer/IHS Markit data."
+    unavailable_reason: "No lawful free source of single-name CDS quotes; the ORCL equity drawdown row above is a separately labeled equity gauge, not a CDS proxy."
+
+  # ======================== MACRO & LIQUIDITY ========================
+  - id: nfci
+    why: "U.S. financial conditions in one number, built from 105 measures of rates, spreads, volatility and leverage. Negative is looser than average; a rise toward or above zero means conditions are tightening, which slows growth with a lag."
+    section: Macro & Liquidity
+    label: Chicago Fed financial conditions (NFCI)
+    inputs: {x: "fred:NFCI"}
+    transform: level
+    unit: index
+    fmt: dec2
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "National Financial Conditions Index; 0 = average since 1971, negative = looser than average, positive = tighter."
+  - id: fed_balance_sheet
+    why: "The Fed's total assets. Shrinking it (quantitative tightening) drains reserves and liquidity from markets; growing it (asset purchases or emergency lending) adds them."
+    section: Macro & Liquidity
+    label: Fed balance sheet ($tn)
+    inputs: {x: "fred:WALCL"}
+    transform: level
+    params: {scale: 0.000001}
+    unit: "$tn"
+    fmt: dec2
+    color: {direction: neutral, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "Federal Reserve total assets (H.4.1, Wednesday level), USD millions / 1,000,000."
+  - id: bank_reserves
+    why: "The cash banks hold at the Fed: the core of the system's liquidity. As reserves fall toward scarce levels, funding markets get jumpy; watch SOFR minus IORB alongside."
+    section: Macro & Liquidity
+    label: Bank reserves at the Fed ($tn)
+    inputs: {x: "fred:WRESBAL"}
+    transform: level
+    params: {scale: 0.000001}
+    unit: "$tn"
+    fmt: dec2
+    color: {direction: up_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "Reserve balances with Federal Reserve Banks (H.4.1 week average), USD millions / 1,000,000; falling reserves tighten funding markets."
+  - id: on_rrp
+    why: "Excess cash that money-market funds park at the Fed overnight. A large balance cushioned the Fed's balance-sheet runoff; once it is near zero, further runoff comes straight out of bank reserves."
+    section: Macro & Liquidity
+    label: Overnight reverse repo ($bn)
+    inputs: {x: "fred:RRPONTSYD"}
+    transform: level
+    unit: "$bn"
+    fmt: dec1
+    color: {direction: neutral, scale: window}
+    classification: EXACT_OR_CLOSE
+    method: "Fed overnight reverse repo facility usage, USD billions (excess cash parked at the Fed)."
+  - id: jobless_claims
+    why: "New unemployment claims each week: the timeliest read on layoffs. A sustained rise is one of the first signs of a weakening job market; one-week jumps are often weather, holidays or strikes."
+    section: Macro & Liquidity
+    label: Initial jobless claims (k)
+    inputs: {x: "fred:ICSA"}
+    transform: level
+    params: {scale: 0.001}
+    unit: k
+    fmt: int
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "Initial unemployment insurance claims, seasonally adjusted, thousands (week ending Saturday, released the following Thursday)."
+  - id: weekly_econ_index
+    why: "A weekly estimate of real GDP growth (on a four-quarter basis) from ten timely indicators such as jobless claims, fuel sales, retail sales and steel output: a fast read on the economy between GDP releases."
+    section: Macro & Liquidity
+    label: NY Fed Weekly Economic Index
+    inputs: {x: "fred:WEI"}
+    transform: level
+    unit: "%"
+    fmt: pct2
+    color: {direction: up_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "NY Fed WEI: real-activity index scaled to 4-quarter GDP growth (week ending Saturday, released Thursday)."
+  - id: policy_uncertainty
+    why: "How much newspapers write about economic-policy uncertainty: tariffs, taxes, regulation, the Fed. Spikes tend to delay hiring and investment decisions."
+    section: Macro & Liquidity
+    label: Economic policy uncertainty (7-day avg)
+    inputs: {x: "fred:USEPUINDXD"}
+    transform: rolling_mean
+    params: {days: 7}
+    unit: index
+    fmt: int
+    color: {direction: down_good, scale: history}
+    classification: EXACT_OR_CLOSE
+    method: "Baker-Bloom-Davis daily US Economic Policy Uncertainty index (newspaper-based), trailing 7-day mean to damp day-to-day noise."

@@ -1,0 +1,59 @@
+Data center,Date,Construction status,IT power (MW),H100 equivalents
+Colossus 2,2025-02-28,Land clearing begins next to the existing building.,0.0,0.0
+Colossus 2,2025-09-08,"Battery facility connected to the building. 121 air-cooled chillers installed, w",0.0,0.0
+Colossus 2,2025-10-19,Battery facility looks complete (though more might be added). Turbines look conn,239.0,277918.1404749874
+Colossus 2,2026-01-13,"Since October, an array of dry cooling air-cooled condensers has been added (the",239.0,277918.1404749874
+Colossus 2,2026-04-06,The first array of dry cooling air-cooled condensers for Building 1 has been com,490.0,555836.2809499748
+Colossus 2,2026-06-15,"The site is estimated to have at least ~830 MW of GPU server power, with at leas",946.0,1111672.5618999496
+Colossus 2,2027-02-25,Building 3 is estimated to be completed. The site is predicted to have enough po,1531.0,1824153.6129358262
+Anthropic-Amazon New Carlisle,2024-02-09,Land clearing begins in the northern section,0.0,0.0
+Anthropic-Amazon New Carlisle,2024-06-10,Land clearing begins in the southern section,0.0,0.0
+Anthropic-Amazon New Carlisle,2025-05-10,Roof complete on building 11,0.0,0.0
+Anthropic-Amazon New Carlisle,2025-06-23,Buildings 1-7 are operational. Based on all of the roofs being completed for ove,398.0,300151.59171298635
+Anthropic-Amazon New Carlisle,2025-09-26,Roof complete on building 16. Generators are being installed for buildings 8-15.,398.0,300151.59171298635
+Anthropic-Amazon New Carlisle,2025-10-17,"Confirmation that nearly 500,000 chips are operational, which fits buildings 1-7",398.0,300151.59171298635
+Anthropic-Amazon New Carlisle,2025-12-23,"Buildings 8-11 are operational, given it's been over 7 months since their roofs ",626.0,471450.2273875695
+Anthropic-Amazon New Carlisle,2026-02-09,"Buildings 12-16 still have a few generators that look incomplete, so they are un",626.0,471450.2273875695
+Anthropic-Amazon New Carlisle,2026-03-23,"Buildings 12-16 are operational. Based on how long previous buildings took, when",910.0,685912.076806468
+Anthropic-Amazon New Carlisle,2026-06-03,Buildings 17-18 fully roofed but still having surrounding generators/cooling und,910.0,685912.076806468
+Anthropic-Amazon New Carlisle,2026-10-19,Buildings 17-18 are operational. This is an estimate based on a rule of thumb of,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2028-03-17,Buildings 19-32 are operational. This is an estimate based on how long Buildings,1925.0,1746038.4032339565
+Microsoft Fairwater Atlanta,2023-04-09,Land clearing begins for southern part (Building 1-2),0.0,0.0
+Microsoft Fairwater Atlanta,2025-10-14,Building 1 and 2 are [operational](https://news.microsoft.com/source/features/ai,321.0,387981.94436584134
+Microsoft Fairwater Atlanta,2026-02-13,Building 4 roof is complete and all mechanical equipment appears to be installed,321.0,387981.94436584134
+Microsoft Fairwater Atlanta,2026-05-15,"Building 4 still has some equipment strewn around the perimeter, so we think it ",321.0,387981.94436584134
+Microsoft Fairwater Atlanta,2026-06-14,Building 3 and 4 are operational.,636.0,768768.7220818596
+Colossus 1,2024-04-24,"Construction starts with a road added on site, retrofitting a former Electrolux ",0.0,0.0
+Colossus 1,2024-08-11,First [significant/useful training workload](https://x.ai/colossus) on 25k H100s,35.0,25000.0
+Colossus 1,2024-09-02,[100k H100s online](https://archive.is/z39uN).,139.0,100000.0
+Colossus 1,2025-02-17,150k H100s and 50k H200s online. This is roughly when [Musk](https://archive.is/,278.0,200000.0
+Colossus 1,2025-03-06,Second substation almost connected (red cables),278.0,
+Colossus 1,2025-07-22,30k B200s [added](https://archive.is/oHQSA) (in GB200 configuration).,340.0,275795.85649317835
+Colossus 1,2025-09-17,"Third substation looks completed, but it doesn't appear to be connected to the b",268.0,209125.31581606873
+Colossus 1,2025-10-19,There is still construction visible in the third substation yard and next to the,268.0,209125.31581606873
+Colossus 1,2025-11-07,Third substation was expected to power the building in Fall.,340.0,275795.85649317835
+Colossus 1,2026-02-11,"All air-cooled chillers have been disconnected and/or removed from the site, lea",340.0,275795.85649317835
+Colossus 1,2026-05-06,Anthropic [announces](https://www.anthropic.com/news/higher-limits-spacex) their,340.0,275795.85649317835
+Colossus 1,2026-06-01,"We assume that Anthropic has started using Colossus 1 now, since the announcemen",340.0,275795.85649317835
+Colossus 1,2026-06-15,No major changes to the data center since February. Solar panels have been place,340.0,275795.85649317835
+QTS Richmond 1,2023-10-01,"Land cleared for site expansion, some materials down at substation site. We assu",0.0,0.0
+QTS Richmond 1,2023-11-02,Building 1 and 2 retrofitting has begun (see [Google Earth](https://earth.google,0.0,0.0
+QTS Richmond 1,2024-01-29,"Building 1 (retrofitted) is operational. This is based on it looking complete, a",47.0,33855.482566953004
+QTS Richmond 1,2024-06-23,Building 2 (retrofitted) is operational. This is based on Building 2 looking com,94.0,67710.96513390601
+QTS Richmond 1,2025-02-04,"Building 3 is operational, based on the building looking complete and the carpar",142.0,125821.1217786761
+QTS Richmond 1,2025-06-03,"Building 4 is operational, based on a complete building and full carpark in a [G",190.0,183931.27842344617
+QTS Richmond 1,2025-11-19,"Building 5 is operational, based on a complete building and full carpark in a [G",238.0,242546.7407781708
+QTS Richmond 1,2025-12-31,No changes to the site since November 2025.,238.0,242546.7407781708
+QTS Richmond 1,2026-02-13,No changes to the site since December 2025.,238.0,242546.7407781708
+Google Papillion,2020-03-04,Land clearing begins for Building 1 of expansion.,0.0,0.0
+Google Papillion,2022-10-16,Building 2 under construction. Building 3 begins construction. ,0.0,0.0
+Google Papillion,2023-01-23,Building 1 assumed operational due to vapor from cooling towers. Building 2 4/7 ,79.0,21424.962102071753
+Google Papillion,2024-02-15,Building 2 assumed operational due to vapor from cooling towers. Building 3 5/7 ,79.0,21424.962102071753
+Google Papillion,2024-08-03,Building 3 looks operational.,237.0,100555.83628094998
+Google Papillion,2025-11-03,Land cleared for Building 4 and 5.,237.0,100555.83628094998
+Google Papillion,2026-05-04,"Building 4 shell mostly complete, Building 5 steel framing is underway.",237.0,100555.83628094998
+Meta Hyperion,2024-12-20,Land clearing begins.,0.0,0.0
+Meta Hyperion,2025-10-19,"Foundations are underway for the main buildings, and the overall layout aligns w",0.0,0.0
+Meta Hyperion,2026-04-19,Building 1 and 2 roof is finished and cooling is at an advanced stage of install,0.0,0.0
+Meta Hyperion,2026-12-01,New [power stations](https://drive.google.com/file/d/1D4eUHwEuirNi0g3IU_xGOti3Pc,0.0,0.0
+Meta Hyperion,2028-01-01,"First phase is operational, based on a [Meta blog post](https://drive.google.com",1632.0,4142944.4163719052

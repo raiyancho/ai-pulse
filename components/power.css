@@ -1,0 +1,14 @@
+/* Power: stance tags (pushback, mixed, enabling), the findings list, the state table's density, and the hurdle lists. */
+.stance{display:inline-block;min-width:16px;margin-right:3px;padding:0 4px;font-size:10px;font-weight:700;line-height:14px;text-align:center;text-transform:uppercase;border:1px solid}
+.stance-pushback{color:var(--warn);background:var(--warn-bg);border-color:var(--warn-line)}
+.stance-mixed{color:var(--ink-2);background:var(--head);border-color:var(--line)}
+.stance-enabling{color:var(--link);background:var(--bg-alt);border-color:var(--line)}
+.power-findings li{margin:2px 0;line-height:1.45}
+.power-states .tbl th,.power-states .tbl td{padding:2px 6px}
+.hurdle-list{margin:0;padding-left:16px;font-size:12px;line-height:1.5}
+.hurdle-list li{margin:2px 0;white-space:normal}
+.power .sub-head{font-size:12px;font-weight:700;margin:4px 0}
+.power .lede-text{font-size:13px;line-height:1.5;color:var(--ink-2);max-width:980px}
+.power .writeup{margin:0;padding:6px 8px 6px 26px}
+.power .tbl td.wide-text{white-space:normal;min-width:280px;max-width:480px;line-height:1.35}
+.power .tbl td.wrap{white-space:normal;min-width:120px;max-width:240px;line-height:1.35}

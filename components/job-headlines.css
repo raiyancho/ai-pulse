@@ -1,0 +1,16 @@
+/* AI job headlines on the Employment tab (components/job-headlines.tsx). */
+.jobnews-tallies{margin:0 0 6px;padding:0;list-style:none}
+.jobnews-tallies li{margin:1px 0}
+.jobnews-years{display:flex;flex-wrap:wrap;gap:2px 14px;margin:0 0 6px}
+.jobnews-filters{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 6px}
+.jobnews-search{border:1px solid var(--field-border);background:var(--field);color:var(--ink);padding:1px 6px;font-size:12px;width:170px}
+.jobnews-tip{border:1px solid var(--rule);background:var(--bg);padding:4px 7px;font-size:11px;max-width:320px;white-space:normal}
+.jobnews-scroll{max-height:560px;overflow:auto}
+.jobnews-table td{vertical-align:top}
+.tbl td.jobnews-what{white-space:normal;min-width:320px;max-width:540px}
+.jobnews-what>span{display:block}
+.jobnews-head{font-weight:600}
+.tbl td.jobnews-company{white-space:normal;min-width:90px;max-width:160px}
+.tbl td.jobnews-source{white-space:normal;min-width:100px;max-width:180px}
+.jobnews-picked>td{background:var(--hover)}
+.jobnews-table td.nowrap{white-space:nowrap}

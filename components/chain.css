@@ -1,0 +1,41 @@
+/* Supply chain map: the stages as columns of basket tiles joined by arrows, then a table of one-line rows (Portfolio Lab's
+   holdings look), each with its basket's colour bar on the left. */
+.chain-resources{padding:3px 8px;font-size:12px;color:var(--ink-2);border-bottom:1px solid var(--line)}
+.chain-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.chain-search{width:240px;border:1px solid var(--field-border);background:var(--field);padding:1px 6px;font-size:12px}
+.chain-map{display:grid;grid-template-columns:minmax(0,1fr) 16px minmax(0,1fr) 16px minmax(0,1fr) 16px minmax(0,1fr);gap:0 4px;padding:6px 8px 8px;border-bottom:1px solid var(--line)}
+.chain-stage{display:flex;flex-direction:column;gap:3px;min-width:0}
+.chain-stage-title{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+.chain-arrow{align-self:center;text-align:center;color:var(--faint);font-size:14px}
+.chain-tile{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:2px 3px 2px 6px;border:1px solid var(--line);border-left:5px solid;background:var(--panel);text-align:left;cursor:pointer;min-width:0}
+.chain-tile:hover{border-color:var(--rule)}
+.chain-tile:focus-visible{outline:2px solid var(--link);outline-offset:1px}
+.chain-tile-name{font-size:12px;font-weight:700;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.chain-tile-count{font-weight:400;color:var(--ink-2)}
+/* Only the return is shaded (green or red by its size), so the basket's name stays on a plain tile. */
+.chain-tile-ret{font-size:12px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap;padding:1px 5px;min-width:58px;text-align:right}
+/* Every row one line: long text is cut with an ellipsis (hover or open the row for all of it). The description column takes
+   whatever width is left (the max-width: 0 trick), so the table never grows past the box. */
+.chain-table td.chain-what{max-width:0;width:44%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chain-table td.name{max-width:160px}
+.chain-table td.chain-basket{max-width:130px;overflow:hidden;text-overflow:ellipsis}
+.chain-table td.chain-sym{width:1%}
+.chain-table tr.chain-group>td{background:var(--bg-alt);font-weight:400}
+.chain-table tr.chain-group.open>td:not(.swatch):not(.heat){background:var(--head)}
+.chain-table tr.chain-company.open>td:not(.swatch):not(.heat){background:var(--hover)}
+.chain-table tr.chain-detail>td.swatch{padding:0}
+.chain-table tr.chain-detail>td:not(.swatch){white-space:normal;padding:4px 8px 6px 24px}
+.chain-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 16px;font-size:12px;line-height:1.35}
+.chain-detail-grid>div:last-child{grid-column:1/-1}
+@media (max-width:900px){
+ .chain-map{grid-template-columns:1fr}
+ .chain-arrow{display:none}
+ .chain-search{width:100%}
+ .chain-table td.chain-what{min-width:200px}
+ .chain-detail-grid{grid-template-columns:1fr}
+}
+/* The names you hold (from Portfolio Lab): the Held column, the basket tiles' totals and the Held only switch. */
+.chain-tile-held{font-size:11px;font-weight:700;color:var(--link);white-space:nowrap;margin-left:auto;font-variant-numeric:tabular-nums}
+.chain-tile-held::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:3px;vertical-align:1px}
+.chain-held-only{display:inline-flex;align-items:center;gap:4px;font-size:12px;white-space:nowrap;cursor:pointer}
+.chain-table tr.held td.chain-sym strong{color:var(--link)}

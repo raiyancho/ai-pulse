@@ -1,0 +1,105 @@
+{
+ "success": true,
+ "access": "public-3mo",
+ "startDate": "2026-10-01",
+ "endDate": "2026-10-16",
+ "count": 16,
+ "data": [
+  {
+   "date": "2026-10-01",
+   "lab": "anthropic",
+   "indexPerMtok": 4.3493,
+   "computedAt": "2026-10-02T12:01:08.599Z"
+  },
+  {
+   "date": "2026-10-02",
+   "lab": "anthropic",
+   "indexPerMtok": 4.4536,
+   "computedAt": "2026-10-03T12:02:09.781Z"
+  },
+  {
+   "date": "2026-10-03",
+   "lab": "anthropic",
+   "indexPerMtok": 6.1226,
+   "computedAt": "2026-10-04T12:03:16.306Z"
+  },
+  {
+   "date": "2026-10-04",
+   "lab": "anthropic",
+   "indexPerMtok": 8.1343,
+   "computedAt": "2026-10-05T12:03:38.407Z"
+  },
+  {
+   "date": "2026-10-05",
+   "lab": "anthropic",
+   "indexPerMtok": 4.619,
+   "computedAt": "2026-10-06T12:01:47.729Z"
+  },
+  {
+   "date": "2026-10-06",
+   "lab": "anthropic",
+   "indexPerMtok": 5.1162,
+   "computedAt": "2026-10-07T12:02:34.244Z"
+  },
+  {
+   "date": "2026-10-07",
+   "lab": "anthropic",
+   "indexPerMtok": 7.1372,
+   "computedAt": "2026-10-08T12:02:53.454Z"
+  },
+  {
+   "date": "2026-10-08",
+   "lab": "anthropic",
+   "indexPerMtok": 8.7385,
+   "computedAt": "2026-10-09T12:03:08.005Z"
+  },
+  {
+   "date": "2026-10-09",
+   "lab": "anthropic",
+   "indexPerMtok": 6.8855,
+   "computedAt": "2026-10-10T12:01:40.357Z"
+  },
+  {
+   "date": "2026-10-10",
+   "lab": "anthropic",
+   "indexPerMtok": 5.9834,
+   "computedAt": "2026-10-11T12:01:55.599Z"
+  },
+  {
+   "date": "2026-10-11",
+   "lab": "anthropic",
+   "indexPerMtok": 8.8813,
+   "computedAt": "2026-10-12T12:02:07.649Z"
+  },
+  {
+   "date": "2026-10-12",
+   "lab": "anthropic",
+   "indexPerMtok": 4.2329,
+   "computedAt": "2026-10-13T12:01:43.858Z"
+  },
+  {
+   "date": "2026-10-13",
+   "lab": "anthropic",
+   "indexPerMtok": 8.2923,
+   "computedAt": "2026-10-14T12:01:46.292Z"
+  },
+  {
+   "date": "2026-10-14",
+   "lab": "anthropic",
+   "indexPerMtok": 5.448,
+   "computedAt": "2026-10-15T12:03:31.594Z"
+  },
+  {
+   "date": "2026-10-15",
+   "lab": "anthropic",
+   "indexPerMtok": 4.7213,
+   "computedAt": "2026-10-16T12:02:11.756Z"
+  },
+  {
+   "date": "2026-10-16",
+   "lab": "anthropic",
+   "indexPerMtok": 4.589,
+   "computedAt": "2026-10-17T12:01:59.542Z"
+  }
+ ]
+}

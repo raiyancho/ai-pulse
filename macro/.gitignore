@@ -1,0 +1,32 @@
+# Python (.venv may be a symlink to another copy's virtualenv, hence no trailing slash)
+.venv
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Secrets (.env.example is the template and stays in Git, despite AI Pulse's .env* rule)
+.env
+!.env.example
+
+# Durable history: data/history/ stays on this Mac (8 MB, rewritten daily, and some sources' terms forbid redistribution);
+# the working database is rebuilt from it
+data/history/
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/cache/
+data/.run.lock
+
+# Logs
+logs/
+
+# macOS
+.DS_Store
+
+# Generated outputs (rewritten by every run; AI Pulse imports output/market_heatmap.json)
+output/*
+!output/.gitkeep

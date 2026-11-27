@@ -1,0 +1,499 @@
+{
+ "offers": [
+  {
+   "id": 56322670,
+   "gpu_name": "H100 NVL",
+   "num_gpus": 1,
+   "dph_total": 3.028888888888881,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Virginia, US"
+  },
+  {
+   "id": 31183489,
+   "gpu_name": "H100 NVL",
+   "num_gpus": 1,
+   "dph_total": 3.0865185185185187,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 31183483,
+   "gpu_name": "H100 NVL",
+   "num_gpus": 2,
+   "dph_total": 6.166518518518519,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 45716568,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 1,
+   "dph_total": 1.0022222222222221,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "United Kingdom, GB"
+  },
+  {
+   "id": 52216315,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 1,
+   "dph_total": 0.9355555555555555,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "United Kingdom, GB"
+  },
+  {
+   "id": 45716574,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 2,
+   "dph_total": 2.002222222222222,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "United Kingdom, GB"
+  },
+  {
+   "id": 55221910,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 2,
+   "dph_total": 1.2614814814814814,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Estonia, EE"
+  },
+  {
+   "id": 54026820,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 1,
+   "dph_total": 0.7348148148148149,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 54030196,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 1,
+   "dph_total": 0.42962962962962964,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "California, US"
+  },
+  {
+   "id": 46709200,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 1,
+   "dph_total": 0.6688888888888889,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Massachusetts, US"
+  },
+  {
+   "id": 40796927,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 1,
+   "dph_total": 0.5078518518518518,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Japan, JP"
+  },
+  {
+   "id": 54030198,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 2,
+   "dph_total": 0.8562962962962963,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "California, US"
+  },
+  {
+   "id": 36878336,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 1,
+   "dph_total": 0.7348148148148149,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Slovenia, SI"
+  },
+  {
+   "id": 54026806,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 2,
+   "dph_total": 1.4681481481481482,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 52216387,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 2,
+   "dph_total": 1.8688888888888886,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "United Kingdom, GB"
+  },
+  {
+   "id": 29019380,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 1,
+   "dph_total": 1.0959999999999999,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 54858897,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 1,
+   "dph_total": 0.9888888888888888,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "United Arab Emirates, AE"
+  },
+  {
+   "id": 51341854,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 4,
+   "dph_total": 2.671851851851852,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Georgia, US"
+  },
+  {
+   "id": 50262229,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 1,
+   "dph_total": 2.136296296296296,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Germany, DE"
+  },
+  {
+   "id": 51341856,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 2,
+   "dph_total": 1.3385185185185184,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Georgia, US"
+  },
+  {
+   "id": 54538002,
+   "gpu_name": "H100 NVL",
+   "num_gpus": 1,
+   "dph_total": 2.6688888888888886,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Bulgaria, BG"
+  },
+  {
+   "id": 53572347,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 1,
+   "dph_total": 1.329436962962963,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "North Carolina, US"
+  },
+  {
+   "id": 54538000,
+   "gpu_name": "H100 NVL",
+   "num_gpus": 2,
+   "dph_total": 5.335555555555556,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Bulgaria, BG"
+  },
+  {
+   "id": 47130298,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 1,
+   "dph_total": 0.8022222222222222,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Singapore, SG"
+  },
+  {
+   "id": 53572330,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 2,
+   "dph_total": 2.65279562962963,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "North Carolina, US"
+  },
+  {
+   "id": 50491378,
+   "gpu_name": "H100 PCIE",
+   "num_gpus": 1,
+   "dph_total": 2.588681481481481,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 54822825,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 2,
+   "dph_total": 1.0688888888888888,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Japan, JP"
+  },
+  {
+   "id": 54467131,
+   "gpu_name": "H100 PCIE",
+   "num_gpus": 1,
+   "dph_total": 2.3489966962962963,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "South Africa, ZA"
+  },
+  {
+   "id": 55898115,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 2,
+   "dph_total": 4.002222222222223,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Germany, DE"
+  },
+  {
+   "id": 54322826,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 1,
+   "dph_total": 2.1622222222222223,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "India, IN"
+  },
+  {
+   "id": 54030200,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 4,
+   "dph_total": 1.7096296296296298,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "California, US"
+  },
+  {
+   "id": 55269933,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 4,
+   "dph_total": 2.6214814814814815,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Estonia, EE"
+  },
+  {
+   "id": 54445030,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 2,
+   "dph_total": 1.0688888888888888,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Japan, JP"
+  },
+  {
+   "id": 54467139,
+   "gpu_name": "H100 PCIE",
+   "num_gpus": 2,
+   "dph_total": 4.690814029629629,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "South Africa, ZA"
+  },
+  {
+   "id": 56042637,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 1,
+   "dph_total": 0.44296296296296295,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "California, US"
+  },
+  {
+   "id": 55863212,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 4,
+   "dph_total": 3.3651851851851853,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Mississippi, US"
+  },
+  {
+   "id": 56321895,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 1,
+   "dph_total": 2.4014814814814813,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Japan, JP"
+  },
+  {
+   "id": 54149943,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 1,
+   "dph_total": 0.5355555555555556,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "New York, US"
+  },
+  {
+   "id": 40877050,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 8,
+   "dph_total": 7.2585185185185175,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Georgia, US"
+  },
+  {
+   "id": 54098339,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 8,
+   "dph_total": 3.8451851851851857,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "California, US"
+  },
+  {
+   "id": 54445032,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 4,
+   "dph_total": 2.1355555555555554,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Japan, JP"
+  },
+  {
+   "id": 56321905,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 2,
+   "dph_total": 4.801481481481481,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Japan, JP"
+  },
+  {
+   "id": 44397664,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 1,
+   "dph_total": 0.7348148148148149,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 44397670,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 2,
+   "dph_total": 1.4681481481481482,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 41555523,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 2,
+   "dph_total": 6.274222222222222,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 41555525,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 4,
+   "dph_total": 12.540888888888889,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 44397663,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 4,
+   "dph_total": 2.934814814814815,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 41555531,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 1,
+   "dph_total": 3.140888888888889,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Czechia, CZ"
+  },
+  {
+   "id": 56321365,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 4,
+   "dph_total": 9.601481481481482,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Japan, JP"
+  },
+  {
+   "id": 43131367,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 2,
+   "dph_total": 5.335555555555556,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "France, FR"
+  },
+  {
+   "id": 43131368,
+   "gpu_name": "A100 SXM4",
+   "num_gpus": 1,
+   "dph_total": 2.6688888888888886,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "France, FR"
+  },
+  {
+   "id": 56042644,
+   "gpu_name": "A100 PCIE",
+   "num_gpus": 8,
+   "dph_total": 3.522962962962963,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "California, US"
+  },
+  {
+   "id": 56321366,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 8,
+   "dph_total": 19.20148148148148,
+   "rentable": true,
+   "verified": null,
+   "geolocation": "Japan, JP"
+  },
+  {
+   "id": 36346701,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 2,
+   "dph_total": 23.575555555555557,
+   "rentable": true,
+   "verified": null,
+   "geolocation": ", US"
+  },
+  {
+   "id": 36346698,
+   "gpu_name": "H100 SXM",
+   "num_gpus": 4,
+   "dph_total": 47.14888888888889,
+   "rentable": true,
+   "verified": null,
+   "geolocation": ", US"
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "data": [
+  {
+   "id": "anthropic/claude-haiku-5.5",
+   "canonical_slug": "anthropic/claude-haiku-5.5-20261007",
+   "name": "Anthropic: Claude Haiku 5.5",
+   "created": 1791397883,
+   "context_length": 1000000,
+   "pricing": {
+    "prompt": "0.0000001",
+    "completion": "0.0000005",
+    "web_search": "0.01",
+    "input_cache_read": "0.00000001",
+    "input_cache_write": "0.000000125",
+    "input_cache_write_1h": "0.0000002",
+    "overrides": [
+     {
+      "min_prompt_tokens": 100000,
+      "prompt": "0.0000005",
+      "completion": "0.0000025",
+      "input_cache_read": "0.00000005",
+      "input_cache_write": "0.000000625",
+      "input_cache_write_1h": "0.000001"
+     }
+    ]
+   }
+  },
+  {
+   "id": "anthropic/claude-opus-5.5",
+   "canonical_slug": "anthropic/claude-opus-5.5-20260921",
+   "name": "Anthropic: Claude Opus 5.5",
+   "created": 1790094732,
+   "context_length": 1000000,
+   "pricing": {
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "web_search": "0.01",
+    "input_cache_read": "0.0000002",
+    "input_cache_write": "0.000005",
+    "input_cache_write_1h": "0.000008"
+   }
+  },
+  {
+   "id": "openai/gpt-6-astra",
+   "canonical_slug": "openai/gpt-6-astra-20260903",
+   "name": "OpenAI: GPT-6 Astra",
+   "created": 1788552838,
+   "context_length": 1050000,
+   "pricing": {
+    "prompt": "0.00001",
+    "completion": "0.00005",
+    "web_search": "0.01",
+    "input_cache_read": "0.000001",
+    "input_cache_write": "0.0000125",
+    "overrides": [
+     {
+      "min_prompt_tokens": 272000,
+      "prompt": "0.00002",
+      "completion": "0.000075",
+      "input_cache_read": "0.000002",
+      "input_cache_write": "0.000025"
+     }
+    ]
+   }
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "canonical_slug": "z-ai/glm-5.3-flash-20260826",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "created": 1787752741,
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.0000000285",
+    "completion": "0.0000000923",
+    "input_cache_read": "0.0000000285"
+   }
+  },
+  {
+   "id": "openai/gpt-5.5",
+   "canonical_slug": "openai/gpt-5.5-20260423",
+   "name": "OpenAI: GPT-5.5",
+   "created": 1777051893,
+   "context_length": 1050000,
+   "pricing": {
+    "prompt": "0.000005",
+    "completion": "0.00003",
+    "web_search": "0.01",
+    "input_cache_read": "0.0000005",
+    "overrides": [
+     {
+      "min_prompt_tokens": 272000,
+      "prompt": "0.00001",
+      "completion": "0.000045",
+      "input_cache_read": "0.000001"
+     }
+    ]
+   }
+  },
+  {
+   "id": "deepseek/deepseek-v3.2",
+   "canonical_slug": "deepseek/deepseek-v3.2-20251201",
+   "name": "DeepSeek: DeepSeek V3.2",
+   "created": 1764594642,
+   "context_length": 163840,
+   "pricing": {
+    "prompt": "0.00000026",
+    "completion": "0.00000038",
+    "input_cache_read": "0.00000013"
+   }
+  },
+  {
+   "id": "openai/gpt-5",
+   "canonical_slug": "openai/gpt-5-2025-08-07",
+   "name": "OpenAI: GPT-5",
+   "created": 1754587413,
+   "context_length": 400000,
+   "pricing": {
+    "prompt": "0.00000125",
+    "completion": "0.00001",
+    "web_search": "0.01",
+    "input_cache_read": "0.000000125"
+   }
+  },
+  {
+   "id": "openai/gpt-5:batch",
+   "canonical_slug": "openai/gpt-5-2025-08-07",
+   "name": "OpenAI: GPT-5 (batch)",
+   "created": 1754587413,
+   "context_length": 400000,
+   "pricing": {
+    "prompt": "0.000000625",
+    "completion": "0.000005",
+    "web_search": "0.01",
+    "input_cache_read": "0.0000000625"
+   }
+  },
+  {
+   "id": "openai/gpt-5-mini",
+   "canonical_slug": "openai/gpt-5-mini-2025-08-07",
+   "name": "OpenAI: GPT-5 Mini",
+   "created": 1754587407,
+   "context_length": 400000,
+   "pricing": {
+    "prompt": "0.00000025",
+    "completion": "0.000002",
+    "web_search": "0.01",
+    "input_cache_read": "0.000000025"
+   }
+  },
+  {
+   "id": "openai/gpt-oss-120b",
+   "canonical_slug": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "created": 1754414231,
+   "context_length": 131072,
+   "pricing": {
+    "prompt": "0.000000013",
+    "completion": "0.000000049"
+   }
+  },
+  {
+   "id": "google/gemini-2.5-pro",
+   "canonical_slug": "google/gemini-2.5-pro",
+   "name": "Google: Gemini 2.5 Pro",
+   "created": 1750169544,
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.00000125",
+    "completion": "0.00001",
+    "image": "0.00000125",
+    "audio": "0.00000125",
+    "input_audio_cache": "0.000000125",
+    "web_search": "0.014",
+    "internal_reasoning": "0.00001",
+    "input_cache_read": "0.000000125",
+    "input_cache_write": "0.000000375",
+    "overrides": [
+     {
+      "min_prompt_tokens": 200000,
+      "prompt": "0.0000025",
+      "completion": "0.000015",
+      "audio": "0.0000025",
+      "input_audio_cache": "0.00000025",
+      "input_cache_read": "0.00000025"
+     }
+    ]
+   }
+  },
+  {
+   "id": "openai/o3",
+   "canonical_slug": "openai/o3-2025-04-16",
+   "name": "OpenAI: o3",
+   "created": 1744823457,
+   "context_length": 200000,
+   "pricing": {
+    "prompt": "0.000002",
+    "completion": "0.000008",
+    "web_search": "0.01",
+    "input_cache_read": "0.0000005"
+   }
+  },
+  {
+   "id": "microsoft/phi-4",
+   "canonical_slug": "microsoft/phi-4",
+   "name": "Microsoft: Phi 4",
+   "created": 1736489872,
+   "context_length": 16384,
+   "pricing": {
+    "prompt": "0.00000007",
+    "completion": "0.00000014"
+   }
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "canonical_slug": "meta-llama/llama-3.3-70b-instruct",
+   "name": "Meta: Llama 3.3 70B Instruct",
+   "created": 1733506137,
+   "context_length": 131072,
+   "pricing": {
+    "prompt": "0.0000001",
+    "completion": "0.00000032"
+   }
+  },
+  {
+   "id": "openai/gpt-4o-mini",
+   "canonical_slug": "openai/gpt-4o-mini",
+   "name": "OpenAI: GPT-4o-mini",
+   "created": 1721260800,
+   "context_length": 128000,
+   "pricing": {
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000075"
+   }
+  },
+  {
+   "id": "openai/gpt-4o",
+   "canonical_slug": "openai/gpt-4o",
+   "name": "OpenAI: GPT-4o",
+   "created": 1715558400,
+   "context_length": 128000,
+   "pricing": {
+    "prompt": "0.0000025",
+    "completion": "0.00001",
+    "input_cache_read": "0.00000125"
+   }
+  },
+  {
+   "id": "openai/gpt-4",
+   "canonical_slug": "openai/gpt-4",
+   "name": "OpenAI: GPT-4",
+   "created": 1685232000,
+   "context_length": 8191,
+   "pricing": {
+    "prompt": "0.00003",
+    "completion": "0.00006"
+   }
+  },
+  {
+   "id": "google/gemma-4-31b-it:free",
+   "canonical_slug": "google/gemma-4-31b-it-20260402",
+   "name": "Google: Gemma 4 31B (free)",
+   "created": 1775148486,
+   "context_length": 262144,
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   }
+  }
+ ]
+}

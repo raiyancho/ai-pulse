@@ -1,0 +1,81 @@
+# Global settings for the market heatmap pipeline.
+
+timezone: America/New_York
+exchange_calendar: XNYS          # NYSE trading calendar (exchange_calendars)
+
+paths:
+  data_dir: data
+  database: data/market_heatmap.db
+  history_dir: data/history       # durable, committed CSV store (source of truth across runs)
+  cache_dir: data/cache           # disposable HTTP / download cache
+  output_dir: output
+  log_dir: logs
+
+history:
+  # Raw series are backfilled from this many years before today (2y display history
+  # + enough look-back for 200-day MAs, 52-week highs and 5-year percentiles).
+  backfill_years: 6
+  # On incremental updates, re-request this many days before the last stored date so
+  # late revisions are captured.
+  incremental_overlap_days: 21
+  # Trailing window used for historical percentiles / color thresholds.
+  percentile_years: 5
+  min_obs_for_percentile: 60
+
+display:
+  daily_sessions: 20      # columns in the daily heatmap
+  weekly_weeks: 17        # columns in the weekly heatmap
+  latest_on: right        # right = read left to right, newest day in the far-right column; left = newest first
+  excel_snapshot: true     # also save output/market_heatmap.xlsx (the dashboard's Download Excel button)
+  dashboard_start: "2026-01-01"   # the HTML dashboard shows every session/week since this date (PNGs keep the counts above)
+  show_unavailable_rows_in_png: false   # unavailable rows are listed in a footnote instead
+  dpi: 200
+
+colors:
+  # directional | percentile | neutral   (see docs/methodology.md)
+  mode: directional
+  history_quantiles: [0.10, 0.50, 0.90]
+  palette:
+    good: "#63BE7B"       # classic heatmap green
+    mid: "#FFFFFF"
+    bad: "#F8696B"        # classic heatmap red
+    neutral_low: "#8EB4E3"
+    neutral_high: "#F4B183"
+    na: "#EDEDED"
+
+staleness:
+  # A value is flagged stale (dagger) when (column date - observation date) exceeds
+  # stale_after_days, and is shown as N/A when it exceeds max_age_days.
+  daily:    {stale_after_days: 4,  max_age_days: 14}
+  weekly:   {stale_after_days: 13, max_age_days: 35}
+  monthly:  {stale_after_days: 45, max_age_days: 100}
+  quarterly: {stale_after_days: 150, max_age_days: 200}
+  snapshot: {stale_after_days: 4,  max_age_days: 10}
+
+http:
+  timeout_seconds: 45
+  max_retries: 4
+  backoff_base_seconds: 1.5
+  min_interval_seconds: 0.25     # per-host politeness delay
+  user_agent: "market-heatmap/0.1 (personal research dashboard)"
+
+snapshots:
+  # Fill past LLM-price days from Internet Archive captures of the same OpenRouter endpoint.
+  openrouter_archive_backfill: true
+  archive_max_days: 400
+
+consensus:
+  min_coverage: 0.90             # share of constituents that must return consensus data
+
+sec_earnings:
+  min_coverage: 0.70             # share of constituents with 8 quarters of filings for a quarter to count
+
+breadth:
+  backfill_years: 2              # 500 tickers: 2y of breadth history (+200-day warm-up)
+  min_coverage: 0.90             # below this the breadth value is rejected (not shown)
+  warn_coverage: 0.98            # below this the value is flagged in the quality report
+  settle_days: 5                 # breadth values older than this are frozen (point-in-time going forward)
+
+validation:
+  min_ok_indicators: 20          # `validate` fails if fewer indicators are OK/STALE
+  max_daily_zscore: 10           # day-over-day changes larger than this many sigmas are flagged SUSPECT

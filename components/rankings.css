@@ -1,0 +1,13 @@
+/* The Demand page's rankings box (components/rankings.tsx). Class names carry an rk- prefix. */
+.rk-pair{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
+.rk-pair>div{display:flex;flex-direction:column;gap:8px;min-width:0}
+.rk-tbl td small{display:block;font-size:11px;color:var(--muted)}
+.rk-tbl tr.rk-ai td{background:var(--bg-alt)}
+.rk-tbl td:first-child.number{width:32px;color:var(--ink-2)}
+.rk-lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px 16px}
+.rk-lists h4{font-size:12px;font-weight:700;margin-bottom:2px}
+.rk-list{margin:0;padding:0;list-style:none;font-size:12px}
+.rk-list li{display:flex;justify-content:space-between;gap:8px;padding:2px 0;border-bottom:1px solid var(--line-soft)}
+.rk-list li>span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rk-list li>span:last-child{white-space:nowrap}
+@media(max-width:900px){.rk-pair{grid-template-columns:minmax(0,1fr)}}

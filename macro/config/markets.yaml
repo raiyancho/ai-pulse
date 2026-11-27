@@ -1,0 +1,76 @@
+# Prediction-market rows. Each entry tracks exactly ONE market contract on ONE
+# platform. Similar-sounding markets on different platforms are kept as separate
+# rows on purpose: their resolution rules differ (see the Data Quality sheet,
+# which stores each market's question and rules).
+#
+# To track a new event, add an entry with the platform's market identifier:
+#   kalshi:     market ticker (e.g. CONTROLH-2026-D) + its series_ticker (CONTROLH)
+#   polymarket: numeric Gamma market id (e.g. 562802) + outcome to track ("Yes")
+# Find ids with:  market-heatmap markets search "house 2026"
+#
+# Once a market closes or resolves the pipeline stops requesting new prices,
+# keeps the history, and labels the row with its status.
+#
+# Probability definition (stored per observation):
+#   kalshi:     daily candle close of the last traded YES price (USD 0-1) x 100;
+#               if no trade that day, the midpoint of the closing YES bid/ask.
+#   polymarket: last CLOB price-history point of each US/Eastern calendar day for
+#               the outcome token (the platform's displayed probability) x 100.
+
+markets:
+  - key: kalshi_house_dem_2026
+    why: "The market's probability that Democrats win the House in the November 2026 midterms. House control decides which tax, spending and regulatory bills can pass and how much gridlock to expect. Kalshi and Polymarket contracts have different rules, so a gap between them is not free money."
+    platform: kalshi
+    market_id: CONTROLH-2026-D
+    series_ticker: CONTROLH
+    label: "House 2026: Democrats win (Kalshi)"
+    direction: neutral
+  - key: poly_house_dem_2026
+    why: "The market's probability that Democrats control the House after the 2026 midterms. House control decides which tax, spending and regulatory bills can pass and how much gridlock to expect. Compare with the Kalshi row; the contracts' rules differ."
+    platform: polymarket
+    market_id: "562802"
+    outcome: "Yes"
+    label: "House 2026: Democrats control (Polymarket)"
+    direction: neutral
+  - key: kalshi_senate_dem_2026
+    why: "The market's probability that Democrats win the Senate in 2026. Senate control decides which bills pass and who is confirmed, including Fed governors and judges."
+    platform: kalshi
+    market_id: CONTROLS-2026-D
+    series_ticker: CONTROLS
+    label: "Senate 2026: Democrats win (Kalshi)"
+    direction: neutral
+  - key: poly_senate_dem_2026
+    why: "The market's probability that Democrats control the Senate after 2026. Senate control decides which bills pass and who is confirmed, including Fed governors and judges. Compare with the Kalshi row."
+    platform: polymarket
+    market_id: "562793"
+    outcome: "Yes"
+    label: "Senate 2026: Democrats control (Polymarket)"
+    direction: neutral
+  - key: kalshi_fed_dec26_hike25
+    why: "The probability that the Fed raises rates by 0.25 points at its December 2026 meeting. Higher means traders expect inflation to force tighter policy: red when higher, as it is a headwind for stocks and bonds."
+    platform: kalshi
+    market_id: KXFEDDECISION-26DEC-H25
+    series_ticker: KXFEDDECISION
+    label: "Fed Dec-2026: hike 25bp (Kalshi)"
+    direction: down_good
+  - key: poly_fed_dec26_hike25
+    why: "The probability that the Fed raises rates by 0.25 points in December 2026, on Polymarket's rules. Higher means traders expect inflation to force tighter policy; compare with the Kalshi row and the 2-year yield."
+    platform: polymarket
+    market_id: "3215008"
+    outcome: "Yes"
+    label: "Fed Dec-2026: hike 25bp (Polymarket)"
+    direction: down_good
+  - key: kalshi_recession_2026
+    why: "The market's probability that a U.S. recession starts in 2026, as dated by the NBER. A crowd-sourced cross-check on the yield curve, jobless claims and credit spreads."
+    platform: kalshi
+    market_id: KXRECSSNBER-26
+    series_ticker: KXRECSSNBER
+    label: "US recession starts in 2026, NBER (Kalshi)"
+    direction: down_good
+  - key: poly_recession_2026
+    why: "The market's probability of a U.S. recession by the end of 2026, on Polymarket's rules. A crowd-sourced cross-check on the yield curve, jobless claims and credit spreads; compare with the Kalshi row."
+    platform: polymarket
+    market_id: "609655"
+    outcome: "Yes"
+    label: "US recession by end-2026 (Polymarket)"
+    direction: down_good

@@ -1,0 +1,21 @@
+# Copy to .dev.vars and fill in, then relaunch. Never commit .dev.vars.
+
+# SEC EDGAR asks every automated request to name who is calling, with a contact (their fair-access policy), for example
+# "AI Pulse Jane Doe jane@example.com". Without it the Compute & capex source stays off.
+SEC_USER_AGENT=""
+
+# Optional: Cloudflare Radar's AI data on the Demand page (AI crawlers' traffic and purposes, generative AI services' rank).
+# Create a free token at dash.cloudflare.com/profile/api-tokens: Create Token > Create Custom Token, permission
+# Account > Radar > Read (if Radar is not offered or reads fail, also User > User Details > Read), then paste it here.
+# Without it the Radar source stays off.
+CLOUDFLARE_API_TOKEN=
+
+# Optional: open AI Pulse from your phone over Tailscale (private to your own devices). Put your Mac's Tailscale name here,
+# e.g. your-mac.tail1234.ts.net (several: comma-separated), relaunch, then run on the Mac:
+#   tailscale serve --bg --https=8444 http://127.0.0.1:5174
+# Leave empty to keep the app reachable from this Mac only. Never use `tailscale funnel` (that makes it public).
+PULSE_ALLOWED_HOSTS=""
+
+# Optional: where Portfolio Lab runs, for the names you hold on the Supply chain and Markets pages (percentages only). Only
+# this Mac's loopback addresses are accepted. Leave empty for the usual http://127.0.0.1:5173.
+PORTFOLIO_LAB_URL=""

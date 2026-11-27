@@ -1,0 +1,61 @@
+{
+  "name": "ai-pulse",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/run-framework.mjs dev",
+    "build": "node scripts/run-framework.mjs build",
+    "start": "node scripts/serve.mjs",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "db:setup": "node scripts/setup-db.mjs",
+    "news:import": "node scripts/import-feed.mjs",
+    "macro:refresh": "node --import tsx scripts/macro-refresh.ts",
+    "public:export": "node scripts/public-export.mjs",
+    "tracker": "node --import tsx scripts/tracker.ts",
+    "health": "node scripts/health.mjs",
+    "backup": "node scripts/backup.mjs",
+    "server:install": "node scripts/server-agent.mjs install",
+    "server:uninstall": "node scripts/server-agent.mjs uninstall",
+    "server:start": "node scripts/server-agent.mjs start",
+    "server:stop": "node scripts/server-agent.mjs stop",
+    "server:restart": "node scripts/server-agent.mjs restart"
+  },
+  "dependencies": {
+    "lucide-react": "^1.31.0",
+    "next": "16.3.4",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "recharts": "^3.8.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.37.1",
+    "@cloudflare/workers-types": "4.20260515.1",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.26",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.3.4",
+    "react-server-dom-webpack": "19.2.6",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vinext": "1.0.0-beta.5",
+    "vite": "8.0.13",
+    "wrangler": "4.92.0",
+    "tsx": "4.22.1"
+  },
+  "type": "module",
+  "overrides": {
+    "miniflare": {
+      "sharp": "0.35.4"
+    }
+  }
+}

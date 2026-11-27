@@ -1,0 +1,3267 @@
+{
+ "about": "Reported revenue of Anthropic and OpenAI, each figure with its sources: run-rates (annualized revenue at a moment), revenue booked over a period, and projections. Started from a curated research sheet, each point checked and extended against public pages (paywalled articles through their headlines, snippets or outlets quoting them), plus the revenue in Anthropic's Form S-1 (SEC EDGAR, Oct 26, 2026). Origins and confidence follow the README's Frontier labs section; superseded: the point that replaced a figure.",
+ "updated": "2026-10-28",
+ "points": [
+  {
+   "id": "anthropic-rr-2023-10-01-100m",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 100000000,
+   "qualifier": "about",
+   "asOf": "2023-10-01",
+   "period": null,
+   "projects": null,
+   "reported": "2023-10-03",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openai-rival-anthropic-in-talks-to-raise-2-billion-from-google-others-as-ai-arms-race-accelerates",
+     "date": "2023-10-03",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic in Talks to Raise $2 Billion From Google and Others Just Days After Amazon Investment"
+    },
+    {
+     "outlet": "Reuters (via Investing.com)",
+     "url": "https://investing.com/news/stock-market-news/anthropic-forecasts-more-than-850-million-in-annualized-revenue-rate-by-2024end--report-3263745",
+     "date": "2023-12-26",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic forecasts more than $850 million in annualized revenue rate by 2024-end - report"
+    }
+   ],
+   "note": "Told some investors it was generating revenue at a $100M annualized rate. Company later put start-2024 run-rate at $87M."
+  },
+  {
+   "id": "anthropic-proj-rr-2023-200m",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 200000000,
+   "qualifier": null,
+   "asOf": "2023-12-31",
+   "period": null,
+   "projects": "run-rate",
+   "reported": "2023-10-03",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openai-rival-anthropic-in-talks-to-raise-2-billion-from-google-others-as-ai-arms-race-accelerates",
+     "date": "2023-10-03",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic in Talks to Raise $2 Billion From Google and Others Just Days After Amazon Investment"
+    },
+    {
+     "outlet": "Synthedia (citing The Information)",
+     "url": "https://synthedia.substack.com/p/anthropic-is-in-talks-for-another",
+     "date": "2023-12-22",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic is in Talks for another $750 Million in Funding and a 4.5x Rise in Valuation"
+    }
+   ],
+   "note": "Projected $200M annualized pace by end-2023 (told investors, Oct 2023). Company later put start-2024 run-rate at $87M."
+  },
+  {
+   "id": "anthropic-rev-2023-41m",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 41000000.0,
+   "qualifier": null,
+   "asOf": "2023-12-31",
+   "period": "2023",
+   "projects": null,
+   "reported": "2026-10-26",
+   "sources": [
+    {
+     "outlet": "SEC EDGAR (Form S-1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "date": "2026-10-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic, PBC: Form S-1 registration statement"
+    }
+   ],
+   "note": "Audited, year ended Dec 31, 2023."
+  },
+  {
+   "id": "anthropic-rr-2024-01-01-87m",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 87000000,
+   "qualifier": null,
+   "asOf": "2024-01-01",
+   "period": null,
+   "projects": null,
+   "reported": "2025-09-26",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+     "date": "2025-09-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Chris Ciauri named Managing Director of International"
+    }
+   ],
+   "note": "Company retrospective: run-rate grew 'from $87 million at the start of 2024' to over $5B in August 2025."
+  },
+  {
+   "id": "anthropic-proj-rr-2024-500m",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 500000000,
+   "qualifier": null,
+   "asOf": "2024-12-31",
+   "period": null,
+   "projects": "run-rate",
+   "reported": "2023-12-22",
+   "sources": [
+    {
+     "outlet": "Synthedia (citing The Information)",
+     "url": "https://synthedia.substack.com/p/anthropic-is-in-talks-for-another",
+     "date": "2023-12-22",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic is in Talks for another $750 Million in Funding and a 4.5x Rise in Valuation"
+    },
+    {
+     "outlet": "Reuters (via Investing.com)",
+     "url": "https://investing.com/news/stock-market-news/anthropic-forecasts-more-than-850-million-in-annualized-revenue-rate-by-2024end--report-3263745",
+     "date": "2023-12-26",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic forecasts more than $850 million in annualized revenue rate by 2024-end - report"
+    }
+   ],
+   "note": "Told investors ~Sept 2023 it expected $500M annualized by end-2024; earliest confirmed public mention Dec 2023."
+  },
+  {
+   "id": "anthropic-proj-rr-2024-850m",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 850000000,
+   "qualifier": "over",
+   "asOf": "2024-12-31",
+   "period": null,
+   "projects": "run-rate",
+   "reported": "2023-12-26",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/anthropic-projects-at-least-850-million-in-annualized-revenue-rate-next-year",
+     "date": "2023-12-26",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Projects at Least $850 Million in Annualized Revenue Rate Next Year"
+    },
+    {
+     "outlet": "Reuters (via Investing.com)",
+     "url": "https://investing.com/news/stock-market-news/anthropic-forecasts-more-than-850-million-in-annualized-revenue-rate-by-2024end--report-3263745",
+     "date": "2023-12-26",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic forecasts more than $850 million in annualized revenue rate by 2024-end - report"
+    },
+    {
+     "outlet": "TipRanks / The Fly",
+     "url": "https://www.tipranks.com/news/the-fly/anthropic-sees-850m-in-annualized-revenue-by-2024-end-the-information-says",
+     "date": "2023-12-26",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic sees $850M in annualized revenue by 2024-end, The Information says"
+    }
+   ],
+   "note": "Projected more than $850M annualized revenue by end-2024; some insiders thought $1B possible."
+  },
+  {
+   "id": "anthropic-proj-rev-2024-1b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 1000000000,
+   "qualifier": "about",
+   "asOf": "2024-12-31",
+   "period": "2024",
+   "projects": "revenue",
+   "reported": "2024-09-24",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/video/2024/09/24/ai-startup-anthropic-expects-revenue-surge-as-it-ramps-up-competition-with-openai.html",
+     "date": "2024-09-24",
+     "origin": "CNBC",
+     "attribution": "report",
+     "title": "AI startup Anthropic expects revenue surge as it ramps up competition with OpenAI"
+    },
+    {
+     "outlet": "Simon Willison (quoting CNBC)",
+     "url": "https://simonwillison.net/2024/Oct/23/cnbc/",
+     "date": "2024-10-23",
+     "origin": "CNBC",
+     "attribution": "report",
+     "title": "Quoting CNBC (Deirdre Bosa)"
+    },
+    {
+     "outlet": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4152779-amazon-backed-anthropic-on-track-to-generate-1b-in-revenue-this-year-report",
+     "date": "2024-09-24",
+     "origin": "CNBC",
+     "attribution": "report",
+     "title": "Amazon-backed Anthropic on track to generate $1B in revenue this year: report"
+    }
+   ],
+   "note": "CNBC, citing a document: expecting about $1B in 2024 revenue. S-1 shows $386M; likely a run-rate target."
+  },
+  {
+   "id": "anthropic-rev-2024-381m",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 381000000,
+   "qualifier": null,
+   "asOf": "2024-12-31",
+   "period": "2024",
+   "projects": null,
+   "reported": "2026-01-22",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/anthropic-lowers-profit-margin-projection-revenue-skyrockets",
+     "date": "2026-01-22",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Lowers Profit Margin Projection as Revenue Skyrockets"
+    },
+    {
+     "outlet": "Tiger Brokers / Deep News (citing The Information)",
+     "url": "https://www.itiger.com/news/1154519858",
+     "date": "2026-01-22",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Revenue Soars as Anthropic Lowers Gross Margin Forecast"
+    }
+   ],
+   "note": "The Information: 2025 revenue nearly 12x 2024's $381M. S-1 reports 2024 revenue of $386M.",
+   "superseded": "anthropic-rev-2024-386m"
+  },
+  {
+   "id": "anthropic-rev-2024-386m",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 386000000.0,
+   "qualifier": null,
+   "asOf": "2024-12-31",
+   "period": "2024",
+   "projects": null,
+   "reported": "2026-10-26",
+   "sources": [
+    {
+     "outlet": "SEC EDGAR (Form S-1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "date": "2026-10-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic, PBC: Form S-1 registration statement"
+    }
+   ],
+   "note": "Audited; up from $41M in 2023."
+  },
+  {
+   "id": "anthropic-rr-2024-12-31-1b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 1000000000,
+   "qualifier": "about",
+   "asOf": "2024-12-31",
+   "period": null,
+   "projects": null,
+   "reported": "2025-01-22",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/01/22/google-agrees-to-new-1-billion-investment-in-anthropic.html",
+     "date": "2025-01-22",
+     "origin": "CNBC",
+     "attribution": "report",
+     "title": "Google agrees to new $1 billion investment in Anthropic"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-03-03/anthropic-finalizes-megaround-at-61-5-billion-valuation",
+     "date": "2025-03-03",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic Finalizes Megaround at $61.5 Billion Valuation"
+    },
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/anthropics-claude-drives-strong-revenue-growth-while-powering-manus-sensation",
+     "date": "2025-03-11",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic's Claude Drives Strong Revenue Growth While Powering Manus Sensation"
+    },
+    {
+     "outlet": "Reuters (via texxr)",
+     "url": "https://texxr.com/886345/anthropic-hits-3b-annualized-revenue",
+     "date": "2025-05-30",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Anthropic hits $3B annualized revenue"
+    },
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+     "date": "2025-09-02",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic raises $13B Series F at $183B post-money valuation"
+    },
+    {
+     "outlet": "Dwarkesh Podcast",
+     "url": "https://www.dwarkesh.com/p/dario-amodei-2",
+     "date": "2026-02-13",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Dario Amodei interview (Dwarkesh Patel)"
+    }
+   ],
+   "note": "Annualized ~$1B in December 2024 per CNBC, Reuters, Bloomberg, The Information; company says ~$1B at start of 2025."
+  },
+  {
+   "id": "anthropic-rr-2025-01-07-875m",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 875000000,
+   "qualifier": "about",
+   "asOf": "2025-01-07",
+   "period": null,
+   "projects": null,
+   "reported": "2025-01-07",
+   "sources": [
+    {
+     "outlet": "Maginative (citing WSJ)",
+     "url": "https://www.maginative.com/article/anthropic-in-talks-to-raise-2-billion-at-a-60-billion-valuation/",
+     "date": "2025-01-07",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "Anthropic in Talks to Raise $2 Billion at a $60 Billion Valuation"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/amp/2025/01/07/anthropic-in-talks-to-raise-funding-at-60-billion-valuation.html",
+     "date": "2025-01-07",
+     "origin": "CNBC",
+     "attribution": "report",
+     "title": "Anthropic in talks to raise funding at $60 billion valuation"
+    }
+   ],
+   "note": "WSJ and CNBC: annualized revenue 'recently hit' ~$875M, short of a $1B target; conflicts slightly with ~$1B December figures."
+  },
+  {
+   "id": "anthropic-rr-2025-02-24-1_2b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 1200000000,
+   "qualifier": "about",
+   "asOf": "2025-02-24",
+   "period": null,
+   "projects": null,
+   "reported": "2025-02-24",
+   "sources": [
+    {
+     "outlet": "TechCrunch (citing WSJ)",
+     "url": "https://techcrunch.com/2025/02/24/anthropic-reportedly-ups-its-next-funding-round-to-3-5b/",
+     "date": "2025-02-24",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "Anthropic reportedly ups its next funding round to $3.5B"
+    }
+   ],
+   "note": "WSJ, via TechCrunch: recently hit about $1.2B annualized revenue during Series E talks."
+  },
+  {
+   "id": "anthropic-rr-2025-03-05-1_4b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 1400000000,
+   "qualifier": null,
+   "asOf": "2025-03-05",
+   "period": null,
+   "projects": null,
+   "reported": "2025-03-11",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/briefings/anthropic-reaches-1-4-billion-in-annualized-revenue",
+     "date": "2025-03-11",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Reaches $1.4 Billion in Annualized Revenue"
+    },
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/anthropics-claude-drives-strong-revenue-growth-while-powering-manus-sensation",
+     "date": "2025-03-11",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic's Claude Drives Strong Revenue Growth While Powering Manus Sensation"
+    },
+    {
+     "outlet": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4419473-anthropic-reaches-1_4b-in-annualized-revenue-report",
+     "date": "2025-03-11",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic reaches $1.4B in annualized revenue: report"
+    }
+   ],
+   "note": "$1.4B annualized 'as of earlier this month' (early March), up from $1B at end-2024. Paywalled; headlines and snippets only."
+  },
+  {
+   "id": "anthropic-rev-2025-Q1-376m",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 376000000.0,
+   "qualifier": null,
+   "asOf": "2025-03-31",
+   "period": "2025-Q1",
+   "projects": null,
+   "reported": "2026-10-26",
+   "sources": [
+    {
+     "outlet": "SEC EDGAR (Form S-1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "date": "2026-10-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic, PBC: Form S-1 registration statement"
+    }
+   ],
+   "note": "Unaudited quarterly results in the S-1."
+  },
+  {
+   "id": "anthropic-rr-2025-03-31-2b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 2000000000,
+   "qualifier": "about",
+   "asOf": "2025-03-31",
+   "period": null,
+   "projects": null,
+   "reported": "2025-05-16",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/05/16/anthropic-ai-credit-facility.html",
+     "date": "2025-05-16",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic closes $2.5 billion credit facility as Wall Street continues plunging money into AI boom"
+    },
+    {
+     "outlet": "Reuters (via CNBC)",
+     "url": "https://www.cnbc.com/2025/05/30/anthropic-hits-3-billion-in-annualized-revenue-on-business-demand-for-ai.html",
+     "date": "2025-05-30",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Anthropic hits $3 billion in annualized revenue on business demand for AI"
+    }
+   ],
+   "note": "Company confirmed $2B annualized in Q1 2025 (CNBC); Reuters sources: crossed $2B around end of March."
+  },
+  {
+   "id": "anthropic-rr-2025-05-30-3b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 3000000000,
+   "qualifier": "about",
+   "asOf": "2025-05-30",
+   "period": null,
+   "projects": null,
+   "reported": "2025-05-30",
+   "sources": [
+    {
+     "outlet": "Reuters (via CNBC)",
+     "url": "https://www.cnbc.com/2025/05/30/anthropic-hits-3-billion-in-annualized-revenue-on-business-demand-for-ai.html",
+     "date": "2025-05-30",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Anthropic hits $3 billion in annualized revenue on business demand for AI"
+    },
+    {
+     "outlet": "texxr (citing Reuters)",
+     "url": "https://texxr.com/886345/anthropic-hits-3b-annualized-revenue",
+     "date": "2025-05-31",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Anthropic hits $3B annualized revenue"
+    }
+   ],
+   "note": "Reuters (two sources), also carried by CNBC: about $3B annualized at end of May 2025."
+  },
+  {
+   "id": "anthropic-rev-2025-Q2-787m",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 787000000.0,
+   "qualifier": null,
+   "asOf": "2025-06-30",
+   "period": "2025-Q2",
+   "projects": null,
+   "reported": "2026-10-26",
+   "sources": [
+    {
+     "outlet": "SEC EDGAR (Form S-1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "date": "2026-10-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic, PBC: Form S-1 registration statement"
+    }
+   ],
+   "note": "Unaudited quarterly results in the S-1."
+  },
+  {
+   "id": "anthropic-rev-2025-H1-1_163b",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 1163000000.0,
+   "qualifier": null,
+   "asOf": "2025-06-30",
+   "period": "2025-H1",
+   "projects": null,
+   "reported": "2026-10-26",
+   "sources": [
+    {
+     "outlet": "SEC EDGAR (Form S-1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "date": "2026-10-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic, PBC: Form S-1 registration statement"
+    }
+   ],
+   "note": "Six months ended June 30, 2025."
+  },
+  {
+   "id": "anthropic-rr-2025-07-01-4b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 4000000000,
+   "qualifier": "about",
+   "asOf": "2025-07-01",
+   "period": null,
+   "projects": null,
+   "reported": "2025-07-01",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/anthropic-revenue-hits-4-billion-annual-pace-competition-cursor-intensifies",
+     "date": "2025-07-01",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Revenue Hits $4 Billion Annual Pace as Competition With Cursor Intensifies"
+    },
+    {
+     "outlet": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4464440-anthropic-reaches-4b-in-annualized-revenue-report",
+     "date": "2025-07-01",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic reaches $4B in annualized revenue: report"
+    },
+    {
+     "outlet": "Storyboard18 (citing Bloomberg)",
+     "url": "https://www.storyboard18.com/amp/digital/anthropic-eyes-170-billion-valuation-as-revenue-soars-up-77869.htm",
+     "date": "2025-07-30",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic eyes $170 Billion valuation as revenue soars up"
+    }
+   ],
+   "note": "The Information: $4B annual pace (~$333M/month). Bloomberg separately reported ~$4B ARR in early July."
+  },
+  {
+   "id": "anthropic-rr-2025-07-31-5b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 5000000000,
+   "qualifier": "about",
+   "asOf": "2025-07-31",
+   "period": null,
+   "projects": null,
+   "reported": "2025-07-29",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-07-29/anthropic-nears-deal-to-raise-funding-at-170-billion-valuation",
+     "date": "2025-07-29",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic Nears Funding at $170 Billion Valuation"
+    },
+    {
+     "outlet": "Storyboard18 (citing Bloomberg)",
+     "url": "https://www.storyboard18.com/amp/digital/anthropic-eyes-170-billion-valuation-as-revenue-soars-up-77869.htm",
+     "date": "2025-07-30",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic eyes $170 Billion valuation as revenue soars up"
+    }
+   ],
+   "note": "Bloomberg: ARR climbed to about $5B by end of July, from ~$4B earlier in month. Company later said over $5B in August."
+  },
+  {
+   "id": "anthropic-rr-2025-08-31-5b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 5000000000,
+   "qualifier": "over",
+   "asOf": "2025-08-31",
+   "period": null,
+   "projects": null,
+   "reported": "2025-09-02",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+     "date": "2025-09-02",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic raises $13B Series F at $183B post-money valuation"
+    },
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+     "date": "2025-09-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Chris Ciauri named Managing Director of International"
+    },
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/exclusive-anthropic-aims-nearly-triple-170234463.html",
+     "date": "2025-10-15",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Exclusive-Anthropic aims to nearly triple annualized revenue in 2026, sources say"
+    }
+   ],
+   "note": "Company: run-rate 'reached over $5 billion' by August 2025 (Series F post; repeated Sept 26 and to Reuters)."
+  },
+  {
+   "id": "anthropic-rev-2025-Q3-1_382b",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 1382000000.0,
+   "qualifier": null,
+   "asOf": "2025-09-30",
+   "period": "2025-Q3",
+   "projects": null,
+   "reported": "2026-10-26",
+   "sources": [
+    {
+     "outlet": "SEC EDGAR (Form S-1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "date": "2026-10-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic, PBC: Form S-1 registration statement"
+    }
+   ],
+   "note": "Unaudited quarterly results in the S-1."
+  },
+  {
+   "id": "anthropic-rr-2025-10-21-7b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 7000000000,
+   "qualifier": "about",
+   "asOf": "2025-10-21",
+   "period": null,
+   "projects": null,
+   "reported": "2025-10-15",
+   "sources": [
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/exclusive-anthropic-aims-nearly-triple-170234463.html",
+     "date": "2025-10-15",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Exclusive-Anthropic aims to nearly triple annualized revenue in 2026, sources say"
+    },
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",
+     "date": "2025-10-21",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Statement from Dario Amodei on American AI leadership"
+    }
+   ],
+   "note": "Anthropic told Reuters run-rate was approaching $7B in October; Amodei statement: $1B to $7B run rate over nine months."
+  },
+  {
+   "id": "anthropic-proj-rev-2025-2_2b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 2200000000,
+   "qualifier": null,
+   "asOf": "2025-12-31",
+   "period": "2025",
+   "projects": "revenue",
+   "reported": "2025-02-12",
+   "sources": [
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/anthropic-projects-soaring-growth-34-002016708.html",
+     "date": "2025-02-12",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic sees revenue potentially soaring to $34.5 billion in 2027, The Information reports"
+    },
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/anthropic-projects-soaring-growth-to-34-5-billion-in-2027-revenue",
+     "date": "2025-02-12",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Projects Soaring Growth to $34.5 Billion in 2027 Revenue"
+    }
+   ],
+   "note": "Base case: 2025 revenue $2.2B (company projection reported by The Information, via Reuters)."
+  },
+  {
+   "id": "anthropic-proj-rev-2025-3_7b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 3700000000,
+   "qualifier": "under",
+   "asOf": "2025-12-31",
+   "period": "2025",
+   "projects": "revenue",
+   "reported": "2025-02-12",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/anthropic-projects-soaring-growth-to-34-5-billion-in-2027-revenue",
+     "date": "2025-02-12",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Projects Soaring Growth to $34.5 Billion in 2027 Revenue"
+    }
+   ],
+   "note": "Upper case: up to $3.7B 2025 revenue. Snippet only; 'under' marks an upper bound."
+  },
+  {
+   "id": "anthropic-proj-rev-2025-4_7b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 4700000000,
+   "qualifier": "about",
+   "asOf": "2025-12-31",
+   "period": "2025",
+   "projects": "revenue",
+   "reported": "2025-11-04",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/anthropic-projects-70-billion-revenue-17-billion-cash-flow-2028",
+     "date": "2025-11-04",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Projects $70 Billion in Revenue, $17 Billion in Cash Flow in 2028"
+    },
+    {
+     "outlet": "The Decoder (citing The Information)",
+     "url": "https://the-decoder.com/anthropic-is-betting-on-an-audacious-leap-from-4-7-billion-to-70-billion-in-revenue-by-2028/",
+     "date": "2025-11-09",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic is betting on an audacious leap from $4.7 billion to $70 billion in revenue by 2028"
+    }
+   ],
+   "note": "Nov 2025 projection for 2025 revenue (~$4.7B); later cut to ~$4.5B. S-1 shows $4,585M."
+  },
+  {
+   "id": "anthropic-proj-rr-2025-9b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 9000000000,
+   "qualifier": "about",
+   "asOf": "2025-12-31",
+   "period": null,
+   "projects": "run-rate",
+   "reported": "2025-07-29",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-07-29/anthropic-nears-deal-to-raise-funding-at-170-billion-valuation",
+     "date": "2025-07-29",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic Nears Funding at $170 Billion Valuation"
+    },
+    {
+     "outlet": "Storyboard18 (citing Bloomberg)",
+     "url": "https://www.storyboard18.com/amp/digital/anthropic-eyes-170-billion-valuation-as-revenue-soars-up-77869.htm",
+     "date": "2025-07-30",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic eyes $170 Billion valuation as revenue soars up"
+    },
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/exclusive-anthropic-aims-nearly-triple-170234463.html",
+     "date": "2025-10-15",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Exclusive-Anthropic aims to nearly triple annualized revenue in 2026, sources say"
+    }
+   ],
+   "note": "Target ~$9B ARR by end-2025 (Bloomberg, July 2025); Reuters (Oct 2025): internal goal of $9B, on track. Achieved."
+  },
+  {
+   "id": "anthropic-rev-2025-Q4-2_04b",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 2040000000.0,
+   "qualifier": null,
+   "asOf": "2025-12-31",
+   "period": "2025-Q4",
+   "projects": null,
+   "reported": "2026-10-26",
+   "sources": [
+    {
+     "outlet": "SEC EDGAR (Form S-1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "date": "2026-10-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic, PBC: Form S-1 registration statement"
+    }
+   ],
+   "note": "Unaudited quarterly results in the S-1."
+  },
+  {
+   "id": "anthropic-rev-2025-4_5b",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 4500000000,
+   "qualifier": "about",
+   "asOf": "2025-12-31",
+   "period": "2025",
+   "projects": null,
+   "reported": "2026-01-22",
+   "sources": [
+    {
+     "outlet": "Tiger Brokers / Deep News (citing The Information)",
+     "url": "https://www.itiger.com/news/1154519858",
+     "date": "2026-01-22",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Revenue Soars as Anthropic Lowers Gross Margin Forecast"
+    },
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/anthropic-hikes-2026-revenue-forecast-20-delays-will-go-cash-flow-positive",
+     "date": "2026-01-27",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Hikes 2026 Revenue Forecast 20% but Delays When It Will Go Cash Flow Positive"
+    }
+   ],
+   "note": "The Information: ~$4.5B 2025 revenue (December estimate, below earlier ~$4.7B forecast). S-1 reports $4,585M.",
+   "superseded": "anthropic-rev-2025-4_585b"
+  },
+  {
+   "id": "anthropic-rev-2025-4_585b",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 4585000000.0,
+   "qualifier": null,
+   "asOf": "2025-12-31",
+   "period": "2025",
+   "projects": null,
+   "reported": "2026-10-26",
+   "sources": [
+    {
+     "outlet": "SEC EDGAR (Form S-1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "date": "2026-10-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic, PBC: Form S-1 registration statement"
+    }
+   ],
+   "note": "Audited; up 1,088% on 2024."
+  },
+  {
+   "id": "anthropic-rr-2025-12-31-9b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 9000000000,
+   "qualifier": "about",
+   "asOf": "2025-12-31",
+   "period": null,
+   "projects": null,
+   "reported": "2026-01-21",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-01-21/anthropic-s-revenue-run-rate-tops-9-billion-as-vcs-pile-in",
+     "date": "2026-01-21",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic's Revenue Run Rate Tops $9 Billion as VCs Pile In"
+    },
+    {
+     "outlet": "Dwarkesh Podcast",
+     "url": "https://www.dwarkesh.com/p/dario-amodei-2",
+     "date": "2026-02-13",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Dario Amodei interview (Dwarkesh Patel)"
+    },
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+     "date": "2026-04-06",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic expands Google and Broadcom compute deal"
+    }
+   ],
+   "note": "Bloomberg: over $9B at end-2025; company later said approximately $9B; Amodei said 2025 ended at $9-10B."
+  },
+  {
+   "id": "anthropic-rr-2026-02-12-14b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 14000000000,
+   "qualifier": null,
+   "asOf": "2026-02-12",
+   "period": null,
+   "projects": null,
+   "reported": "2026-02-12",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+     "date": "2026-02-12",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic raises $30B Series G at $380B valuation"
+    },
+    {
+     "outlet": "Bloomberg (via Bloomberg Government)",
+     "url": "https://news.bgov.com/artificial-intelligence/anthropic-nears-20-billion-revenue-run-rate-amid-pentagon-feud",
+     "date": "2026-03-03",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic Nears $20 Billion Revenue Run Rate Amid Pentagon Feud"
+    }
+   ],
+   "note": "Series G post: 'our run-rate revenue is $14 billion'. Bloomberg sources also put it at ~$14B in mid-February."
+  },
+  {
+   "id": "anthropic-rr-2026-02-28-19b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 19000000000,
+   "qualifier": "over",
+   "asOf": "2026-02-28",
+   "period": null,
+   "projects": null,
+   "reported": "2026-03-03",
+   "sources": [
+    {
+     "outlet": "Bloomberg (via Bloomberg Government)",
+     "url": "https://news.bgov.com/artificial-intelligence/anthropic-nears-20-billion-revenue-run-rate-amid-pentagon-feud",
+     "date": "2026-03-03",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic Nears $20 Billion Revenue Run Rate Amid Pentagon Feud"
+    },
+    {
+     "outlet": "Sources (Alex Heath)",
+     "url": "https://sources.news/p/anthropic-will-be-just-fine",
+     "date": "2026-03-04",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic will be just fine"
+    }
+   ],
+   "note": "Bloomberg sources: recently surpassed $19B. Amodei at Morgan Stanley conference: added $6B in February, run rate above $19B."
+  },
+  {
+   "id": "anthropic-rev-2026-Q1-4_731b",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 4731000000.0,
+   "qualifier": null,
+   "asOf": "2026-03-31",
+   "period": "2026-Q1",
+   "projects": null,
+   "reported": "2026-10-26",
+   "sources": [
+    {
+     "outlet": "SEC EDGAR (Form S-1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "date": "2026-10-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic, PBC: Form S-1 registration statement"
+    }
+   ],
+   "note": "Unaudited quarterly results in the S-1."
+  },
+  {
+   "id": "anthropic-rev-2026-Q1-4_8b",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 4800000000,
+   "qualifier": "about",
+   "asOf": "2026-03-31",
+   "period": "2026-Q1",
+   "projects": null,
+   "reported": "2026-05-20",
+   "sources": [
+    {
+     "outlet": "Sherwood News (citing WSJ)",
+     "url": "https://sherwood.news/tech/report-openais-q1-revenue-was-5-7-billion-beating-anthropic/",
+     "date": "2026-05-21",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "Report: OpenAI's Q1 revenue was $5.7 billion, beating Anthropic"
+    },
+    {
+     "outlet": "Analytics India Magazine (citing WSJ)",
+     "url": "https://analyticsindiamag.com/ai-news/openai-beats-anthropic-by-nearly-1-bn-in-quarterly-revenue",
+     "date": "2026-05-22",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "OpenAI beats Anthropic by nearly $1 bn in quarterly revenue"
+    },
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openai-held-1-billion-revenue-lead-anthropic-first-quarter",
+     "date": "2026-05-21",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Held $1 Billion Revenue Lead Over Anthropic in First Quarter"
+    }
+   ],
+   "note": "WSJ: Q1 2026 sales $4.8B; The Information: ~$1B behind OpenAI's $5.7B. S-1 and Bloomberg documents show $4.73B.",
+   "superseded": "anthropic-rev-2026-Q1-4_731b"
+  },
+  {
+   "id": "anthropic-rr-2026-04-06-30b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 30000000000,
+   "qualifier": "over",
+   "asOf": "2026-04-06",
+   "period": null,
+   "projects": null,
+   "reported": "2026-04-06",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+     "date": "2026-04-06",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic expands Google and Broadcom compute deal"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-04-06/broadcom-confirms-deal-to-ship-google-tpu-chips-to-anthropic",
+     "date": "2026-04-06",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic Tops $30 Billion Run Rate, Seals Broadcom Deal"
+    }
+   ],
+   "note": "Company: run-rate 'has now surpassed $30 billion', up from ~$9B at end-2025."
+  },
+  {
+   "id": "anthropic-rr-2026-05-07-45b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 45000000000,
+   "qualifier": "about",
+   "asOf": "2026-05-07",
+   "period": null,
+   "projects": null,
+   "reported": "2026-05-07",
+   "sources": [
+    {
+     "outlet": "The Decoder (citing FT)",
+     "url": "https://the-decoder.com/anthropic-approaches-1-trillion-valuation-as-revenue-grows-fivefold/",
+     "date": "2026-05-08",
+     "origin": "Financial Times",
+     "attribution": "report",
+     "title": "Anthropic approaches $1 trillion valuation as revenue grows fivefold"
+    },
+    {
+     "outlet": "Quartz (via Yahoo Finance, citing FT)",
+     "url": "https://finance.yahoo.com/sectors/technology/articles/anthropic-closes-30-billion-fundraising-112955192.html",
+     "date": "2026-05-15",
+     "origin": "Financial Times",
+     "attribution": "report",
+     "title": "Anthropic closes in on $30 billion fundraising round"
+    },
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openai-held-1-billion-revenue-lead-anthropic-first-quarter",
+     "date": "2026-05-21",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Held $1 Billion Revenue Lead Over Anthropic in First Quarter"
+    }
+   ],
+   "note": "FT: annualized revenue on verge of $45B (early May); The Information (May 21): recently neared $45B. Below company's $47B."
+  },
+  {
+   "id": "anthropic-rr-2026-05-15-47b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 47000000000,
+   "qualifier": "over",
+   "asOf": "2026-05-15",
+   "period": null,
+   "projects": null,
+   "reported": "2026-05-28",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/series-h",
+     "date": "2026-05-28",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic raises $65B Series H at $965B valuation"
+    }
+   ],
+   "note": "Series H post (May 28): run-rate 'crossed $47 billion earlier this month'; mid-May assumed."
+  },
+  {
+   "id": "anthropic-proj-rev-2026-Q2-10_9b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 10900000000,
+   "qualifier": "about",
+   "asOf": "2026-06-30",
+   "period": "2026-Q2",
+   "projects": "revenue",
+   "reported": "2026-05-20",
+   "sources": [
+    {
+     "outlet": "Engadget (citing WSJ)",
+     "url": "https://engadget.com/2178340/anthropic-first-profitable-quarter",
+     "date": "2026-05-21",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "Anthropic is reportedly about to have its first profitable quarter"
+    },
+    {
+     "outlet": "PYMNTS (citing Bloomberg)",
+     "url": "https://www.pymnts.com/?p=3764237",
+     "date": "2026-05-24",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic Eyes $900 Billion Valuation as Quarterly Revenue Doubles"
+    }
+   ],
+   "note": "Told investors Q2 2026 revenue ~$10.9B, more than double Q1, with $559M operating profit. Actual per S-1: $11,555M."
+  },
+  {
+   "id": "anthropic-proj-rr-2026-50b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 50000000000,
+   "qualifier": "over",
+   "asOf": "2026-06-30",
+   "period": null,
+   "projects": "run-rate",
+   "reported": "2026-05-22",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-05-22/anthropic-to-close-over-30-billion-round-as-soon-as-next-week",
+     "date": "2026-05-22",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic to Close Over $30 Billion Round as Soon as Next Week"
+    },
+    {
+     "outlet": "PYMNTS (citing Bloomberg)",
+     "url": "https://www.pymnts.com/?p=3764237",
+     "date": "2026-05-24",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic Eyes $900 Billion Valuation as Quarterly Revenue Doubles"
+    },
+    {
+     "outlet": "Investing.com (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/sectors/technology/articles/anthropic-set-close-30-billion-203545596.html",
+     "date": "2026-05-22",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic set to close $30 billion funding at over $900 billion valuation"
+    }
+   ],
+   "note": "Bloomberg: company expected run-rate revenue to top $50B by end of June 2026."
+  },
+  {
+   "id": "anthropic-rev-2026-Q2-11_5b",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 11500000000,
+   "qualifier": "over",
+   "asOf": "2026-06-30",
+   "period": "2026-Q2",
+   "projects": null,
+   "reported": "2026-08-14",
+   "sources": [
+    {
+     "outlet": "Bloomberg (via Bloomberg Government)",
+     "url": "https://news.bgov.com/artificial-intelligence/anthropic-revenue-surges-to-over-11-5-billion-in-second-quarter",
+     "date": "2026-08-14",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic Revenue Surges to Over $11.5 Billion in Second Quarter"
+    },
+    {
+     "outlet": "AI News Weekly (citing WSJ)",
+     "url": "https://aiweekly.co/alerts/wsj-openai-q2-revenue-grew-18-qoq-to-67b-as-operating-margin-sank-further",
+     "date": "2026-08-18",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "WSJ: OpenAI Q2 Revenue Grew 18% QoQ to $6.7B as Operating Margin Sank Further, Trailing Anthropic's $11.6B"
+    },
+    {
+     "outlet": "Reuters (via The Star)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/10/15/anthropic039s-q3-revenue-surges-45-to-nearly-17-billion",
+     "date": "2026-10-14",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "At Anthropic pre-IPO meet: 'Thinking' caps, surging revenue, no human extinction"
+    }
+   ],
+   "note": "Bloomberg documents: preliminary Q2 revenue over $11.5B; WSJ and Reuters later cited $11.6B. Consistent with S-1.",
+   "superseded": "anthropic-rev-2026-Q2-11_555b"
+  },
+  {
+   "id": "anthropic-rev-2026-Q2-11_555b",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 11555000000.0,
+   "qualifier": null,
+   "asOf": "2026-06-30",
+   "period": "2026-Q2",
+   "projects": null,
+   "reported": "2026-10-26",
+   "sources": [
+    {
+     "outlet": "SEC EDGAR (Form S-1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "date": "2026-10-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic, PBC: Form S-1 registration statement"
+    }
+   ],
+   "note": "Unaudited quarterly results in the S-1; up 1,368% on a year earlier."
+  },
+  {
+   "id": "anthropic-rev-2026-H1-16_286b",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 16286000000.0,
+   "qualifier": null,
+   "asOf": "2026-06-30",
+   "period": "2026-H1",
+   "projects": null,
+   "reported": "2026-10-26",
+   "sources": [
+    {
+     "outlet": "SEC EDGAR (Form S-1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+     "date": "2026-10-26",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Anthropic, PBC: Form S-1 registration statement"
+    }
+   ],
+   "note": "Six months ended June 30, 2026; up 1,300% on a year earlier."
+  },
+  {
+   "id": "anthropic-rr-2026-07-31-65b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 65000000000,
+   "qualifier": "over",
+   "asOf": "2026-07-31",
+   "period": null,
+   "projects": null,
+   "reported": "2026-08-17",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-08-17/anthropic-revenue-run-rate-surpasses-65-billion-ahead-of-ipo",
+     "date": "2026-08-17",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic's Annualized Revenue Tops $65 Billion Before IPO"
+    },
+    {
+     "outlet": "Bloomberg (via Bloomberg Government)",
+     "url": "https://news.bgov.com/legal-ops-and-tech/anthropic-revenue-run-rate-surpasses-65-billion-ahead-of-ipo",
+     "date": "2026-08-17",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic's Annualized Revenue Tops $65 Billion Before IPO"
+    },
+    {
+     "outlet": "Reuters (via The Star)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/08/18/anthropic-revenue-run-rate-tops-65-billion-source-says",
+     "date": "2026-08-17",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Anthropic revenue run rate tops $65 billion, source says"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/08/17/anthropic-says-annualized-revenue-climbed-to-65-billion-in-july.html",
+     "date": "2026-08-17",
+     "origin": "CNBC",
+     "attribution": "report",
+     "title": "Anthropic tells investors annualized revenue run rate climbed to $65 billion in July"
+    },
+    {
+     "outlet": "Reuters (via MarketScreener)",
+     "url": "https://ae.marketscreener.com/news/nvidia-in-talks-to-invest-in-anthropic-s-mega-ipo-sources-say-ce785bdfd18ff127",
+     "date": "2026-09-11",
+     "origin": "Anthropic",
+     "attribution": "company",
+     "title": "Nvidia in talks to invest in Anthropic's mega IPO, sources say"
+    }
+   ],
+   "note": "Shared with investors: run rate topped $65B by end of July. Bloomberg, Reuters, CNBC sources; Reuters later attributed it to company."
+  },
+  {
+   "id": "anthropic-rr-2026-09-18-100b",
+   "lab": "anthropic",
+   "metric": "run-rate",
+   "value": 100000000000,
+   "qualifier": "over",
+   "asOf": "2026-09-18",
+   "period": null,
+   "projects": null,
+   "reported": "2026-09-18",
+   "sources": [
+    {
+     "outlet": "Axios (via Yahoo Finance, citing NYT)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-tops-100-billion-revenue-224001996.html",
+     "date": "2026-09-18",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "Anthropic tops $100 billion revenue pace, report says"
+    },
+    {
+     "outlet": "Gulf News (citing NYT)",
+     "url": "https://gulfnews.com/world/americas/anthropic-on-track-to-top-100-billion-revenue-pace-ahead-of-potential-ipo-1.500680887",
+     "date": "2026-09-19",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "Anthropic on track to top $100 billion revenue pace ahead of potential IPO"
+    }
+   ],
+   "note": "NYT via Axios: pacing above $100B, up 50% in two months. Hard to square with $16.8B Q3 revenue; unconfirmed."
+  },
+  {
+   "id": "anthropic-rev-2026-Q3-16_8b",
+   "lab": "anthropic",
+   "metric": "revenue",
+   "value": 16800000000,
+   "qualifier": null,
+   "asOf": "2026-09-30",
+   "period": "2026-Q3",
+   "projects": null,
+   "reported": "2026-10-14",
+   "sources": [
+    {
+     "outlet": "The Next Web (citing FT)",
+     "url": "https://thenextweb.com/news/anthropic-q3-revenue-16-8bn-ipo",
+     "date": "2026-10-15",
+     "origin": "Financial Times",
+     "attribution": "report",
+     "title": "Anthropic tells investors Q3 revenue reached $16.8bn, FT reports"
+    },
+    {
+     "outlet": "Reuters (via The Star)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/10/15/anthropic039s-q3-revenue-surges-45-to-nearly-17-billion",
+     "date": "2026-10-14",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "At Anthropic pre-IPO meet: 'Thinking' caps, surging revenue, no human extinction"
+    },
+    {
+     "outlet": "Bloomberg (via Bloomberg Government)",
+     "url": "https://news.bgov.com/artificial-intelligence/anthropic-revenue-hits-16-8-billion-in-quarter-before-ipo-1",
+     "date": "2026-10-15",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "Anthropic Revenue Hits $16.8 Billion in Quarter Before IPO"
+    }
+   ],
+   "note": "Told prospective investors at Oct 14 investor day; up ~45% from Q2. Not in S-1, which stops at June 30."
+  },
+  {
+   "id": "anthropic-proj-rev-2026-15_2b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 15200000000,
+   "qualifier": null,
+   "asOf": "2026-12-31",
+   "period": "2026",
+   "projects": "revenue",
+   "reported": "2025-11-04",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/anthropic-projects-70-billion-revenue-17-billion-cash-flow-2028",
+     "date": "2025-11-04",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Projects $70 Billion in Revenue, $17 Billion in Cash Flow in 2028"
+    },
+    {
+     "outlet": "The Decoder (citing The Information)",
+     "url": "https://the-decoder.com/anthropic-is-betting-on-an-audacious-leap-from-4-7-billion-to-70-billion-in-revenue-by-2028/",
+     "date": "2025-11-09",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic is betting on an audacious leap from $4.7 billion to $70 billion in revenue by 2028"
+    }
+   ],
+   "note": "Nov 2025 projection: 2026 revenue $15.2B (raised to $18B in January 2026)."
+  },
+  {
+   "id": "anthropic-proj-rev-2026-18b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 18000000000,
+   "qualifier": "under",
+   "asOf": "2026-12-31",
+   "period": "2026",
+   "projects": "revenue",
+   "reported": "2026-01-27",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/anthropic-hikes-2026-revenue-forecast-20-delays-will-go-cash-flow-positive",
+     "date": "2026-01-27",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Hikes 2026 Revenue Forecast 20% but Delays When It Will Go Cash Flow Positive"
+    },
+    {
+     "outlet": "Storyboard18 (citing The Information)",
+     "url": "https://www.storyboard18.com/digital/anthropic-projects-revenue-to-quadruple-this-year-the-information-says-88346.htm",
+     "date": "2026-01-28",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic projects revenue to quadruple this year, report says"
+    },
+    {
+     "outlet": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4543624-anthropic-raises-2026-revenue-forecast-by-20-to-18b",
+     "date": "2026-01-27",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic raises 2026 revenue forecast by 20% to $18B"
+    }
+   ],
+   "note": "December forecast, reported Jan 2026: up to $18B 2026 revenue, ~20% above prior forecast; cash-flow positive pushed to 2028."
+  },
+  {
+   "id": "anthropic-proj-rr-2026-20b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 20000000000,
+   "qualifier": "about",
+   "asOf": "2026-12-31",
+   "period": null,
+   "projects": "run-rate",
+   "reported": "2025-10-15",
+   "sources": [
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/exclusive-anthropic-aims-nearly-triple-170234463.html",
+     "date": "2025-10-15",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Exclusive-Anthropic aims to nearly triple annualized revenue in 2026, sources say"
+    }
+   ],
+   "note": "Reuters sources: 2026 base case more than doubles to $20B annualized revenue."
+  },
+  {
+   "id": "anthropic-proj-rr-2026-26b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 26000000000,
+   "qualifier": "under",
+   "asOf": "2026-12-31",
+   "period": null,
+   "projects": "run-rate",
+   "reported": "2025-10-15",
+   "sources": [
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/exclusive-anthropic-aims-nearly-triple-170234463.html",
+     "date": "2025-10-15",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Exclusive-Anthropic aims to nearly triple annualized revenue in 2026, sources say"
+    }
+   ],
+   "note": "Reuters sources: 2026 best case as much as $26B annualized revenue; 'under' marks an upper bound."
+  },
+  {
+   "id": "anthropic-proj-rev-2027-12b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 12000000000,
+   "qualifier": null,
+   "asOf": "2027-12-31",
+   "period": "2027",
+   "projects": "revenue",
+   "reported": "2025-02-12",
+   "sources": [
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/anthropic-projects-soaring-growth-34-002016708.html",
+     "date": "2025-02-12",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic sees revenue potentially soaring to $34.5 billion in 2027, The Information reports"
+    }
+   ],
+   "note": "Base case (Feb 2025 projection): $12B revenue in 2027."
+  },
+  {
+   "id": "anthropic-proj-rev-2027-34_5b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 34500000000,
+   "qualifier": "under",
+   "asOf": "2027-12-31",
+   "period": "2027",
+   "projects": "revenue",
+   "reported": "2025-02-12",
+   "sources": [
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/anthropic-projects-soaring-growth-34-002016708.html",
+     "date": "2025-02-12",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic sees revenue potentially soaring to $34.5 billion in 2027, The Information reports"
+    },
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/anthropic-projects-soaring-growth-to-34-5-billion-in-2027-revenue",
+     "date": "2025-02-12",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Projects Soaring Growth to $34.5 Billion in 2027 Revenue"
+    }
+   ],
+   "note": "Optimistic case (Feb 2025): as much as $34.5B revenue in 2027; 'under' marks an upper bound."
+  },
+  {
+   "id": "anthropic-proj-rev-2027-38_9b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 38900000000,
+   "qualifier": null,
+   "asOf": "2027-12-31",
+   "period": "2027",
+   "projects": "revenue",
+   "reported": "2025-11-04",
+   "sources": [
+    {
+     "outlet": "The Decoder (citing The Information)",
+     "url": "https://the-decoder.com/anthropic-is-betting-on-an-audacious-leap-from-4-7-billion-to-70-billion-in-revenue-by-2028/",
+     "date": "2025-11-09",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic is betting on an audacious leap from $4.7 billion to $70 billion in revenue by 2028"
+    }
+   ],
+   "note": "Nov 2025 projection: 2027 revenue $38.9B (raised to ~$55B in January 2026)."
+  },
+  {
+   "id": "anthropic-proj-rev-2027-55b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 55000000000,
+   "qualifier": "about",
+   "asOf": "2027-12-31",
+   "period": "2027",
+   "projects": "revenue",
+   "reported": "2026-01-27",
+   "sources": [
+    {
+     "outlet": "Storyboard18 (citing The Information)",
+     "url": "https://www.storyboard18.com/digital/anthropic-projects-revenue-to-quadruple-this-year-the-information-says-88346.htm",
+     "date": "2026-01-28",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic projects revenue to quadruple this year, report says"
+    },
+    {
+     "outlet": "texxr (citing The Information)",
+     "url": "https://texxr.com/1162284/anthropic-raises-revenue-forecasts-delays-profitability",
+     "date": "2026-01-28",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic raises revenue forecasts, delays profitability"
+    }
+   ],
+   "note": "Same January 2026 report: about $55B revenue in 2027."
+  },
+  {
+   "id": "anthropic-proj-rev-2028-70b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 70000000000,
+   "qualifier": "under",
+   "asOf": "2028-12-31",
+   "period": "2028",
+   "projects": "revenue",
+   "reported": "2025-11-04",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/anthropic-projects-70-billion-revenue-17-billion-cash-flow-2028",
+     "date": "2025-11-04",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic Projects $70 Billion in Revenue, $17 Billion in Cash Flow in 2028"
+    },
+    {
+     "outlet": "TechCrunch (citing The Information)",
+     "url": "https://techcrunch.com/2025/11/04/anthropic-expects-b2b-demand-to-boost-revenue-to-70b-in-2028-report/",
+     "date": "2025-11-04",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic expects B2B demand to boost revenue to $70B in 2028: Report"
+    },
+    {
+     "outlet": "The Decoder (citing The Information)",
+     "url": "https://the-decoder.com/anthropic-is-betting-on-an-audacious-leap-from-4-7-billion-to-70-billion-in-revenue-by-2028/",
+     "date": "2025-11-09",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic is betting on an audacious leap from $4.7 billion to $70 billion in revenue by 2028"
+    }
+   ],
+   "note": "Nov 2025: as much as $70B revenue and $17B cash flow in 2028; 'under' marks an upper bound."
+  },
+  {
+   "id": "anthropic-proj-rev-2028-195b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 195000000000,
+   "qualifier": "about",
+   "asOf": "2028-12-31",
+   "period": "2028",
+   "projects": "revenue",
+   "reported": "2026-08-15",
+   "sources": [
+    {
+     "outlet": "Reuters (via New Straits Times)",
+     "url": "https://www.nst.com.my/amp/business/corporate/2026/08/1512162/anthropic-ipo-valuation-hinges-us190-200bil-2028-revenue",
+     "date": "2026-08-16",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Anthropic IPO valuation hinges on US$190-200bil 2028 revenue forecast"
+    },
+    {
+     "outlet": "Reuters (via MarketScreener)",
+     "url": "https://ae.marketscreener.com/news/nvidia-in-talks-to-invest-in-anthropic-s-mega-ipo-sources-say-ce785bdfd18ff127",
+     "date": "2026-09-11",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Nvidia in talks to invest in Anthropic's mega IPO, sources say"
+    }
+   ],
+   "note": "Reuters (two people familiar with financials): 2028 revenue projected at roughly $190-200B; midpoint recorded."
+  },
+  {
+   "id": "anthropic-proj-rev-2029-148b",
+   "lab": "anthropic",
+   "metric": "projection",
+   "value": 148000000000,
+   "qualifier": null,
+   "asOf": "2029-12-31",
+   "period": "2029",
+   "projects": "revenue",
+   "reported": "2026-01-27",
+   "sources": [
+    {
+     "outlet": "texxr (citing The Information)",
+     "url": "https://texxr.com/1162284/anthropic-raises-revenue-forecasts-delays-profitability",
+     "date": "2026-01-28",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Anthropic raises revenue forecasts, delays profitability"
+    }
+   ],
+   "note": "Same January 2026 report, per an aggregator summary only: $148B revenue in 2029."
+  },
+  {
+   "id": "openai-rev-2022-28m",
+   "lab": "openai",
+   "metric": "revenue",
+   "value": 28000000,
+   "qualifier": null,
+   "asOf": "2022-12-31",
+   "period": "2022",
+   "projects": null,
+   "reported": "2023-08-29",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openai-passes-1-billion-revenue-pace-as-big-companies-boost-ai-spending",
+     "date": "2023-08-29",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Passes $1 Billion Revenue Pace as Big Companies Boost AI Spending"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2023/08/30/chatgpt-creator-openai-earnings-80-million-a-month-1-billion-annual-revenue-540-million-loss-sam-altman/",
+     "date": "2023-08-30",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "ChatGPT creator OpenAI nears $1 billion annual revenue"
+    }
+   ],
+   "note": "2022 revenue, before ChatGPT was monetized; the loss was about $540M."
+  },
+  {
+   "id": "openai-rr-2023-03-01-200m",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 200000000,
+   "qualifier": "over",
+   "asOf": "2023-03-01",
+   "period": null,
+   "projects": null,
+   "reported": "2023-05-04",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openais-losses-doubled-to-540-million-as-it-developed-chatgpt",
+     "date": "2023-05-04",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI's Losses Doubled to $540 Million as It Developed ChatGPT"
+    },
+    {
+     "outlet": "SiliconANGLE",
+     "url": "https://siliconangle.com/2023/05/05/report-openai-weighing-raise-funding-losses-doubled-2022/",
+     "date": "2023-05-05",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Report: OpenAI weighing raise as losses doubled in 2022"
+    }
+   ],
+   "note": "Annual pace of 'hundreds of millions' weeks after ChatGPT Plus launched; the $200M floor and early-March date are interpretations."
+  },
+  {
+   "id": "openai-rr-2023-08-29-1b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 1000000000,
+   "qualifier": "over",
+   "asOf": "2023-08-29",
+   "period": null,
+   "projects": null,
+   "reported": "2023-08-29",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openai-passes-1-billion-revenue-pace-as-big-companies-boost-ai-spending",
+     "date": "2023-08-29",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Passes $1 Billion Revenue Pace as Big Companies Boost AI Spending"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2023/08/30/chatgpt-creator-openai-earnings-80-million-a-month-1-billion-annual-revenue-540-million-loss-sam-altman/",
+     "date": "2023-08-30",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "ChatGPT creator OpenAI nears $1 billion annual revenue"
+    }
+   ],
+   "note": "On pace for over $1B in the next 12 months (about $80M a month), ahead of projections given to shareholders."
+  },
+  {
+   "id": "openai-rr-2023-10-10-1_3b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 1300000000,
+   "qualifier": "about",
+   "asOf": "2023-10-10",
+   "period": null,
+   "projects": null,
+   "reported": "2023-10-12",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openais-revenue-crossed-1-3-billion-annualized-rate-ceo-tells-staff",
+     "date": "2023-10-12",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI's Revenue Crossed $1.3 Billion Annualized Rate, CEO Tells Staff"
+    }
+   ],
+   "note": "Altman told staff revenue was running at $1.3B a year; The Information later called it the mid-October figure."
+  },
+  {
+   "id": "openai-rr-2023-12-30-1_6b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 1600000000,
+   "qualifier": "over",
+   "asOf": "2023-12-30",
+   "period": null,
+   "projects": null,
+   "reported": "2023-12-30",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openais-annualized-revenue-tops-1-6-billion-as-customers-shrug-off-ceo-drama",
+     "date": "2023-12-30",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI's Annualized Revenue Tops $1.6 Billion as Customers Shrug Off CEO Drama"
+    },
+    {
+     "outlet": "Tech Startups",
+     "url": "https://techstartups.com/2024/01/02/openais-revenue-skyrockets-to-1-6-billion-annualized-revenue-as-chatgpt-dominates-the-generative-ai-race/",
+     "date": "2024-01-02",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI's revenue skyrockets to $1.6 billion annualized revenue as ChatGPT dominates the generative AI race"
+    }
+   ],
+   "note": "Two people: topped $1.6B, up from $1.3B mid-October. Conflicts with FT and OpenAI's $2B for December 2023."
+  },
+  {
+   "id": "openai-proj-rev-2023-200m",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 200000000,
+   "qualifier": null,
+   "asOf": "2023-12-31",
+   "period": "2023",
+   "projects": "revenue",
+   "reported": "2022-12-15",
+   "sources": [
+    {
+     "outlet": "Euronews (Reuters)",
+     "url": "https://www.euronews.com/next/2022/12/15/openai-chatgpt",
+     "date": "2022-12-15",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Exclusive: ChatGPT owner OpenAI projects $1 billion in revenue by 2024"
+    },
+    {
+     "outlet": "Business Today",
+     "url": "https://www.businesstoday.in/technology/news/story/chatgpt-owner-openai-projects-1-billion-in-revenue-by-2024-356612-2022-12-16",
+     "date": "2022-12-16",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "ChatGPT owner OpenAI projects $1 billion in revenue by 2024"
+    }
+   ],
+   "note": "Three sources briefed on OpenAI's investor pitch. Actual 2023 revenue came in far higher."
+  },
+  {
+   "id": "openai-rev-2023-1b",
+   "lab": "openai",
+   "metric": "revenue",
+   "value": 1000000000,
+   "qualifier": "about",
+   "asOf": "2023-12-31",
+   "period": "2023",
+   "projects": null,
+   "reported": "2024-10-10",
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-investors-face-high-risks-internal-forecasts-show/",
+     "date": "2024-10-10",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI investors face high risks, internal forecasts show"
+    },
+    {
+     "outlet": "PYMNTS",
+     "url": "https://www.pymnts.com/artificial-intelligence-2/2025/report-openai-expects-new-products-to-drive-revenue-to-125-billion-in-2029/",
+     "date": "2025-04-23",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Report: OpenAI Expects New Products to Drive Revenue to $125 Billion in 2029"
+    }
+   ],
+   "note": "Implied, not stated: the $100B 2029 target was '100-fold' 2023, and 2024's $3.7B was 'nearly four times' 2023."
+  },
+  {
+   "id": "openai-rr-2023-12-31-2b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 2000000000,
+   "qualifier": "over",
+   "asOf": "2023-12-31",
+   "period": null,
+   "projects": null,
+   "reported": "2024-02-09",
+   "sources": [
+    {
+     "outlet": "Financial Times",
+     "url": "https://www.ft.com/content/81ac0e78-5b9b-43c2-b135-d11c47480119",
+     "date": "2024-02-09",
+     "origin": "Financial Times",
+     "attribution": "report",
+     "title": "OpenAI on track to hit $2bn revenue milestone as growth rockets"
+    },
+    {
+     "outlet": "Investing.com (Reuters)",
+     "url": "https://investing.com/news/stock-market-news/openai-hits-2-billion-revenue-milestone--ft-3298648",
+     "date": "2024-02-09",
+     "origin": "Financial Times",
+     "attribution": "report",
+     "title": "OpenAI hits $2 billion revenue milestone - FT"
+    },
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence/",
+     "date": "2026-01-18",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "A business that scales with the value of intelligence"
+    }
+   ],
+   "note": "FT: prior month's revenue x12 passed $2bn in December 2023. CFO Friar's Jan 2026 post also cites $2B ARR for 2023."
+  },
+  {
+   "id": "openai-rr-2024-06-12-3_4b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 3400000000,
+   "qualifier": "about",
+   "asOf": "2024-06-12",
+   "period": null,
+   "projects": null,
+   "reported": "2024-06-12",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openais-annualized-revenue-doubles-to-3-4-billion-since-late-2023",
+     "date": "2024-06-12",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI's Annualized Revenue Doubles to $3.4 Billion Since Late 2023"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2024-06-12/openai-doubles-annualized-revenue-to-3-4-billion-information",
+     "date": "2024-06-12",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Doubles Annualized Revenue to $3.4 Billion, The Information Reports"
+    },
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-revenue-doubles-to-3-4-billion-in-six-months-report-says/",
+     "date": "2024-06-13",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI revenue doubles to $3.4 billion in six months, report says"
+    }
+   ],
+   "note": "Altman reportedly told staff; an OpenAI spokesperson called the numbers 'inaccurate' without giving details."
+  },
+  {
+   "id": "openai-rr-2024-08-31-3_6b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 3600000000,
+   "qualifier": "about",
+   "asOf": "2024-08-31",
+   "period": null,
+   "projects": null,
+   "reported": "2024-09-27",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2024/09/27/technology/openai-chatgpt-investors-funding.html",
+     "date": "2024-09-27",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "OpenAI Is Growing Fast and Burning Through Piles of Money"
+    },
+    {
+     "outlet": "CNBC (via NBC Miami)",
+     "url": "https://www.nbcmiami.com/news/business/money-report/openai-sees-roughly-5-billion-loss-this-year-on-3-7-billion-in-revenue/3429503/",
+     "date": "2024-09-27",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "OpenAI sees roughly $5 billion loss this year on $3.7 billion in revenue"
+    }
+   ],
+   "note": "Financial documents seen by NYT: monthly revenue hit $300M in August 2024; value is that month x12."
+  },
+  {
+   "id": "openai-rr-2024-09-12-4b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 4000000000,
+   "qualifier": "about",
+   "asOf": "2024-09-12",
+   "period": null,
+   "projects": null,
+   "reported": "2024-09-12",
+   "sources": [
+    {
+     "outlet": "The Wall Street Journal",
+     "url": "https://www.wsj.com/tech/ai/united-arab-emirates-fund-in-talks-to-invest-in-openai-fd4e4977",
+     "date": "2024-09-12",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "United Arab Emirates Fund in Talks to Invest in OpenAI"
+    }
+   ],
+   "note": "Altman told investors annualized recurring revenue recently hit about $4B. Seen only in a search summary; WSJ text not read."
+  },
+  {
+   "id": "openai-proj-rev-2024-1b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 1000000000,
+   "qualifier": null,
+   "asOf": "2024-12-31",
+   "period": "2024",
+   "projects": "revenue",
+   "reported": "2022-12-15",
+   "sources": [
+    {
+     "outlet": "Euronews (Reuters)",
+     "url": "https://www.euronews.com/next/2022/12/15/openai-chatgpt",
+     "date": "2022-12-15",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "Exclusive: ChatGPT owner OpenAI projects $1 billion in revenue by 2024"
+    },
+    {
+     "outlet": "Business Today",
+     "url": "https://www.businesstoday.in/technology/news/story/chatgpt-owner-openai-projects-1-billion-in-revenue-by-2024-356612-2022-12-16",
+     "date": "2022-12-16",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "ChatGPT owner OpenAI projects $1 billion in revenue by 2024"
+    }
+   ],
+   "note": "Same Reuters investor-pitch report. 2024 actual was about $3.7B."
+  },
+  {
+   "id": "openai-proj-rev-2024-3_7b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 3700000000,
+   "qualifier": "about",
+   "asOf": "2024-12-31",
+   "period": "2024",
+   "projects": "revenue",
+   "reported": "2024-09-27",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2024/09/27/technology/openai-chatgpt-investors-funding.html",
+     "date": "2024-09-27",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "OpenAI Is Growing Fast and Burning Through Piles of Money"
+    },
+    {
+     "outlet": "CNBC (via NBC Miami)",
+     "url": "https://www.nbcmiami.com/news/business/money-report/openai-sees-roughly-5-billion-loss-this-year-on-3-7-billion-in-revenue/3429503/",
+     "date": "2024-09-27",
+     "origin": "CNBC",
+     "attribution": "report",
+     "title": "OpenAI sees roughly $5 billion loss this year on $3.7 billion in revenue"
+    },
+    {
+     "outlet": "Spyglass",
+     "url": "https://spyglass.org/the-art-of-the-openai-deal/",
+     "date": "2024-09-30",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "The Art of the OpenAI Deal"
+    }
+   ],
+   "note": "Documents seen by NYT: about $3.7B expected for 2024 with a ~$5B loss; CNBC confirmed independently."
+  },
+  {
+   "id": "openai-rev-2024-Q4-1b",
+   "lab": "openai",
+   "metric": "revenue",
+   "value": 1000000000,
+   "qualifier": "about",
+   "asOf": "2024-12-31",
+   "period": "2024-Q4",
+   "projects": null,
+   "reported": "2026-03-31",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+     "date": "2026-03-31",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "Accelerating the next phase of AI ($122B funding announcement)"
+    },
+    {
+     "outlet": "Constellation Research",
+     "url": "https://www.constellationr.com/insights/news/openai-raises-122-billion-touts-2-billion-revenue-month",
+     "date": "2026-03-31",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "OpenAI raises $122 billion, touts $2 billion in revenue a month"
+    }
+   ],
+   "note": "OpenAI: 'by the end of 2024 we were generating $1B per quarter'. A loose figure; implies ~$4B annualized, below the $5.5-6B ARR claims."
+  },
+  {
+   "id": "openai-rev-2024-3_7b",
+   "lab": "openai",
+   "metric": "revenue",
+   "value": 3700000000,
+   "qualifier": "about",
+   "asOf": "2024-12-31",
+   "period": "2024",
+   "projects": null,
+   "reported": "2025-03-26",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-03-26/openai-expects-revenue-will-triple-to-12-7-billion-this-year",
+     "date": "2025-03-26",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI Expects Revenue Will Triple to $12.7 Billion This Year"
+    },
+    {
+     "outlet": "PYMNTS",
+     "url": "https://www.pymnts.com/artificial-intelligence-2/2025/report-openai-expects-new-products-to-drive-revenue-to-125-billion-in-2029/",
+     "date": "2025-04-23",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Report: OpenAI Expects New Products to Drive Revenue to $125 Billion in 2029"
+    },
+    {
+     "outlet": "Where's Your Ed At",
+     "url": "https://wheresyoured.at/exclusive-openai-financials",
+     "date": "2026-06-15",
+     "origin": "(secondary coverage)",
+     "attribution": "report",
+     "title": "Exclusive: OpenAI Losses Increased Nearly 8X in 2025, With Spending Hitting $34 Billion"
+    }
+   ],
+   "note": "Person familiar (Bloomberg), The Information, and leaked audited statements (FT says it verified them) all give $3.7B for 2024."
+  },
+  {
+   "id": "openai-rr-2024-12-31-5_5b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 5500000000,
+   "qualifier": "about",
+   "asOf": "2024-12-31",
+   "period": null,
+   "projects": null,
+   "reported": "2025-06-09",
+   "sources": [
+    {
+     "outlet": "CNBC (via NBC New York)",
+     "url": "https://www.nbcnewyork.com/news/business/money-report/openai-hits-10-billion-in-annual-recurring-revenue-fueled-by-chatgpt-growth/6295245/",
+     "date": "2025-06-09",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "OpenAI hits $10 billion in annual recurring revenue fueled by ChatGPT growth"
+    },
+    {
+     "outlet": "Reuters (via DealStreetAsia)",
+     "url": "https://media.dealstreetasia.com/stories/openais-annualised-revenue-445200",
+     "date": "2025-06-10",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "OpenAI's annualised revenue hits $10b, up from $5.5b in Dec 2024"
+    }
+   ],
+   "note": "Given with the spokesperson's $10B ARR figure. Conflicts with Friar's later $6B for 2024."
+  },
+  {
+   "id": "openai-rr-2024-12-31-6b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 6000000000,
+   "qualifier": "about",
+   "asOf": "2024-12-31",
+   "period": null,
+   "projects": null,
+   "reported": "2026-01-18",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence/",
+     "date": "2026-01-18",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "A business that scales with the value of intelligence"
+    },
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/openai-cfo-says-annualized-revenue-173519097.html",
+     "date": "2026-01-19",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "OpenAI CFO says annualized revenue crosses $20 billion in 2025"
+    }
+   ],
+   "note": "CFO Friar's post: ARR of $6B in 2024. Conflicts with the ~$5.5B December 2024 spokesperson figure; likely rounding."
+  },
+  {
+   "id": "openai-rr-2025-06-09-10b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 10000000000,
+   "qualifier": null,
+   "asOf": "2025-06-09",
+   "period": null,
+   "projects": null,
+   "reported": "2025-06-09",
+   "sources": [
+    {
+     "outlet": "CNBC (via NBC New York)",
+     "url": "https://www.nbcnewyork.com/news/business/money-report/openai-hits-10-billion-in-annual-recurring-revenue-fueled-by-chatgpt-growth/6295245/",
+     "date": "2025-06-09",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "OpenAI hits $10 billion in annual recurring revenue fueled by ChatGPT growth"
+    },
+    {
+     "outlet": "Reuters (via DealStreetAsia)",
+     "url": "https://media.dealstreetasia.com/stories/openais-annualised-revenue-445200",
+     "date": "2025-06-10",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "OpenAI's annualised revenue hits $10b, up from $5.5b in Dec 2024"
+    }
+   ],
+   "note": "Spokesperson: covers consumer, business and API sales; excludes Microsoft licensing and large one-time deals."
+  },
+  {
+   "id": "openai-rev-2025-H1-4_3b",
+   "lab": "openai",
+   "metric": "revenue",
+   "value": 4300000000,
+   "qualifier": "about",
+   "asOf": "2025-06-30",
+   "period": "2025-H1",
+   "projects": null,
+   "reported": "2025-09-29",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openais-first-half-results-4-3-billion-sales-2-5-billion-cash-burn",
+     "date": "2025-09-29",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI's First Half Results: $4.3 Billion Sales, $2.5 Billion Cash Burn"
+    },
+    {
+     "outlet": "Storyboard18",
+     "url": "https://www.storyboard18.com/digital/openai-posts-4-3-billion-revenue-in-h1-2025-amid-massive-ai-investment-81788.htm",
+     "date": "2025-09-30",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI posts $4.3 billion revenue in H1 2025 amid massive AI investment"
+    }
+   ],
+   "note": "From financial disclosures to shareholders; about 16% more than all of 2024."
+  },
+  {
+   "id": "openai-rr-2025-07-31-12b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 12000000000,
+   "qualifier": "about",
+   "asOf": "2025-07-31",
+   "period": null,
+   "projects": null,
+   "reported": "2025-07-30",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openai-hits-12-billion-annualized-revenue-breaks-700-million-chatgpt-weekly-active-users",
+     "date": "2025-07-30",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Hits $12 Billion Annualized Revenue, Breaks 700 Million ChatGPT Weekly Active Users"
+    },
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/openai-hits-12-billion-annualized-015009168.html",
+     "date": "2025-07-30",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI hits $12 billion in annualized revenue, The Information reports"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/08/20/openai-compute-ai.html",
+     "date": "2025-08-20",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "CNBC interview with OpenAI CFO Sarah Friar (compute and revenue)"
+    },
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-hit-1-billion-in-monthly-revenue-for-the-first-time-in-july/",
+     "date": "2025-08-21",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "OpenAI hit $1 billion in monthly revenue for the first time in July"
+    }
+   ],
+   "note": "Revenue roughly doubled in 2025's first seven months; Friar told CNBC July was the first $1B revenue month."
+  },
+  {
+   "id": "openai-rr-2025-08-01-13b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 13000000000,
+   "qualifier": "about",
+   "asOf": "2025-08-01",
+   "period": null,
+   "projects": null,
+   "reported": "2025-08-01",
+   "sources": [
+    {
+     "outlet": "The New York Times (DealBook)",
+     "url": "https://www.nytimes.com/2025/08/01/business/dealbook/openai-ai-mega-funding-deal.html",
+     "date": "2025-08-01",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "DealBook newsletter, Aug. 1, 2025 (OpenAI funding deal)"
+    }
+   ],
+   "note": "DealBook: ARR rose to $13B from $10B in June. Seen only via a search snippet quoting the newsletter."
+  },
+  {
+   "id": "openai-rr-2025-12-18-19b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 19000000000,
+   "qualifier": "over",
+   "asOf": "2025-12-18",
+   "period": null,
+   "projects": null,
+   "reported": "2025-12-18",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openais-organizational-problems-hurt-chatgpt",
+     "date": "2025-12-18",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "How OpenAI's Organizational Problems Hurt ChatGPT"
+    }
+   ],
+   "note": "Sheet quote: over $19B annualized, up from $6B in January 2025. Paywalled; no other outlet found repeating it."
+  },
+  {
+   "id": "openai-proj-rev-2025-10b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 10000000000,
+   "qualifier": null,
+   "asOf": "2025-12-31",
+   "period": "2025",
+   "projects": "revenue",
+   "reported": "2026-02-20",
+   "sources": [
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/openai-sees-compute-spend-around-223950561.html",
+     "date": "2026-02-20",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "OpenAI expects compute spend of around $600 billion through 2030, source says"
+    }
+   ],
+   "note": "Reuters source: 2025's $13B beat a $10B target. Conflicts with the $12.7B and ~$13B 2025 targets reported in 2025."
+  },
+  {
+   "id": "openai-proj-rev-2025-11_6b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 11600000000,
+   "qualifier": null,
+   "asOf": "2025-12-31",
+   "period": "2025",
+   "projects": "revenue",
+   "reported": "2024-09-27",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2024/09/27/technology/openai-chatgpt-investors-funding.html",
+     "date": "2024-09-27",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "OpenAI Is Growing Fast and Burning Through Piles of Money"
+    },
+    {
+     "outlet": "CNBC (via NBC Miami)",
+     "url": "https://www.nbcmiami.com/news/business/money-report/openai-sees-roughly-5-billion-loss-this-year-on-3-7-billion-in-revenue/3429503/",
+     "date": "2024-09-27",
+     "origin": "CNBC",
+     "attribution": "report",
+     "title": "OpenAI sees roughly $5 billion loss this year on $3.7 billion in revenue"
+    },
+    {
+     "outlet": "Spyglass",
+     "url": "https://spyglass.org/the-art-of-the-openai-deal/",
+     "date": "2024-09-30",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "The Art of the OpenAI Deal"
+    }
+   ],
+   "note": "NYT documents: revenue to 'balloon to $11.6 billion' in 2025; a CNBC source confirmed the figure."
+  },
+  {
+   "id": "openai-proj-rev-2025-12_7b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 12700000000,
+   "qualifier": null,
+   "asOf": "2025-12-31",
+   "period": "2025",
+   "projects": "revenue",
+   "reported": "2025-03-26",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-03-26/openai-expects-revenue-will-triple-to-12-7-billion-this-year",
+     "date": "2025-03-26",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI Expects Revenue Will Triple to $12.7 Billion This Year"
+    },
+    {
+     "outlet": "Advisor Perspectives (Bloomberg)",
+     "url": "https://www.advisorperspectives.com/articles/2025/03/27/openai-revenue-triple-12-7-billion-year",
+     "date": "2025-03-27",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI Expects Revenue Will Triple to $12.7 Billion This Year"
+    },
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openai-hits-12-billion-annualized-revenue-breaks-700-million-chatgpt-weekly-active-users",
+     "date": "2025-07-30",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Hits $12 Billion Annualized Revenue, Breaks 700 Million ChatGPT Weekly Active Users"
+    }
+   ],
+   "note": "Person familiar: 2025 revenue to more than triple to $12.7B. A July 2025 Information snippet cites the same projection."
+  },
+  {
+   "id": "openai-proj-rev-2025-13b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 13000000000,
+   "qualifier": "about",
+   "asOf": "2025-12-31",
+   "period": "2025",
+   "projects": "revenue",
+   "reported": "2025-09-05",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/openai-says-business-will-burn-115-billion-2029",
+     "date": "2025-09-05",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Says Business Will Burn $115 Billion Through 2029"
+    },
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-has-reportedly-misjudged-its-cash-burn-by-80-billion/",
+     "date": "2025-09-06",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI has reportedly misjudged its cash burn by $80 billion"
+    },
+    {
+     "outlet": "Storyboard18",
+     "url": "https://www.storyboard18.com/digital/openai-posts-4-3-billion-revenue-in-h1-2025-amid-massive-ai-investment-81788.htm",
+     "date": "2025-09-30",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI posts $4.3 billion revenue in H1 2025 amid massive AI investment"
+    }
+   ],
+   "note": "Updated 2025 target of about $13B (with ~$8.5B cash burn), up from the $12.7B reported in March."
+  },
+  {
+   "id": "openai-proj-rr-2025-20b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 20000000000,
+   "qualifier": "over",
+   "asOf": "2025-12-31",
+   "period": null,
+   "projects": "run-rate",
+   "reported": "2025-08-01",
+   "sources": [
+    {
+     "outlet": "The New York Times (DealBook)",
+     "url": "https://www.nytimes.com/2025/08/01/business/dealbook/openai-ai-mega-funding-deal.html",
+     "date": "2025-08-01",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "DealBook newsletter, Aug. 1, 2025 (OpenAI funding deal)"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2025/11/06/sam-altman-says-openai-has-20b-arr-and-about-1-4-trillion-in-data-center-commitments/",
+     "date": "2025-11-06",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "Sam Altman says OpenAI has $20B ARR and about $1.4 trillion in data center commitments"
+    }
+   ],
+   "note": "DealBook: ARR projected to pass $20B by year-end. Altman on X (Nov 6): expects to end 2025 above $20B run rate."
+  },
+  {
+   "id": "openai-rev-2025-13_07b",
+   "lab": "openai",
+   "metric": "revenue",
+   "value": 13070000000,
+   "qualifier": null,
+   "asOf": "2025-12-31",
+   "period": "2025",
+   "projects": null,
+   "reported": "2026-02-11",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2026/02/11/technology/openai-revenue-challenge.html",
+     "date": "2026-02-11",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "NYT report on OpenAI's revenue challenge (Feb. 11, 2026)"
+    },
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/openai-sees-compute-spend-around-223950561.html",
+     "date": "2026-02-20",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "OpenAI expects compute spend of around $600 billion through 2030, source says"
+    },
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-adds-111-billion-to-its-cash-burn-forecast-as-ai-costs-spiral-beyond-projections/",
+     "date": "2026-02-21",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI adds $111 billion to its cash burn forecast as AI costs spiral beyond projections"
+    },
+    {
+     "outlet": "Where's Your Ed At",
+     "url": "https://wheresyoured.at/exclusive-openai-financials",
+     "date": "2026-06-15",
+     "origin": "(secondary coverage)",
+     "attribution": "report",
+     "title": "Exclusive: OpenAI Losses Increased Nearly 8X in 2025, With Spending Hitting $34 Billion"
+    }
+   ],
+   "note": "Leaked audited statements show $13.07B. NYT and Reuters had said about $13B; CNBC and The Information said $13.1B."
+  },
+  {
+   "id": "openai-rr-2025-12-31-21_4b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 21400000000,
+   "qualifier": null,
+   "asOf": "2025-12-31",
+   "period": null,
+   "projects": null,
+   "reported": "2026-03-04",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openai-tops-25-billion-annualized-revenue-anthropic-narrows-gap",
+     "date": "2026-03-04",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Tops $25 Billion Annualized Revenue; Anthropic Narrows Gap"
+    },
+    {
+     "outlet": "RTE (Reuters)",
+     "url": "https://rte.ie/news/business/2026/0305/1561832-openai-tops-25-billion-in-annualised-revenue-report/",
+     "date": "2026-03-05",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI tops $25 billion in annualised revenue - report"
+    },
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/a-business-that-scales-with-the-value-of-intelligence/",
+     "date": "2026-01-18",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "A business that scales with the value of intelligence"
+    },
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/openai-cfo-says-annualized-revenue-173519097.html",
+     "date": "2026-01-19",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "OpenAI CFO says annualized revenue crosses $20 billion in 2025"
+    }
+   ],
+   "note": "The Information: $21.4B at year-end. Friar's Jan 18, 2026 post had already said ARR passed $20B in 2025."
+  },
+  {
+   "id": "openai-rr-2026-02-28-25b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 25000000000,
+   "qualifier": "over",
+   "asOf": "2026-02-28",
+   "period": null,
+   "projects": null,
+   "reported": "2026-03-04",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/openai-tops-25-billion-annualized-revenue-anthropic-narrows-gap",
+     "date": "2026-03-04",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Tops $25 Billion Annualized Revenue; Anthropic Narrows Gap"
+    },
+    {
+     "outlet": "RTE (Reuters)",
+     "url": "https://rte.ie/news/business/2026/0305/1561832-openai-tops-25-billion-in-annualised-revenue-report/",
+     "date": "2026-03-05",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI tops $25 billion in annualised revenue - report"
+    }
+   ],
+   "note": "Person familiar: topped $25B at end of February, 17% above year-end. Reuters could not verify."
+  },
+  {
+   "id": "openai-rev-2026-Q1-5_7b",
+   "lab": "openai",
+   "metric": "revenue",
+   "value": 5700000000,
+   "qualifier": "about",
+   "asOf": "2026-03-31",
+   "period": "2026-Q1",
+   "projects": null,
+   "reported": "2026-06-16",
+   "sources": [
+    {
+     "outlet": "investingLive (Reuters)",
+     "url": "https://images.investinglive.com/stocks/openai-burned-37-billion-in-first-quarter-of-2026-20260616/",
+     "date": "2026-06-16",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI burned $3.7 billion in first quarter of 2026"
+    },
+    {
+     "outlet": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-burned-3-7-billion-q1-2026",
+     "date": "2026-06-17",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI burned $3.7bn in the first quarter, The Information reports"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "url": "https://www.wsj.com/tech/ai/openais-second-quarter-sales-show-tepid-growth-compared-with-anthropic-5cb42998",
+     "date": "2026-08-18",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "OpenAI's second-quarter sales show tepid growth compared with Anthropic"
+    },
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/openai-revenue-6-7-billion-q2-2026/",
+     "date": "2026-08-18",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "OpenAI revenue climbs to $6.7B in Q2 as growth pace outstrips most tech companies"
+    }
+   ],
+   "note": "Documents shared with shareholders; about triple Q1 2025. The WSJ's Q2 report cited the same $5.7B Q1 base."
+  },
+  {
+   "id": "openai-rr-2026-03-31-24b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 24000000000,
+   "qualifier": "about",
+   "asOf": "2026-03-31",
+   "period": null,
+   "projects": null,
+   "reported": "2026-03-31",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+     "date": "2026-03-31",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "Accelerating the next phase of AI ($122B funding announcement)"
+    },
+    {
+     "outlet": "Constellation Research",
+     "url": "https://www.constellationr.com/insights/news/openai-raises-122-billion-touts-2-billion-revenue-month",
+     "date": "2026-03-31",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "OpenAI raises $122 billion, touts $2 billion in revenue a month"
+    },
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/04/01/openai-raises-a-record-usd122-billion-at-as-revenue-crosses-usd2-billion-per-month",
+     "date": "2026-04-01",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "OpenAI raises a record $122 billion as revenue crosses $2 billion per month"
+    }
+   ],
+   "note": "OpenAI said it is 'now generating $2B in revenue per month' (about $24B annualized) when closing its funding round."
+  },
+  {
+   "id": "openai-rev-2026-Q2-6_7b",
+   "lab": "openai",
+   "metric": "revenue",
+   "value": 6700000000,
+   "qualifier": "about",
+   "asOf": "2026-06-30",
+   "period": "2026-Q2",
+   "projects": null,
+   "reported": "2026-08-18",
+   "sources": [
+    {
+     "outlet": "The Wall Street Journal",
+     "url": "https://www.wsj.com/tech/ai/openais-second-quarter-sales-show-tepid-growth-compared-with-anthropic-5cb42998",
+     "date": "2026-08-18",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "OpenAI's second-quarter sales show tepid growth compared with Anthropic"
+    },
+    {
+     "outlet": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/wsj-openai-q2-revenue-grew-18-qoq-to-67b-as-operating-margin-sank-further",
+     "date": "2026-08-18",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "WSJ: OpenAI Q2 Revenue Grew 18% QoQ to $6.7B as Operating Margin Sank Further, Trailing Anthropic's $11.6B"
+    },
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/openai-revenue-6-7-billion-q2-2026/",
+     "date": "2026-08-18",
+     "origin": "The Wall Street Journal",
+     "attribution": "report",
+     "title": "OpenAI revenue climbs to $6.7B in Q2 as growth pace outstrips most tech companies"
+    }
+   ],
+   "note": "People familiar: up about 18% from Q1. With Q1, implies about $12.4B for H1 2026; no H1 figure was itself reported."
+  },
+  {
+   "id": "openai-rr-2026-08-13-40b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 40000000000,
+   "qualifier": "over",
+   "asOf": "2026-08-13",
+   "period": null,
+   "projects": null,
+   "reported": "2026-08-13",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-08-13/openai-s-revenue-run-rate-tops-40-billion-ahead-of-ipo",
+     "date": "2026-08-13",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI's Revenue Run Rate Tops $40 Billion Ahead of IPO"
+    },
+    {
+     "outlet": "investingLive",
+     "url": "https://investinglive.com/stocks/openai-s-annualized-revenue-run-rate-has-surpassed-40-billion-says-a-bloomberg-report/",
+     "date": "2026-08-13",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI's annualized revenue run rate has surpassed $40 billion says a Bloomberg report"
+    }
+   ],
+   "note": "People familiar: over $40B, about double end-2025. Brockman told staff the run rate rose over 20% month on month in July."
+  },
+  {
+   "id": "openai-rr-2026-09-29-70b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 70000000000,
+   "qualifier": "under",
+   "asOf": "2026-09-29",
+   "period": null,
+   "projects": null,
+   "reported": "2026-09-29",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "url": "https://axios.com/2026/09/29/scoop-openais-annual-recurring-revenue-nears-70b",
+     "date": "2026-09-29",
+     "origin": "Axios",
+     "attribution": "report",
+     "title": "Scoop: OpenAI's annual recurring revenue nears $70B"
+    },
+    {
+     "outlet": "Reuters (via The Star)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/09/29/openai039s-annual-recurring-revenue-nears-70-billion-axios-reports",
+     "date": "2026-09-29",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "OpenAI's annualized recurring revenue nears $70 billion, source says"
+    }
+   ],
+   "note": "Gross basis: the FT (Oct 8) says investors computed it Anthropic-style, counting sales through cloud partners at full price; OpenAI says it was not accurate. OpenAI's own (net) figure was about $50B.",
+   "basis": "gross"
+  },
+  {
+   "id": "openai-rr-2026-09-30-50b",
+   "lab": "openai",
+   "metric": "run-rate",
+   "value": 50000000000,
+   "qualifier": "under",
+   "asOf": "2026-09-30",
+   "period": null,
+   "projects": null,
+   "reported": "2026-10-08",
+   "sources": [
+    {
+     "outlet": "Investing.com (FT)",
+     "url": "https://www.investing.com/news/stock-market-news/openai-annualized-revenue-at-50bn-far-below-reports--ft-4939530",
+     "date": "2026-10-08",
+     "origin": "Financial Times",
+     "attribution": "report",
+     "title": "OpenAI annualized revenue at $50bn, far below reports - FT"
+    },
+    {
+     "outlet": "Reuters (via The Daily Guardian)",
+     "url": "https://thedailyguardian.com/business/openais-september-annualized-revenue-nears-50-billion-less-than-previously-indicated-source-says-764466/",
+     "date": "2026-10-08",
+     "origin": "Reuters",
+     "attribution": "report",
+     "title": "OpenAI's September annualized revenue nears $50 billion, less than previously indicated, source says"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://news.bgov.com/artificial-intelligence/openais-annualized-revenue-nears-50-billion-ft-says",
+     "date": "2026-10-08",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI's Revenue Run Rate Nears $50 Billion, Less Than Reported"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/08/open-ai-revenue-nvidia-oracle-coreweave.html",
+     "date": "2026-10-08",
+     "origin": "CNBC",
+     "attribution": "report",
+     "title": "Nvidia, Oracle, CoreWeave and other AI stocks sink on OpenAI revenue report"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/10/08/openais-revenue-is-reportedly-20-billion-less-than-previously-projected/",
+     "date": "2026-10-08",
+     "origin": "Financial Times",
+     "attribution": "report",
+     "title": "OpenAI's revenue is reportedly $20 billion less than previously projected"
+    }
+   ],
+   "note": "OpenAI told investors it was nearly $50B at end of September. CNBC's source: run rate grew 77% in Q3, enterprise 107%."
+  },
+  {
+   "id": "openai-proj-rev-2026-25_6b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 25600000000,
+   "qualifier": null,
+   "asOf": "2026-12-31",
+   "period": "2026",
+   "projects": "revenue",
+   "reported": "2024-10-02",
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-reportedly-sets-ambitious-revenue-target-of-25-billion-in-two-years/",
+     "date": "2024-10-02",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI reportedly sets ambitious revenue target of $25 billion in two years"
+    }
+   ],
+   "note": "Target from an investor presentation viewed by The Information."
+  },
+  {
+   "id": "openai-proj-rev-2026-29_4b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 29400000000,
+   "qualifier": null,
+   "asOf": "2026-12-31",
+   "period": "2026",
+   "projects": "revenue",
+   "reported": "2025-03-26",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-03-26/openai-expects-revenue-will-triple-to-12-7-billion-this-year",
+     "date": "2025-03-26",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI Expects Revenue Will Triple to $12.7 Billion This Year"
+    }
+   ],
+   "note": "Same Bloomberg report: revenue to more than double to $29.4B in 2026."
+  },
+  {
+   "id": "openai-proj-rev-2026-30b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 30000000000,
+   "qualifier": "about",
+   "asOf": "2026-12-31",
+   "period": "2026",
+   "projects": "revenue",
+   "reported": "2025-09-05",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/openai-says-business-will-burn-115-billion-2029",
+     "date": "2025-09-05",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Says Business Will Burn $115 Billion Through 2029"
+    },
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-has-reportedly-misjudged-its-cash-burn-by-80-billion/",
+     "date": "2025-09-06",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI has reportedly misjudged its cash burn by $80 billion"
+    },
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-adds-111-billion-to-its-cash-burn-forecast-as-ai-costs-spiral-beyond-projections/",
+     "date": "2026-02-21",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI adds $111 billion to its cash burn forecast as AI costs spiral beyond projections"
+    }
+   ],
+   "note": "About $30B for 2026 in Sept 2025 projections, repeated in Feb 2026 documents reported by The Information."
+  },
+  {
+   "id": "openai-proj-rr-2026-70b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 70000000000,
+   "qualifier": "over",
+   "asOf": "2026-12-31",
+   "period": null,
+   "projects": "run-rate",
+   "reported": "2026-10-08",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-10-09/openai-expects-70-billion-in-annualized-revenue-by-end-of-2026",
+     "date": "2026-10-08",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI Expects $70 Billion in Annualized Revenue by End of 2026"
+    },
+    {
+     "outlet": "Yahoo Finance (Bloomberg)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-expects-70-billion-annualized-014338719.html",
+     "date": "2026-10-08",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI Expects $70 Billion in Annualized Revenue by End of 2026"
+    },
+    {
+     "outlet": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-revenue-70bn-year-end-50bn-september",
+     "date": "2026-10-09",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI expects a $70bn revenue run rate by year-end, Bloomberg reports"
+    }
+   ],
+   "note": "Shared with investors in funding talks: run rate to reach or exceed $70B by end-2026, mostly from enterprise. OpenAI declined comment."
+  },
+  {
+   "id": "openai-proj-rev-2027-62b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 62000000000,
+   "qualifier": "about",
+   "asOf": "2027-12-31",
+   "period": "2027",
+   "projects": "revenue",
+   "reported": "2026-02-21",
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-adds-111-billion-to-its-cash-burn-forecast-as-ai-costs-spiral-beyond-projections/",
+     "date": "2026-02-21",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI adds $111 billion to its cash burn forecast as AI costs spiral beyond projections"
+    }
+   ],
+   "note": "Feb 2026 internal forecast of about $62B for 2027; the Sept 2025 version had about $60B."
+  },
+  {
+   "id": "openai-proj-rev-2027-100b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 100000000000,
+   "qualifier": "about",
+   "asOf": "2027-12-31",
+   "period": "2027",
+   "projects": "revenue",
+   "reported": "2025-11-01",
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2025/11/01/sam-altman-openai-annual-revenue-13-billion-forecast-100-billion-2027/",
+     "date": "2025-11-01",
+     "origin": "OpenAI",
+     "attribution": "company",
+     "title": "Sam Altman says OpenAI's revenue is 'well more' than reports of $13 billion a year and hints it could hit $100 billion by 2027"
+    }
+   ],
+   "note": "Altman on BG2, when $100B by 2028-29 was floated: 'How about '27?' An informal hint, not a stated forecast."
+  },
+  {
+   "id": "openai-proj-rev-2029-100b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 100000000000,
+   "qualifier": null,
+   "asOf": "2029-12-31",
+   "period": "2029",
+   "projects": "revenue",
+   "reported": "2024-09-27",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2024/09/27/technology/openai-chatgpt-investors-funding.html",
+     "date": "2024-09-27",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "OpenAI Is Growing Fast and Burning Through Piles of Money"
+    },
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-reportedly-sets-ambitious-revenue-target-of-25-billion-in-two-years/",
+     "date": "2024-10-02",
+     "origin": "The New York Times",
+     "attribution": "report",
+     "title": "OpenAI reportedly sets ambitious revenue target of $25 billion in two years"
+    },
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-investors-face-high-risks-internal-forecasts-show/",
+     "date": "2024-10-10",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI investors face high risks, internal forecasts show"
+    }
+   ],
+   "note": "NYT documents and The Information's review of financial documents both put 2029 revenue at $100B."
+  },
+  {
+   "id": "openai-proj-rev-2029-125b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 125000000000,
+   "qualifier": "about",
+   "asOf": "2029-12-31",
+   "period": "2029",
+   "projects": "revenue",
+   "reported": "2025-03-26",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-03-26/openai-expects-revenue-will-triple-to-12-7-billion-this-year",
+     "date": "2025-03-26",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI Expects Revenue Will Triple to $12.7 Billion This Year"
+    },
+    {
+     "outlet": "PYMNTS",
+     "url": "https://www.pymnts.com/artificial-intelligence-2/2025/report-openai-expects-new-products-to-drive-revenue-to-125-billion-in-2029/",
+     "date": "2025-04-23",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Report: OpenAI Expects New Products to Drive Revenue to $125 Billion in 2029"
+    },
+    {
+     "outlet": "CNBC (via NBC New York)",
+     "url": "https://www.nbcnewyork.com/news/business/money-report/openai-hits-10-billion-in-annual-recurring-revenue-fueled-by-chatgpt-growth/6295245/",
+     "date": "2025-06-09",
+     "origin": "CNBC",
+     "attribution": "report",
+     "title": "OpenAI hits $10 billion in annual recurring revenue fueled by ChatGPT growth"
+    }
+   ],
+   "note": "Bloomberg: cash-flow positive in 2029 with revenue topping $125B. The Information (investor docs) and CNBC's source give $125B."
+  },
+  {
+   "id": "openai-proj-rev-2030-174b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 174000000000,
+   "qualifier": null,
+   "asOf": "2030-12-31",
+   "period": "2030",
+   "projects": "revenue",
+   "reported": "2025-04-23",
+   "sources": [
+    {
+     "outlet": "PYMNTS",
+     "url": "https://www.pymnts.com/artificial-intelligence-2/2025/report-openai-expects-new-products-to-drive-revenue-to-125-billion-in-2029/",
+     "date": "2025-04-23",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "Report: OpenAI Expects New Products to Drive Revenue to $125 Billion in 2029"
+    },
+    {
+     "outlet": "Shopifreaks",
+     "url": "https://www.shopifreaks.com/openai-eyes-174b-in-revenue-by-2030-as-chatgpt-gives-way-to-agents-apps-and-billions-of-users/",
+     "date": "2025-04-23",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Eyes $174B in Revenue by 2030 as ChatGPT Gives Way to Agents, Apps, and Billions of Users"
+    }
+   ],
+   "note": "Information shared with current and potential investors, per The Information."
+  },
+  {
+   "id": "openai-proj-rev-2030-200b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 200000000000,
+   "qualifier": "about",
+   "asOf": "2030-12-31",
+   "period": "2030",
+   "projects": "revenue",
+   "reported": "2025-09-05",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://feature.theinformation.com/articles/openai-says-business-will-burn-115-billion-2029",
+     "date": "2025-09-05",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI Says Business Will Burn $115 Billion Through 2029"
+    },
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-has-reportedly-misjudged-its-cash-burn-by-80-billion/",
+     "date": "2025-09-06",
+     "origin": "The Information",
+     "attribution": "report",
+     "title": "OpenAI has reportedly misjudged its cash burn by $80 billion"
+    }
+   ],
+   "note": "Raised 2030 forecast of about $200B, about 15% above the earlier $174B."
+  },
+  {
+   "id": "openai-proj-rev-2030-280b",
+   "lab": "openai",
+   "metric": "projection",
+   "value": 280000000000,
+   "qualifier": "over",
+   "asOf": "2030-12-31",
+   "period": "2030",
+   "projects": "revenue",
+   "reported": "2026-02-20",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-02-20/openai-forecasts-its-revenue-will-top-280-billion-in-2030",
+     "date": "2026-02-20",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI Forecasts Its Revenue Will Top $280 Billion in 2030"
+    },
+    {
+     "outlet": "Fortune (Bloomberg)",
+     "url": "https://fortune.com/2026/02/20/openai-revenue-forecast-280-billion-2030-capex-sam-altman/",
+     "date": "2026-02-20",
+     "origin": "Bloomberg",
+     "attribution": "report",
+     "title": "OpenAI forecasts its revenue will top $280 billion in 2030"
+    },
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/openai-sees-compute-spend-around-223950561.html",
+     "date": "2026-02-20",
+     "origin": "CNBC",
+     "attribution": "report",
+     "title": "OpenAI expects compute spend of around $600 billion through 2030, source says"
+    }
+   ],
+   "note": "CNBC reported first, Bloomberg separately via a person familiar. Consumer and enterprise roughly equal."
+  }
+ ]
+}

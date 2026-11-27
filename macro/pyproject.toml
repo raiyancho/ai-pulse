@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "market-heatmap"
+version = "0.1.0"
+description = "Automated market and macro heatmap (daily + weekly) built from free public data sources"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "requests>=2.31",
+    "yfinance>=0.2.54",
+    "openpyxl>=3.1",   # reads the SPY holdings .xlsx source file
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "xlrd>=2.0.1",
+    "lxml>=5.0",
+    "exchange_calendars>=4.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+market-heatmap = "market_heatmap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "live: tests that hit real network endpoints (skipped unless MH_LIVE_TESTS=1)",
+]

@@ -1,0 +1,1486 @@
+{
+ "about": "Announcements where a company or its chief executive tied job cuts, a hiring freeze or a plan to shrink to AI, in their own words, plus the reversals, a few prominent warnings and Challenger, Gray & Christmas's count of cuts attributed to AI. Each entry was read against its source on the day in checked: the company's own record where one exists, else the interview it was said in or the outlet that printed an unpublished memo. Jobs and shares are as stated.",
+ "updated": "2026-11-01",
+ "headlines": [
+  {
+   "id": "dropbox-2023-04",
+   "date": "2023-04-27",
+   "company": "Dropbox",
+   "kind": "cuts",
+   "jobs": 500,
+   "jobsNote": "about",
+   "share": 0.16,
+   "aiLink": "reinvest",
+   "headline": "Dropbox cuts about 500 jobs (16%) as its CEO says the AI era of computing has arrived",
+   "detail": "Drew Houston's memo cut about 16% of staff, citing slower growth and the arrival of AI, which he said needs a different mix of skills, particularly in AI and early-stage product work.",
+   "source": {
+    "title": "A message from Drew",
+    "venue": "Dropbox Blog",
+    "url": "https://blog.dropbox.com/topics/company/a-message-from-drew",
+    "type": "company"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "ibm-2023-05",
+   "date": "2023-05-01",
+   "company": "IBM",
+   "kind": "freeze",
+   "jobs": 7800,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "IBM to slow or pause back-office hiring; CEO sees about 7,800 roles replaced by AI within five years",
+   "detail": "Arvind Krishna told Bloomberg that hiring for back-office functions such as HR would be suspended or slowed, and that he could see 30% of about 26,000 non-customer-facing roles replaced by AI and automation over five years (the 7,800 is the reporter's arithmetic). IBM later said there was no blanket hiring pause.",
+   "source": {
+    "title": "IBM could stop hiring for jobs that AI can do, CEO says",
+    "venue": "Bloomberg interview (syndicated by The National)",
+    "url": "https://www.thenationalnews.com/business/technology/2023/05/02/ibm-could-stop-hiring-for-jobs-that-ai-can-do-ceo-says",
+    "type": "interview"
+   },
+   "alsoSee": {
+    "title": "IBM to freeze hiring as CEO expects AI to replace 7,800 jobs",
+    "venue": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2023/5/3/ibm-to-freeze-hiring-as-ceo-expects-ai-to-replace-7800-jobs"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "bt-2023-05",
+   "date": "2023-05-18",
+   "company": "BT Group",
+   "kind": "plan",
+   "jobs": 40000,
+   "jobsNote": "40,000–55,000",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "BT plans to shrink by up to 55,000 roles by 2030; its CEO says AI and automation will replace about 10,000",
+   "detail": "With its full-year results BT said its total labour resource (staff and contractors) would fall from 130,000 to 75,000–90,000 by 2028–2030. Chief executive Philip Jansen told reporters automation and AI would replace about 10,000 of those roles; BT's own release cites digitisation, not AI.",
+   "source": {
+    "title": "BT to cut up to 55,000 jobs by 2030 as fibre and AI arrive",
+    "venue": "Reuters (via Yahoo News)",
+    "url": "https://ca.news.yahoo.com/bt-meets-expectations-5-rise-062708566.html",
+    "type": "interview"
+   },
+   "alsoSee": {
+    "title": "Results for the full year to 31 March 2023",
+    "venue": "BT Group newsroom",
+    "url": "https://newsroom.bt.com/results-for-the-full-year-to-31-march-2023/"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "chegg-2023-06",
+   "date": "2023-06-12",
+   "company": "Chegg",
+   "kind": "cuts",
+   "jobs": 80,
+   "jobsNote": "about",
+   "share": 0.04,
+   "aiLink": "reinvest",
+   "headline": "Chegg cuts about 4% of staff to put the company in position to execute its AI strategy",
+   "detail": "Chegg's 8-K cut about 80 employees to better position it to execute against its AI strategy; the CEO's letter said it must fully embrace the breakthroughs in AI and staff its CheggMate product.",
+   "source": {
+    "title": "Chegg, Inc. Form 8-K (June 12, 2023)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1364954/000136495423000095/chgg-20230612.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "klarna-2023-12",
+   "date": "2023-12-03",
+   "company": "Klarna",
+   "kind": "freeze",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Klarna's CEO says it has stopped hiring except engineers, because AI means it needs fewer people",
+   "detail": "Sebastian Siemiatkowski told The Telegraph that Klarna was hiring no one apart from engineers, that the company would shrink, and that AI tools mean it needs fewer people to do the same work.",
+   "source": {
+    "title": "Klarna chief bets on AI app as it freezes hiring",
+    "venue": "The Telegraph",
+    "url": "https://www.telegraph.co.uk/business/2023/12/03/klarna-chief-bets-ai-app-freezes-hiring/",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "paytm-2023-12",
+   "date": "2023-12-25",
+   "company": "Paytm (One 97 Communications)",
+   "kind": "cuts",
+   "jobs": 1000,
+   "jobsNote": "over",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Paytm cuts operations and marketing staff, saying AI-powered automation replaced repetitive roles",
+   "detail": "A Paytm spokesperson said it was transforming operations with AI-powered automation, eliminating repetitive tasks and roles. The Economic Times reported over 1,000 cuts, about 10% of staff; Paytm disputed the number.",
+   "source": {
+    "title": "Paytm lays off over 1,000 employees, impacting 10% of its headcount: Report",
+    "venue": "Business Today (citing The Economic Times)",
+    "url": "https://www.businesstoday.in/latest/corporate/story/paytm-lays-off-over-1000-employees-impacting-10-of-its-headcount-report-410672-2023-12-25",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "challenger-2023",
+   "date": "2024-01-04",
+   "company": "Challenger, Gray & Christmas",
+   "kind": "tally",
+   "jobs": 4247,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "US employers cited AI for 4,247 announced job cuts in 2023, Challenger counts",
+   "detail": "Challenger's December 2023 report put AI-cited cuts at 4,247 for the year (150 in December), out of 721,677 announced US job cuts. It began breaking out AI as a reason in May 2023.",
+   "source": {
+    "title": "Challenger Report, December 2023",
+    "venue": "Challenger, Gray & Christmas",
+    "url": "https://www.challengergray.com/wp-content/uploads/2024/01/Challenger-Report-December-2023.pdf",
+    "type": "report"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "duolingo-2024-01",
+   "date": "2024-01-08",
+   "company": "Duolingo",
+   "kind": "cuts",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Duolingo ends about 10% of its contractor roles as it uses more AI to make content",
+   "detail": "Duolingo offboarded about a tenth of its contractors at the end of 2023; a spokesperson said it needed fewer people for some of that work and that part of it could be attributed to AI. No full-time staff were cut, and the company said AI was not the sole reason.",
+   "source": {
+    "title": "Duolingo Cuts 10% of Contractors as It Uses More AI to Create App Content",
+    "venue": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2024-01-08/duolingo-cuts-10-of-contractors-in-move-to-greater-use-of-ai",
+    "type": "interview"
+   },
+   "alsoSee": {
+    "title": "Translation app Duolingo fired some contract workers in favor of AI",
+    "venue": "The Washington Post (via Indianapolis Business Journal)",
+    "url": "https://www.ibj.com/articles/translation-app-duolingo-fired-some-contract-workers-in-favor-of-ai"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "sap-2024-01",
+   "date": "2024-01-23",
+   "company": "SAP",
+   "kind": "cuts",
+   "jobs": 8000,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "reinvest",
+   "headline": "SAP restructuring affects about 8,000 positions as it shifts its focus to Business AI",
+   "detail": "SAP's 2024 transformation programme (about €2 billion) covered about 8,000 positions to sharpen its focus on Business AI and AI-driven efficiencies; most were to be handled through voluntary leave and reskilling, with headcount expected near flat by year-end.",
+   "source": {
+    "title": "SAP Updates its Ambition 2025 and Announces Transformation Program for 2024 (Form 6-K, Exhibit 99.2)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465924006500/tm244006d1_ex99-2.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "chegg-2024-06",
+   "date": "2024-06-17",
+   "company": "Chegg",
+   "kind": "cuts",
+   "jobs": 441,
+   "jobsNote": "about",
+   "share": 0.23,
+   "aiLink": "reinvest",
+   "headline": "Chegg cuts about 23% of staff; savings partly fund AI product work",
+   "detail": "Chegg cut about 441 roles, many in India content teams. The CEO's shareholder letter said new technology lets it create content more cheaply and the savings would help build more AI-driven tools; the 8-K itself does not name AI.",
+   "source": {
+    "title": "Chegg shareholder letter (Exhibit to Form 8-K, June 17, 2024)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1364954/000136495424000066/shareholderletter.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "intuit-2024-07",
+   "date": "2024-07-10",
+   "company": "Intuit",
+   "kind": "cuts",
+   "jobs": 1800,
+   "jobsNote": "about",
+   "share": 0.1,
+   "aiLink": "reinvest",
+   "headline": "Intuit cuts about 1,800 jobs (10%) to refocus on AI, and plans to hire about as many",
+   "detail": "Sasan Goodarzi's email, filed with an 8-K, said about 1,800 employees would leave, about 1,050 of them for performance, as Intuit moves investment into AI; it planned to hire about 1,800, mainly in engineering, product and customer-facing roles.",
+   "source": {
+    "title": "Email to Intuit employees (Exhibit 99.01 to Form 8-K)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687824000030/ex9901-emltointuitemployee.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "cisco-2024-08",
+   "date": "2024-08-14",
+   "company": "Cisco",
+   "kind": "cuts",
+   "jobs": null,
+   "jobsNote": "",
+   "share": 0.07,
+   "aiLink": "reinvest",
+   "headline": "Cisco cuts about 7% of staff to reinvest in growth areas, AI among them",
+   "detail": "Cisco's 8-K announced a restructuring affecting about 7% of its global workforce, with up to $1 billion in charges, to invest in key growth opportunities; its CFO said Cisco would invest to win in AI, cloud and security. No headcount was given.",
+   "source": {
+    "title": "Cisco Systems Form 8-K (Aug 14, 2024)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312524200636/d878533d8k.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "klarna-2024-08",
+   "date": "2024-08-27",
+   "company": "Klarna",
+   "kind": "plan",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Klarna says AI helped shrink it from about 5,000 roles to 3,800 by not hiring, and points toward about 2,000",
+   "detail": "With its first-half results, Sebastian Siemiatkowski told Reuters Klarna had gone from about 5,000 positions to about 3,800 in a year simply by not hiring since September 2023, and could eventually reach about 2,000 (Reuters' paraphrase). Klarna's release credits AI with a 73% rise in revenue per employee.",
+   "source": {
+    "title": "Sweden's Klarna says AI chatbots help shrink headcount",
+    "venue": "Reuters (via AOL)",
+    "url": "https://www.aol.com/news/swedens-klarna-says-ai-chatbots-122208796.html",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "challenger-2024-09",
+   "date": "2024-09-11",
+   "company": "Challenger, Gray & Christmas",
+   "kind": "tally",
+   "jobs": 7000,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Challenger: AI-cited US job cuts reached about 7,000 so far in 2024, up from 4,247 in 2023",
+   "detail": "In an interview posted on its site, Challenger said AI-cited cuts for 2024 stood at about 7,000 by early September. Its 2024 year-end release gave no AI figure.",
+   "source": {
+    "title": "Wealth! Interview with Andy Challenger: How AI is shifting the jobs market",
+    "venue": "Challenger, Gray & Christmas",
+    "url": "https://www.challengergray.com/blog/wealth-interview-with-andy-challenger-how-ai-is-shifting-the-jobs-market/",
+    "type": "report"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "chegg-2024-11",
+   "date": "2024-11-12",
+   "company": "Chegg",
+   "kind": "cuts",
+   "jobs": 319,
+   "jobsNote": "",
+   "share": 0.21,
+   "aiLink": "cited",
+   "headline": "Chegg cuts 21% of staff, citing competition and students' adoption of generative AI",
+   "detail": "Chegg's 8-K announced a restructuring affecting 319 employees to align costs with industry challenges, including competition and student adoption of generative AI products. Here AI is disrupting Chegg's business rather than doing its work.",
+   "source": {
+    "title": "Chegg, Inc. Form 8-K (November 12, 2024)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1364954/000136495424000084/chgg-20241112.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "salesforce-2024-12",
+   "date": "2024-12-09",
+   "company": "Salesforce",
+   "kind": "freeze",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Salesforce CEO says it will add no software engineers in 2025 because AI raised their productivity",
+   "detail": "On the 20VC podcast Marc Benioff said Salesforce would add no software engineers the next year because Agentforce and other AI raised engineering productivity by over 30%, and that it would need fewer support engineers, while adding 1,000–2,000 salespeople. He repeated it on the February 2025 earnings call.",
+   "source": {
+    "title": "Marc Benioff: Why Salesforce Isn't Hiring Software Engineers (E1236), transcript",
+    "venue": "20VC with Harry Stebbings",
+    "url": "https://20vc.substack.com/api/v1/file/1112691a-cc9e-44e8-bbc7-ad0ec089ddc6.pdf",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "klarna-2024-12",
+   "date": "2024-12-12",
+   "company": "Klarna",
+   "kind": "warning",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Klarna's CEO says AI can already do all human jobs and that Klarna stopped hiring a year earlier",
+   "detail": "Sebastian Siemiatkowski told Bloomberg TV that Klarna stopped hiring about a year earlier and shrank from 4,500 to 3,500 staff, and that AI can already do all the jobs humans do. Klarna later told TechCrunch it still backfilled some essential roles.",
+   "source": {
+    "title": "Klarna Stopped All Hiring a Year Ago to Replace Workers With AI, CEO Says",
+    "venue": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2024-12-12/klarna-stopped-all-hiring-a-year-ago-to-replace-workers-with-ai",
+    "type": "interview"
+   },
+   "alsoSee": {
+    "title": "Klarna's CEO says it stopped hiring thanks to AI but still advertises many open positions",
+    "venue": "TechCrunch",
+    "url": "https://techcrunch.com/2024/12/14/klarnas-ceo-says-it-stopped-hiring-thanks-to-ai-but-still-advertises-many-open-positions"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "workday-2025-02",
+   "date": "2025-02-05",
+   "company": "Workday",
+   "kind": "cuts",
+   "jobs": 1750,
+   "jobsNote": "about",
+   "share": 0.085,
+   "aiLink": "reinvest",
+   "headline": "Workday cuts about 1,750 jobs (8.5%) to shift resources toward AI and platform investment",
+   "detail": "Workday's 8-K disclosed about 1,750 positions eliminated; CEO Carl Eschenbach's note to staff tied it to prioritising investments such as AI and its platform, while hiring continues in strategic areas.",
+   "source": {
+    "title": "Workday Form 8-K, Exhibit 99.1: Note to Workday employees from the CEO",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781125000030/wday-020525x991.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "autodesk-2025-02",
+   "date": "2025-02-27",
+   "company": "Autodesk",
+   "kind": "cuts",
+   "jobs": 1350,
+   "jobsNote": "about",
+   "share": 0.09,
+   "aiLink": "reinvest",
+   "headline": "Autodesk cuts about 1,350 jobs (9%) to move resources into cloud, platform and AI",
+   "detail": "Autodesk's 8-K announced a restructuring of about 9% of its workforce while reallocating resources to its priorities of cloud, platform and AI; CEO Andrew Anagnost's letter set out faster AI investment.",
+   "source": {
+    "title": "Autodesk Form 8-K (fiscal 2026 restructuring plan)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939725000013/adsk-20250226.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "klarna-2025-03",
+   "date": "2025-03-14",
+   "company": "Klarna",
+   "kind": "freeze",
+   "jobs": 2105,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Klarna's IPO filing credits AI as full-time staff fell to 3,422 from 5,527 in two years, and expects more declines",
+   "detail": "Klarna's F-1 gave about 5,527 full-time employees at end-2022, 4,352 at end-2023 and 3,422 at end-2024, a fall it put down to a decision to reduce headcount and gain efficiency by using AI, mostly through attrition; it expects numbers to keep falling. The 2,105 is the difference.",
+   "source": {
+    "title": "Klarna Group plc Form F-1 registration statement",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/2003292/000162828025012824/klarnagroupplcf-1.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "block-2025-03",
+   "date": "2025-03-25",
+   "company": "Block",
+   "kind": "cuts",
+   "jobs": 931,
+   "jobsNote": "",
+   "share": 0.08,
+   "aiLink": "denied",
+   "headline": "Block lays off 931 (about 8%); Jack Dorsey's memo says it is not about replacing people with AI",
+   "detail": "Dorsey's email to staff announced 931 layoffs and said they were not about a financial target, replacing people with AI, or changing Block's headcount cap. Block did not publish the email.",
+   "source": {
+    "title": "Read the email Jack Dorsey sent when he cut 931 of Block's staff",
+    "venue": "TechCrunch",
+    "url": "https://techcrunch.com/2025/03/25/read-the-email-jack-dorsey-sent-when-he-cut-931-of-blocks-staff/",
+    "type": "press"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "shopify-2025-04",
+   "date": "2025-04-07",
+   "company": "Shopify",
+   "kind": "freeze",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Shopify CEO memo: teams must show AI can't do the work before asking for more headcount",
+   "detail": "Tobi Lütke posted his internal memo making reflexive AI use a baseline expectation: before asking for more headcount or resources, teams must show why they cannot get it done with AI.",
+   "source": {
+    "title": "Reflexive AI usage is now a baseline expectation at Shopify (memo)",
+    "venue": "X (@tobi)",
+    "url": "https://x.com/tobi/status/1909251946235437514",
+    "type": "company"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "duolingo-2025-04",
+   "date": "2025-04-28",
+   "company": "Duolingo",
+   "kind": "freeze",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Duolingo goes 'AI-first': it will phase out contractors for work AI can do and tie headcount to automation",
+   "detail": "Luis von Ahn's all-hands email said Duolingo would gradually stop using contractors for work AI can handle and grant headcount only where a team cannot automate more of its work. He later said AI is not replacing employees and hiring continues.",
+   "source": {
+    "title": "Below is an all-hands email from our CEO, Luis von Ahn",
+    "venue": "Duolingo on LinkedIn",
+    "url": "https://www.linkedin.com/posts/duolingo_below-is-an-all-hands-email-from-our-activity-7322560534824865792-l9vh/",
+    "type": "company"
+   },
+   "alsoSee": {
+    "title": "Luis von Ahn clarifies the AI memo: AI is not replacing employees and hiring continues",
+    "venue": "Luis von Ahn on LinkedIn",
+    "url": "https://www.linkedin.com/posts/luis-von-ahn-duolingo_one-of-the-most-important-things-leaders-activity-7331386411670982658-jpfX/"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "ibm-2025-05",
+   "date": "2025-05-05",
+   "company": "IBM",
+   "kind": "cuts",
+   "jobs": 200,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "IBM's CEO says AI agents took over the work of a couple hundred HR staff while total headcount rose",
+   "detail": "Arvind Krishna told The Wall Street Journal IBM had used AI agents to replace a couple hundred human-resources workers, and that overall employment rose as savings went into programming and sales roles.",
+   "source": {
+    "title": "IBM CEO Says AI Has Replaced Hundreds of Workers but Created New Programming, Sales Jobs",
+    "venue": "The Wall Street Journal",
+    "url": "https://www.wsj.com/articles/ibm-ceo-says-ai-has-replaced-hundreds-of-workers-but-created-new-programming-sales-jobs-54ea6b58",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "crowdstrike-2025-05",
+   "date": "2025-05-06",
+   "company": "CrowdStrike",
+   "kind": "cuts",
+   "jobs": 500,
+   "jobsNote": "about",
+   "share": 0.05,
+   "aiLink": "replaced",
+   "headline": "CrowdStrike cuts about 500 jobs (5%); its CEO says AI flattens the hiring curve",
+   "detail": "CrowdStrike's 8-K disclosed a plan affecting about 500 positions. George Kurtz's note to staff called AI a force multiplier across the business that flattens its hiring curve.",
+   "source": {
+    "title": "CrowdStrike Form 8-K, Exhibit 99.1: Note to CrowdStrike employees from the CEO",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465925045244/tm2514190d1_ex99-1.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "klarna-2025-05",
+   "date": "2025-05-08",
+   "company": "Klarna",
+   "kind": "reversal",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Klarna's CEO pledges customers can always reach a human, recruiting service staff after its AI push",
+   "detail": "Sebastian Siemiatkowski told Bloomberg Klarna would recruit customer-service workers so customers can always speak to a person, admitting that cost had weighed too heavily in its AI-led service and lowered quality. AI still handles much of its support.",
+   "source": {
+    "title": "Klarna Turns From AI to Real Person Customer Service",
+    "venue": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2025-05-08/klarna-turns-from-ai-to-real-person-customer-service",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "chegg-2025-05",
+   "date": "2025-05-12",
+   "company": "Chegg",
+   "kind": "cuts",
+   "jobs": 248,
+   "jobsNote": "",
+   "share": 0.22,
+   "aiLink": "cited",
+   "headline": "Chegg cuts 248 jobs (22%) as Google's AI Overviews and AI rivals erode its traffic",
+   "detail": "Chegg's 8-K cited industry challenges and falling traffic; in its results release the CEO blamed Google's AI Overviews for keeping web traffic captive and noted AI companies courting students.",
+   "source": {
+    "title": "Chegg Form 8-K, Exhibit 99.01: Q1 2025 results press release",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1364954/000136495425000049/a9901-financialresultsq120.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "jpmorgan-2025-05",
+   "date": "2025-05-19",
+   "company": "JPMorgan Chase",
+   "kind": "plan",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "JPMorgan expects consumer-bank operations headcount to fall about 10% over five years as AI tools spread",
+   "detail": "At its 2025 Investor Day, consumer-bank chief Marianne Lake said operations headcount should trend down about 10% over five years even as the business grows, with operations leading its use of new AI tools; the CFO asked staff to resist headcount growth.",
+   "source": {
+    "title": "2025 Investor Day transcript: Consumer & Community Banking",
+    "venue": "JPMorgan Chase investor relations",
+    "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/events/2025/jpmc-2025-investor-day/ccb.pdf",
+    "type": "company"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "anthropic-2025-05",
+   "date": "2025-05-28",
+   "company": "Anthropic (Dario Amodei)",
+   "kind": "warning",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Anthropic's CEO warns AI could wipe out half of entry-level white-collar jobs within one to five years",
+   "detail": "Dario Amodei told Axios AI could eliminate half of entry-level white-collar jobs and push US unemployment to 10–20% within one to five years. Nvidia's Jensen Huang publicly disagreed.",
+   "source": {
+    "title": "Behind the Curtain: A white-collar bloodbath",
+    "venue": "Axios",
+    "url": "https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic",
+    "type": "interview"
+   },
+   "alsoSee": {
+    "title": "Nvidia's Jensen Huang says he disagrees with almost everything Anthropic CEO Dario Amodei says",
+    "venue": "Fortune",
+    "url": "https://fortune.com/2025/06/11/nvidia-jensen-huang-disagress-anthropic-ceo-dario-amodei-ai-jobs"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "business-insider-2025-05",
+   "date": "2025-05-29",
+   "company": "Business Insider",
+   "kind": "cuts",
+   "jobs": null,
+   "jobsNote": "",
+   "share": 0.21,
+   "aiLink": "cited",
+   "headline": "Business Insider cuts about 21% of staff amid traffic drops, as its CEO says it is going all-in on AI",
+   "detail": "Barbara Peng's memo cut about a fifth of staff across departments to withstand extreme traffic drops, and said BI is going all-in on AI, with most staff already using it.",
+   "source": {
+    "title": "Business Insider will lay off 21% of staff amid AI disruption",
+    "venue": "Nieman Lab (memo in full)",
+    "url": "https://www.niemanlab.org/2025/05/business-insider-will-lay-off-21-of-staff-amid-ai-disruption-and-extreme-traffic-drops-outside-of-our-control/",
+    "type": "press"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "bt-2025-06",
+   "date": "2025-06-15",
+   "company": "BT Group",
+   "kind": "plan",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "BT's CEO says AI could shrink BT further than its plan to cut up to 55,000 roles by 2030",
+   "detail": "Allison Kirkby told the Financial Times the earlier job-cut plans did not reflect the full potential of AI and that BT may be even smaller by the end of the decade.",
+   "source": {
+    "title": "BT chief eyes deeper job cuts as AI becomes more powerful",
+    "venue": "Financial Times",
+    "url": "https://www.ft.com/content/c8d41424-f2d9-418e-8da2-55823f1c22ca",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "amazon-2025-06",
+   "date": "2025-06-17",
+   "company": "Amazon",
+   "kind": "plan",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Amazon's Jassy says generative AI will shrink its total corporate workforce over the next few years",
+   "detail": "Andy Jassy's message to employees said Amazon will need fewer people for some jobs and more for others, and expects efficiency gains from using AI to reduce its total corporate workforce over the next few years. No number or immediate cuts.",
+   "source": {
+    "title": "Message from CEO Andy Jassy: Some thoughts on Generative AI",
+    "venue": "About Amazon",
+    "url": "https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai",
+    "type": "company"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "challenger-2025-h1",
+   "date": "2025-07-02",
+   "company": "Challenger, Gray & Christmas",
+   "kind": "tally",
+   "jobs": 75,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Challenger: only 75 of 744,308 announced US job cuts in the first half of 2025 were explicitly blamed on AI",
+   "detail": "Challenger's June 2025 report counted 20,000 cuts for technological updates, automation and AI among them, but only 75 explicitly attributed to AI; it noted many companies file AI-related changes under broader reasons.",
+   "source": {
+    "title": "Summer Lull in June 2025 as Companies Announce Virtually the Same Number of Cuts as Last Year",
+    "venue": "Challenger, Gray & Christmas",
+    "url": "https://www.challengergray.com/blog/june-2025-companies-announce-virtually-the-same-number-of-cuts-as-last-year-highest-q2-ytd-cuts-since-2020/",
+    "type": "report"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "recruit-2025-07",
+   "date": "2025-07-10",
+   "company": "Recruit Holdings (Indeed and Glassdoor)",
+   "kind": "cuts",
+   "jobs": 1300,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Recruit cuts about 1,300 jobs at Indeed and Glassdoor; its CEO's memo says AI is changing the world",
+   "detail": "Hisayuki Idekoba's internal memo cut about 1,300 roles (about 6% of the HR Technology segment) and folded Glassdoor into Indeed, saying AI is changing the world and the company must adapt; on the earnings call management put it in the context of automation.",
+   "source": {
+    "title": "Indeed and Glassdoor to cut 1,300 jobs, boost AI use",
+    "venue": "UPI",
+    "url": "https://www.upi.com/Top_News/US/2025/07/11/technology-ai-indeed-glassdoor-1300-jobs-cut/9001752253504/",
+    "type": "press"
+   },
+   "alsoSee": {
+    "title": "Q1 FY2025 earnings call transcript (Aug. 5, 2025)",
+    "venue": "Recruit Holdings",
+    "url": "https://recruit-holdings.com/en/ir/library/upload/recruit_202603q1_call-transcript_en"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "microsoft-2025-07",
+   "date": "2025-07-24",
+   "company": "Microsoft",
+   "kind": "cuts",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Nadella's memo places Microsoft's July layoffs, about 9,000 roles, within the AI platform shift",
+   "detail": "Microsoft cut about 9,000 roles on July 2 without naming AI. Satya Nadella's memo three weeks later called the layoffs the enigma of success during the AI platform shift and made AI transformation a top priority, without saying AI did the work; headcount was roughly unchanged.",
+   "source": {
+    "title": "Recommitting to our why, what, and how",
+    "venue": "Official Microsoft Blog",
+    "url": "https://blogs.microsoft.com/blog/2025/07/24/recommitting-to-our-why-what-and-how/",
+    "type": "company"
+   },
+   "alsoSee": {
+    "title": "Microsoft laying off about 9,000 employees in latest round of cuts",
+    "venue": "CNBC",
+    "url": "https://www.cnbc.com/2025/07/02/microsoft-laying-off-about-9000-employees-in-latest-round-of-cuts.html"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "tcs-2025-07",
+   "date": "2025-07-27",
+   "company": "Tata Consultancy Services",
+   "kind": "cuts",
+   "jobs": 12000,
+   "jobsNote": "over",
+   "share": 0.02,
+   "aiLink": "denied",
+   "headline": "TCS to cut about 2% of staff, over 12,000 jobs, while deploying AI at scale; its CEO says it is not because of AI",
+   "detail": "TCS said that, on its way to becoming future-ready and deploying AI at scale, it would release about 2% of its workforce, mostly middle and senior grades, during the fiscal year. CEO K. Krithivasan then said the cut was about future skills, not AI.",
+   "source": {
+    "title": "TCS to lay off over 12,000 employees this year",
+    "venue": "PTI (via The Week)",
+    "url": "https://www.theweek.in/wire-updates/business/2025/07/27/del56-biz-tcs-layoffs.amp.html",
+    "type": "press"
+   },
+   "alsoSee": {
+    "title": "'Not AI, But Skill Mismatch': TCS To Cut 12,000 Jobs",
+    "venue": "Swarajya (on a Moneycontrol interview)",
+    "url": "https://swarajyamag.com/amp/story/news-brief/not-ai-but-skill-mismatch-tcs-to-cut-12000-jobs-amid-push-for-future-ready-workforce"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "cba-2025-07",
+   "date": "2025-07-29",
+   "company": "Commonwealth Bank of Australia",
+   "kind": "cuts",
+   "jobs": 45,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Commonwealth Bank cuts 45 customer-service roles after launching an AI voice bot",
+   "detail": "CBA made 45 Direct Banking roles redundant after introducing an AI voice bot on its inbound line; a spokesman said investment in technology, including AI, meant some roles and work can change.",
+   "source": {
+    "title": "CBA cuts at least 45 jobs to make room for AI, unions furious",
+    "venue": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/digital-transformation/12434-cba-cuts-at-least-45-jobs-to-make-room-for-ai-unions-furious",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "cba-2025-08",
+   "date": "2025-08-21",
+   "company": "Commonwealth Bank of Australia",
+   "kind": "reversal",
+   "jobs": 45,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Commonwealth Bank reverses its 45 AI-linked job cuts after a union challenge and admits an error",
+   "detail": "After a Finance Sector Union dispute at the Fair Work Commission, CBA said its assessment that the roles were no longer needed after the voice bot rollout was an error, apologised, and let staff keep their roles or take a voluntary exit.",
+   "source": {
+    "title": "CBA reverses AI-driven job cuts, admits 'error'",
+    "venue": "Information Age (ACS)",
+    "url": "https://ia.acs.org.au/article/2025/cba-reverses-ai-driven-job-cuts--admits--error-.html",
+    "type": "interview"
+   },
+   "alsoSee": {
+    "title": "CBA backflips on AI cuts, but the threat remains",
+    "venue": "Finance Sector Union",
+    "url": "https://www.fsunion.org.au/cba-backflips-on-ai-cuts-but-the-threat-remains/"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "salesforce-2025-08",
+   "date": "2025-08-29",
+   "company": "Salesforce",
+   "kind": "cuts",
+   "jobs": 4000,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Salesforce's Benioff says AI agents let it cut support staff from about 9,000 to about 5,000",
+   "detail": "On The Logan Bartlett Show, Marc Benioff said he had reduced support from 9,000 heads to about 5,000 because he needs fewer heads; Salesforce said Agentforce had cut support cases so it no longer backfills those roles.",
+   "source": {
+    "title": "Salesforce CEO confirms 4,000 layoffs 'because I need less heads' with AI",
+    "venue": "CNBC",
+    "url": "https://www.cnbc.com/2025/09/02/salesforce-ceo-confirms-4000-layoffs-because-i-need-less-heads-with-ai.html",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "fiverr-2025-09",
+   "date": "2025-09-15",
+   "company": "Fiverr",
+   "kind": "cuts",
+   "jobs": 250,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "reinvest",
+   "headline": "Fiverr cuts about 250 jobs to become an AI-first company",
+   "detail": "Fiverr told the SEC it was cutting about 250 team members in an AI-focused transformation; CEO Micha Kaufman's letter said the aim was a leaner, faster, AI-first company investing heavily in AI talent. The press put it at about 30% of staff.",
+   "source": {
+    "title": "Fiverr Form 6-K, Exhibit 99.1 (shareholder update and CEO letter)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1762301/000117891325003327/exhibit_99-1.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "accenture-2025-09",
+   "date": "2025-09-25",
+   "company": "Accenture",
+   "kind": "cuts",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "reinvest",
+   "headline": "Accenture launches an $865 million restructuring, exiting staff it cannot reskill as it pivots to AI",
+   "detail": "Accenture booked a $615 million business-optimisation charge (with about $250 million more to come), combining upskilling with exiting people where reskilling is not viable and finding efficiencies including through AI. It gave no job count and said headcount would still grow.",
+   "source": {
+    "title": "Accenture Reports Fourth-Quarter and Full-Year Fiscal 2025 Results (Form 8-K, Exhibit 99)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737325000213/q4fy25earnings8-kexhibit.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "walmart-2025-09",
+   "date": "2025-09-26",
+   "company": "Walmart",
+   "kind": "freeze",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Walmart expects to hold headcount flat at about 2.1 million for three years as AI changes every job",
+   "detail": "CEO Doug McMillon said AI will change literally every job, and Walmart said it expects to keep its global headcount roughly flat for three years while the mix of jobs changes, as The Wall Street Journal reported.",
+   "source": {
+    "title": "Walmart will keep headcount flat for now even as AI changes every job",
+    "venue": "Fortune (citing The Wall Street Journal)",
+    "url": "https://www.fortune.com/2025/09/27/ai-ceos-job-market-transformation-walmart-accenture-salesforce",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "lufthansa-2025-09",
+   "date": "2025-09-29",
+   "company": "Lufthansa Group",
+   "kind": "plan",
+   "jobs": 4000,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Lufthansa plans to cut about 4,000 administrative jobs by 2030 as AI and digitalisation make processes leaner",
+   "detail": "At its Capital Markets Day Lufthansa said it would cut about 4,000 jobs worldwide by 2030, mostly administrative roles in Germany, because digitalisation and more use of AI will make many processes more efficient.",
+   "source": {
+    "title": "Lufthansa Group is consistently pursuing its strategy and aims to significantly increase profitability",
+    "venue": "Lufthansa Group newsroom",
+    "url": "https://newsroom.lufthansagroup.com/en/lufthansa-group-is-consistently-pursuing-its-strategy-and-aims-to-significantly-increase-profitability/",
+    "type": "company"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "paycom-2025-10",
+   "date": "2025-10-01",
+   "company": "Paycom",
+   "kind": "cuts",
+   "jobs": 500,
+   "jobsNote": "over",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Paycom lays off over 500 Oklahoma City staff, citing AI and automation of back-office roles",
+   "detail": "The payroll-software maker said the restructuring followed efficiencies from advanced automation and AI-driven technology and hit only non-client-facing back-office roles. The number comes from reporters; Paycom gave none.",
+   "source": {
+    "title": "Paycom eliminates over 500 OKC jobs, here's why",
+    "venue": "News 9 (KWTV, Oklahoma City)",
+    "url": "https://www.news9.com/story/68dd487999d76e9f790c57d1/paycom-layoff-500-okc-employees/",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "goldman-2025-10",
+   "date": "2025-10-14",
+   "company": "Goldman Sachs",
+   "kind": "freeze",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Goldman Sachs's 'OneGS 3.0' memo constrains headcount growth and makes limited cuts as it adopts AI",
+   "detail": "A memo from David Solomon, John Waldron and Denis Coleman said AI could unlock significant productivity gains and that the bank would constrain headcount growth through year-end with a limited reduction in roles; it still expected net headcount growth in 2025.",
+   "source": {
+    "title": "Goldman Sachs eyes job cuts and hiring slowdown amid AI push, memo shows",
+    "venue": "Reuters (via TradingView)",
+    "url": "https://www.tradingview.com/news/reuters.com,2025:newsml_L3N3VV1FA:0-goldman-sachs-eyes-job-cuts-and-hiring-slowdown-amid-ai-push-memo-shows",
+    "type": "press"
+   },
+   "alsoSee": {
+    "title": "Goldman Sachs Form 10-Q for the quarter ended September 30, 2025",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225001411/gs-20250930.htm"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "chegg-2025-10",
+   "date": "2025-10-27",
+   "company": "Chegg",
+   "kind": "cuts",
+   "jobs": 388,
+   "jobsNote": "",
+   "share": 0.45,
+   "aiLink": "cited",
+   "headline": "Chegg cuts 388 roles, about 45% of staff, blaming AI and falling Google traffic",
+   "detail": "Chegg said it would stay a standalone public company and restructure, eliminating 388 roles, because the new realities of AI and less traffic from Google had cut its traffic and revenue.",
+   "source": {
+    "title": "Chegg to Remain a Standalone Public Company (Form 8-K, Exhibit 99.01)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1364954/000136495425000112/a9901-pressreleasecheggtor.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "amazon-2025-10",
+   "date": "2025-10-28",
+   "company": "Amazon",
+   "kind": "cuts",
+   "jobs": 14000,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Amazon cuts about 14,000 corporate roles; its HR chief cites AI, then Jassy says it is about culture",
+   "detail": "Beth Galetti told staff Amazon would cut about 14,000 corporate roles to remove layers and move resources to its biggest bets, framing it with AI as the most transformative technology since the internet. Two days later Andy Jassy said the cuts were not really financial or AI-driven but about culture.",
+   "source": {
+    "title": "Staying nimble and continuing to strengthen our organizations",
+    "venue": "About Amazon",
+    "url": "https://www.aboutamazon.com/news/company-news/amazon-workforce-reduction",
+    "type": "company"
+   },
+   "alsoSee": {
+    "title": "Amazon CEO says 14,000-person layoffs weren't due to AI or finances",
+    "venue": "TheWrap",
+    "url": "https://www.thewrap.com/amazon-layoffs-not-ai-finances-andy-jassy-comments/"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "abn-amro-2025-11",
+   "date": "2025-11-25",
+   "company": "ABN AMRO",
+   "kind": "plan",
+   "jobs": 5200,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "ABN AMRO plans 5,200 fewer full-time jobs by 2028 as it digitalises processes and embeds AI",
+   "detail": "At its Capital Markets Day the bank said its workforce will fall by 5,200 FTEs net by 2028 against 2024, about half through attrition, as it simplifies and digitalises processes with AI embedded; AI is one part of the plan.",
+   "source": {
+    "title": "ABN AMRO presents roadmap for profitable growth and new financial targets for 2028",
+    "venue": "ABN AMRO newsroom",
+    "url": "https://www.abnamro.com/en/news/abn-amro-presents-roadmap-for-profitable-growth-and-new-financial-targets",
+    "type": "company"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "hp-2025-11",
+   "date": "2025-11-25",
+   "company": "HP Inc.",
+   "kind": "plan",
+   "jobs": 4000,
+   "jobsNote": "4,000–6,000",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "HP plans to cut 4,000–6,000 jobs by fiscal 2028 under an AI adoption programme",
+   "detail": "HP's fiscal 2026 plan drives customer satisfaction, product innovation and productivity through AI adoption, reducing gross global headcount by about 4,000–6,000 by the end of fiscal 2028 for about $1 billion of run-rate savings.",
+   "source": {
+    "title": "HP Inc. Reports Fiscal 2025 Full Year and Fourth Quarter Results (Form 8-K, Exhibit 99.1)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721725000068/hp103125exhibit991q425.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "wells-fargo-2025-12",
+   "date": "2025-12-09",
+   "company": "Wells Fargo",
+   "kind": "warning",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Wells Fargo's CEO expects fewer employees next year and calls AI significant for future headcount",
+   "detail": "Charlie Scharf said that even before AI the bank expects fewer people next year and more severance, and called AI extremely significant for efficiency and for what it may do to headcount.",
+   "source": {
+    "title": "Wells Fargo expects more job cuts, will roll out AI gradually in 2026",
+    "venue": "Reuters (via Kitco News)",
+    "url": "https://www.kitco.com/news/off-the-wire/2025-12-09/wells-fargo-expects-more-job-cuts-will-roll-out-ai-gradually-2026",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "challenger-2025",
+   "date": "2026-01-08",
+   "company": "Challenger, Gray & Christmas",
+   "kind": "tally",
+   "jobs": 54836,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Challenger: US employers cited AI in 54,836 announced job cuts in 2025",
+   "detail": "Challenger's 2025 year-end report counted 54,836 announced cuts attributed to AI (142 in December), out of 1,206,374 announced US cuts, and 71,825 since it began tracking AI in 2023. These are announced plans, not completed layoffs.",
+   "source": {
+    "title": "2025 Year-End Challenger Report: Highest Q4 Layoffs Since 2008; Lowest YTD Hiring Since 2010",
+    "venue": "Challenger, Gray & Christmas",
+    "url": "https://www.challengergray.com/blog/2025-year-end-challenger-report-highest-q4-layoffs-since-2008-lowest-ytd-hiring-since-2010/",
+    "type": "report"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "dow-2026-01",
+   "date": "2026-01-29",
+   "company": "Dow",
+   "kind": "cuts",
+   "jobs": 4500,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Dow to cut about 4,500 roles in a programme that leans partly on AI and automation",
+   "detail": "Dow's board approved cutting about 4,500 roles globally ($600–800 million in severance) in a plan to lift operating EBITDA by at least $2 billion, in part by using AI and automation.",
+   "source": {
+    "title": "Dow Inc. Form 8-K (Items 2.05 and 8.01), Jan. 29, 2026",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178826000009/dow-20260126.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "suleyman-2026-02",
+   "date": "2026-02-11",
+   "company": "Microsoft AI (Mustafa Suleyman)",
+   "kind": "warning",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Microsoft AI chief Suleyman predicts most white-collar computer work will be automated within 12–18 months",
+   "detail": "In a Financial Times interview Mustafa Suleyman said most white-collar tasks done at a computer, by lawyers, accountants, project managers and marketers, will be fully automated within 12 to 18 months.",
+   "source": {
+    "title": "Microsoft AI CEO predicts 'most, if not all' white-collar tasks will be automated within 18 months",
+    "venue": "Business Insider (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/news/microsoft-ai-ceo-predicts-most-221645947.html",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "altman-2026-02",
+   "date": "2026-02-19",
+   "company": "OpenAI (Sam Altman)",
+   "kind": "warning",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "denied",
+   "headline": "OpenAI's Altman says some companies are 'AI washing' layoffs they would have made anyway",
+   "detail": "At the India AI Impact Summit Sam Altman said some companies blame AI for layoffs they would otherwise make, while adding that real AI-driven displacement is coming.",
+   "source": {
+    "title": "Sam Altman warns 'AI washing' is real, but tech-related job displacement is on the way",
+    "venue": "Fortune",
+    "url": "https://www.fortune.com/2026/02/19/sam-altman-confirms-ai-washing-job-displacement-layoffs",
+    "type": "interview"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "wisetech-2026-02",
+   "date": "2026-02-25",
+   "company": "WiseTech Global",
+   "kind": "cuts",
+   "jobs": 2000,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "WiseTech Global plans about 2,000 job cuts as AI shrinks its product, development and support teams by up to half",
+   "detail": "With its half-year results the logistics-software maker said its AI transformation would cut product, development and customer-service teams by up to half, about 2,000 roles; its CEO said manual coding as the core of engineering is over. About 1,200 had gone by August.",
+   "source": {
+    "title": "WTC reaffirms FY26 guidance & accelerates AI transformation (ASX announcement)",
+    "venue": "WiseTech Global",
+    "url": "https://www.wisetechglobal.com/media/ut3hdhaw/wtc-1h26-asx-release.pdf",
+    "type": "company"
+   },
+   "alsoSee": {
+    "title": "WTC record revenue, up 79%, exceeds guidance (FY26 results: about 1,200 roles cut so far)",
+    "venue": "WiseTech Global",
+    "url": "https://www.wisetechglobal.com/media/zzhkiu0t/wtc-fy26-asx-release.pdf"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "block-2026-02",
+   "date": "2026-02-26",
+   "company": "Block",
+   "kind": "cuts",
+   "jobs": 4000,
+   "jobsNote": "over",
+   "share": 0.4,
+   "aiLink": "replaced",
+   "headline": "Block cuts its workforce by more than 40%, saying a much smaller team using AI tools can do more",
+   "detail": "Jack Dorsey's letter with Block's Q4 2025 results said Block would shrink from over 10,000 people to just under 6,000 because a significantly smaller team using the tools it builds can do more. A year earlier he had said cuts were not about AI.",
+   "source": {
+    "title": "Block Q4 2025 Shareholder Letter (Exhibit 99.1 to Form 8-K)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526076557/d108590dex991.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "atlassian-2026-03",
+   "date": "2026-03-11",
+   "company": "Atlassian",
+   "kind": "cuts",
+   "jobs": 1600,
+   "jobsNote": "about",
+   "share": 0.1,
+   "aiLink": "reinvest",
+   "headline": "Atlassian cuts about 10% of staff to self-fund AI and enterprise sales, while saying AI is not replacing people",
+   "detail": "Atlassian's CEO update cut about 1,600 roles to self-fund investment in AI and enterprise sales; it said its approach is not AI replaces people but that AI changes the mix of skills it needs.",
+   "source": {
+    "title": "CEO Update March 2026: An important update on our team (Exhibit 99.1 to Form 8-K)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000021/ex991blogpostdatedmarch112.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "snap-2026-04",
+   "date": "2026-04-15",
+   "company": "Snap",
+   "kind": "cuts",
+   "jobs": 1000,
+   "jobsNote": "about",
+   "share": 0.16,
+   "aiLink": "replaced",
+   "headline": "Snap cuts about 1,000 jobs (16% of full-time staff), citing rapid advances in AI",
+   "detail": "Evan Spiegel's memo, filed with the SEC, said Snap would part with about 1,000 team members and close over 300 open roles, as advances in AI let teams cut repetitive work.",
+   "source": {
+    "title": "Snap Inc. CEO memo (Exhibit 99.1 to Form 8-K, Apr. 15, 2026)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526155861/d36756dex991.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "coinbase-2026-05",
+   "date": "2026-05-05",
+   "company": "Coinbase",
+   "kind": "cuts",
+   "jobs": 700,
+   "jobsNote": "about",
+   "share": 0.14,
+   "aiLink": "cited",
+   "headline": "Coinbase cuts about 700 jobs (14%) to manage costs and optimise for the AI era",
+   "detail": "Coinbase's 8-K cut about 700 employees to manage operating expenses in current market conditions and to optimise its operations for the AI era.",
+   "source": {
+    "title": "Coinbase Global Form 8-K (Item 2.05), May 5, 2026",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000049/coin-20260505.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "uber-2026-05",
+   "date": "2026-05-06",
+   "company": "Uber",
+   "kind": "freeze",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "replaced",
+   "headline": "Uber says it will meter headcount growth as AI raises productivity and AI spending rises",
+   "detail": "On Uber's Q1 2026 call Dara Khosrowshahi said higher AI tool spending would be offset by slower headcount growth, and the CFO said the budget had underestimated AI's impact. Uber's 3,300-job cut in September was framed around management layers, not AI.",
+   "source": {
+    "title": "Uber Technologies Q1 2026 Earnings Call, corrected transcript",
+    "venue": "Uber Investor Relations",
+    "url": "https://s23.q4cdn.com/407969754/files/doc_financials/2026/q1/Uber-Q1-26-Earnings-Call-Transcript.pdf",
+    "type": "company"
+   },
+   "alsoSee": {
+    "title": "Uber lays off 3,300 employees, ceases operations in Nigeria and Uganda",
+    "venue": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/9/2/uber-lays-off-3300-employees-in-largest-cuts-since-the-pandemic"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "cloudflare-2026-05",
+   "date": "2026-05-07",
+   "company": "Cloudflare",
+   "kind": "cuts",
+   "jobs": 1100,
+   "jobsNote": "over",
+   "share": 0.2,
+   "aiLink": "replaced",
+   "headline": "Cloudflare cuts more than 1,100 jobs (about 20%) to reorganise for the agentic AI era",
+   "detail": "Matthew Prince and Michelle Zatlyn said Cloudflare would cut more than 1,100 employees to build the company for the agentic AI era, noting internal AI use had risen over 600% in three months, and that it was not a cost-cutting exercise.",
+   "source": {
+    "title": "Building For The Future",
+    "venue": "The Cloudflare Blog",
+    "url": "https://blog.cloudflare.com/building-for-the-future/",
+    "type": "company"
+   },
+   "alsoSee": {
+    "title": "Cloudflare Form 8-K (Item 2.05), May 7, 2026",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000033/cloud-20260507.htm"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "cisco-2026-05",
+   "date": "2026-05-13",
+   "company": "Cisco",
+   "kind": "cuts",
+   "jobs": 4000,
+   "jobsNote": "fewer than",
+   "share": 0.05,
+   "aiLink": "reinvest",
+   "headline": "Cisco cuts fewer than 4,000 jobs to shift spending to silicon, optics, security and AI",
+   "detail": "Chuck Robbins said Cisco would cut fewer than 4,000 jobs, under 5% of staff, while investing in silicon, optics, security and employees' use of AI; the 8-K put charges at up to $1 billion.",
+   "source": {
+    "title": "Our Path Forward",
+    "venue": "Cisco Blogs",
+    "url": "https://blogs.cisco.com/news/our-path-forward",
+    "type": "company"
+   },
+   "alsoSee": {
+    "title": "Cisco Form 8-K (Item 2.05), May 13, 2026",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000075/csco-20260513.htm"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "meta-2026-05",
+   "date": "2026-05-20",
+   "company": "Meta",
+   "kind": "cuts",
+   "jobs": 8000,
+   "jobsNote": "about",
+   "share": 0.1,
+   "aiLink": "reinvest",
+   "headline": "Meta lays off about 10% of staff, about 8,000, to offset its AI investment",
+   "detail": "Meta carried out the cuts its people chief announced in April to offset its other investments, and moved thousands into AI roles; Mark Zuckerberg's memo that day called AI the most consequential technology of our lifetimes. Meta published no filing or post on it.",
+   "source": {
+    "title": "Zuckerberg warns 'success isn't a given' after laying off 10% of Meta",
+    "venue": "NBC Bay Area",
+    "url": "https://www.nbcbayarea.com/news/national-international/zuckerberg-warns-success-isnt-10-layoffs-meta/4087725/",
+    "type": "press"
+   },
+   "alsoSee": {
+    "title": "Meta slashes 10 percent of workforce",
+    "venue": "The Hill",
+    "url": "https://digital-release.thehill.com/policy/technology/5847105-meta-workforce-cuts/"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "oracle-2026-06",
+   "date": "2026-06-22",
+   "company": "Oracle",
+   "kind": "cuts",
+   "jobs": 21000,
+   "jobsNote": "about",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Oracle's headcount falls by about 21,000 in fiscal 2026, and its 10-K says AI adoption has reduced its workforce",
+   "detail": "Oracle's 10-K reported about 141,000 full-time employees at May 31, 2026, against about 162,000 a year earlier, and said adopting AI across its operations has resulted, and may continue to result, in workforce reductions. The 21,000 is a net change, not a layoff count.",
+   "source": {
+    "title": "Oracle Corporation Form 10-K for fiscal year ended May 31, 2026",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "ford-2026-06",
+   "date": "2026-06-25",
+   "company": "Ford",
+   "kind": "reversal",
+   "jobs": 350,
+   "jobsNote": "over",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Ford brings back veteran engineers after relying on AI for quality control fell short",
+   "detail": "Ford said it added more than 350 experienced specialists, through promotions or hires, to work alongside AI tools, after an executive said it had mistakenly thought introducing AI alone would be enough.",
+   "source": {
+    "title": "Ford Brings Back Veteran Engineers After AI Falls Short",
+    "venue": "Motor1",
+    "url": "https://www.motor1.com/news/800343/humans-better-than-ai-inspectors/",
+    "type": "interview"
+   },
+   "alsoSee": {
+    "title": "Employers who laid off workers citing AI are already starting to regret it",
+    "venue": "CNBC",
+    "url": "https://www.cnbc.com/2026/07/01/employers-who-laid-off-workers-for-ai-are-reversing-their-decisions.html"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "microsoft-2026-07",
+   "date": "2026-07-06",
+   "company": "Microsoft",
+   "kind": "cuts",
+   "jobs": 4800,
+   "jobsNote": "about",
+   "share": 0.021,
+   "aiLink": "denied",
+   "headline": "Microsoft cuts about 4,800 roles (2.1%) and says they are not being replaced by AI",
+   "detail": "Chief People Officer Amy Coleman said Microsoft was eliminating about 4,800 roles and that they were not being replaced by AI, while acknowledging AI is changing how work gets done.",
+   "source": {
+    "title": "The latest in our company transformation",
+    "venue": "Official Microsoft Blog",
+    "url": "https://blogs.microsoft.com/blog/2026/07/06/the-latest-in-our-company-transformation/",
+    "type": "company"
+   },
+   "alsoSee": {
+    "title": "Introducing a Voluntary Exit Offer",
+    "venue": "Official Microsoft Blog",
+    "url": "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "visa-2026-07",
+   "date": "2026-07-28",
+   "company": "Visa",
+   "kind": "cuts",
+   "jobs": 2600,
+   "jobsNote": "about",
+   "share": 0.07,
+   "aiLink": "cited",
+   "headline": "Visa cuts about 2,600 jobs (nearly 7%), as its CEO says AI is reshaping how work gets done",
+   "detail": "Ryan McInerney's memo cut about 2,600 employees, mostly in technology and product, saying AI is helping speed up how Visa works; its quarterly results booked $563 million of severance. Visa did not publish the memo.",
+   "source": {
+    "title": "Visa to Lay Off Nearly 7% of Its Workforce",
+    "venue": "Los Angeles Times (via CPA Practice Advisor)",
+    "url": "https://www.cpapracticeadvisor.com/2026/07/29/visa-to-lay-off-nearly-7-of-its-workforce/187607/",
+    "type": "press"
+   },
+   "alsoSee": {
+    "title": "Visa fiscal Q3 2026 earnings release (Exhibit 99.1 to 8-K)",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000103/q32026earningsrelease.htm"
+   },
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "challenger-2026-09",
+   "date": "2026-10-01",
+   "company": "Challenger, Gray & Christmas",
+   "kind": "tally",
+   "jobs": 120136,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "Challenger: AI cited in 120,136 US job cuts in January–September 2026, the leading reason this year",
+   "detail": "Challenger's September 2026 report counted 3,961 AI-attributed cuts that month and 120,136 for the year to date, about 21% of the 573,195 cuts announced in 2026; AI led all reasons from March to July.",
+   "source": {
+    "title": "Challenger Report, September 2026",
+    "venue": "Challenger, Gray & Christmas",
+    "url": "https://www.challengergray.com/wp-content/uploads/2026/10/Challenger-Report-September-2026.pdf",
+    "type": "report"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "barclays-2026-10",
+   "date": "2026-10-22",
+   "company": "Barclays",
+   "kind": "cuts",
+   "jobs": 5000,
+   "jobsNote": "about",
+   "share": 0.05,
+   "aiLink": "cited",
+   "headline": "Barclays to cut about 5,000 jobs in 2026, including fewer developers as AI lifts productivity",
+   "detail": "On the Q3 2026 results call, CFO Anna Cross said this year's restructuring means about 5,000 fewer full-time employees, about 60% in support functions, including fewer developers as AI makes staff more productive.",
+   "source": {
+    "title": "Barclays Q3 2026 Results: Analyst and Investor Conference Call Speech",
+    "venue": "Barclays Investor Relations",
+    "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326%20Results%20Call%20Management%20Speech.pdf",
+    "type": "company"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  },
+  {
+   "id": "paypal-2026-10",
+   "date": "2026-10-27",
+   "company": "PayPal",
+   "kind": "cuts",
+   "jobs": null,
+   "jobsNote": "",
+   "share": null,
+   "aiLink": "cited",
+   "headline": "PayPal discloses a workforce cut under a reorganisation built around adopting AI and automation",
+   "detail": "PayPal's Q3 2026 10-Q said its April reorganisation, aimed partly at faster adoption of AI and automation, targets at least $1.5 billion of savings, and a third-quarter workforce reduction should save about $340 million a year. It gave no headcount.",
+   "source": {
+    "title": "PayPal Holdings Form 10-Q for quarter ended Sept. 30, 2026",
+    "venue": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000088/pypl-20260930.htm",
+    "type": "filing"
+   },
+   "alsoSee": null,
+   "checked": "2026-11-01"
+  }
+ ]
+}

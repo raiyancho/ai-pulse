@@ -1,0 +1,47 @@
+{
+ "success": true,
+ "gpu_type": "H100 SXM",
+ "access": "public-3mo",
+ "data": [
+  {
+   "timestamp": "2026-10-07T20:00:00.000Z",
+   "index_value": 2.38
+  },
+  {
+   "timestamp": "2026-10-08T20:00:00.000Z",
+   "index_value": 2.34
+  },
+  {
+   "timestamp": "2026-10-09T20:00:00.000Z",
+   "index_value": 2.36
+  },
+  {
+   "timestamp": "2026-10-10T20:00:00.000Z",
+   "index_value": 2.31
+  },
+  {
+   "timestamp": "2026-10-11T20:00:00.000Z",
+   "index_value": 2.32
+  },
+  {
+   "timestamp": "2026-10-12T20:00:00.000Z",
+   "index_value": 2.31
+  },
+  {
+   "timestamp": "2026-10-13T20:00:00.000Z",
+   "index_value": 2.26
+  },
+  {
+   "timestamp": "2026-10-14T20:00:00.000Z",
+   "index_value": 2.27
+  },
+  {
+   "timestamp": "2026-10-15T20:00:00.000Z",
+   "index_value": 2.21
+  },
+  {
+   "timestamp": "2026-10-16T20:00:00.000Z",
+   "index_value": 2.21
+  }
+ ]
+}

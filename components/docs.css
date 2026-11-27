@@ -1,0 +1,18 @@
+/* The Documentation tab (components/docs.tsx) and the ? links beside headline numbers. Class names carry a doc- prefix. */
+.doc-filter{background:var(--field);border:1px solid var(--field-border);padding:1px 6px;width:220px;font-size:12px}
+.doc-contents{font-size:12px;gap:4px}
+.doc-contents p{line-height:1.6}
+.doc-section{scroll-margin-top:8px}
+.doc-entry{padding:6px 8px 8px;border-bottom:1px solid var(--line);scroll-margin-top:8px}
+.doc-entry:last-of-type{border-bottom:0}
+.doc-entry h3{display:flex;align-items:baseline;gap:6px;margin-bottom:4px;font-size:13px;font-weight:700}
+.doc-entry h3 a{color:var(--ink)}
+.doc-entry .kv{border:1px solid var(--line-soft)}
+.doc-entry .kv th{width:150px;min-width:150px;font-weight:600;color:var(--ink-2)}
+.doc-entry .kv td{line-height:1.5}
+.doc-focus,.tbl tr.doc-focus>td{background:var(--hover)}
+.tbl td.doc-wrap{white-space:normal;min-width:240px;max-width:520px;line-height:1.45}
+.tbl td.doc-wrap-narrow{white-space:normal;min-width:180px;max-width:260px}
+.tbl tr[id]{scroll-margin-top:8px}
+.doc-link{display:inline-flex;margin-left:4px;color:var(--faint);vertical-align:-1px}
+.doc-link:hover{color:var(--link)}

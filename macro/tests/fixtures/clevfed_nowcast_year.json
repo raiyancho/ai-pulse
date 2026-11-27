@@ -1,0 +1,2367 @@
+[
+ {
+  "chart": {
+   "_comment": "2026-10-16 00:00",
+   "caption": "Inflation Nowcasting",
+   "subcaption": "2026-9",
+   "yaxisname": "Year-over-year percent change",
+   "legendnumcolumns": "4",
+   "labelpadding": "10",
+   "showvalues": "0",
+   "showexportdatamenuitem": "1",
+   "showtooltip": "1",
+   "basefont": "Helvetica",
+   "bgalpha": "0",
+   "showborder": "0"
+  },
+  "categories": [
+   {
+    "category": [
+     {
+      "label": "09/01"
+     },
+     {
+      "label": "09/02"
+     },
+     {
+      "label": "09/03"
+     },
+     {
+      "label": "09/04"
+     },
+     {
+      "label": "09/08"
+     },
+     {
+      "label": "09/09"
+     },
+     {
+      "label": "09/10"
+     },
+     {
+      "label": "09/11"
+     },
+     {
+      "label": "CPI Aug",
+      "labelposition": "0",
+      "lineposition": "0",
+      "color": "666666",
+      "vline": "true"
+     },
+     {
+      "label": "09/14"
+     },
+     {
+      "label": "09/15"
+     },
+     {
+      "label": "09/16"
+     },
+     {
+      "label": "09/17"
+     },
+     {
+      "label": "09/18"
+     },
+     {
+      "label": "09/21"
+     },
+     {
+      "label": "09/22"
+     },
+     {
+      "label": "09/23"
+     },
+     {
+      "label": "09/24"
+     },
+     {
+      "label": "09/25"
+     },
+     {
+      "label": "09/28"
+     },
+     {
+      "label": "09/29"
+     },
+     {
+      "label": "09/30"
+     },
+     {
+      "label": "PCE Aug",
+      "labelposition": "0",
+      "lineposition": "0",
+      "color": "666666",
+      "vline": "true"
+     },
+     {
+      "label": "10/01"
+     },
+     {
+      "label": "10/02"
+     },
+     {
+      "label": "10/05"
+     },
+     {
+      "label": "10/06"
+     },
+     {
+      "label": "10/07"
+     },
+     {
+      "label": "10/08"
+     },
+     {
+      "label": "10/09"
+     },
+     {
+      "label": "10/13"
+     },
+     {
+      "label": "10/14"
+     },
+     {
+      "label": "CPI Sep",
+      "labelposition": "0",
+      "lineposition": "0",
+      "color": "666666",
+      "vline": "true"
+     },
+     {
+      "label": "10/15"
+     },
+     {
+      "label": "10/16"
+     }
+    ]
+   }
+  ],
+  "dataset": [
+   {
+    "seriesname": "CPI Inflation",
+    "color": "e03430",
+    "data": [
+     {
+      "value": "3.29869090681003",
+      "tooltext": "CPI Inflation{br}09/01{br}3.29869090681003{br}"
+     },
+     {
+      "value": "3.41024207122094",
+      "tooltext": "CPI Inflation{br}09/02{br}3.41024207122094{br}"
+     },
+     {
+      "value": "3.42338151125972",
+      "tooltext": "CPI Inflation{br}09/03{br}3.42338151125972{br}"
+     },
+     {
+      "value": "3.42677810120171",
+      "tooltext": "CPI Inflation{br}09/04{br}3.42677810120171{br}"
+     },
+     {
+      "value": "3.44150857547649",
+      "tooltext": "CPI Inflation{br}09/08{br}3.44150857547649{br}"
+     },
+     {
+      "value": "3.45091176657908",
+      "tooltext": "CPI Inflation{br}09/09{br}3.45091176657908{br}"
+     },
+     {
+      "value": "3.40838412109039",
+      "tooltext": "CPI Inflation{br}09/10{br}3.40838412109039{br}"
+     },
+     {
+      "value": "3.43377588561402",
+      "tooltext": "CPI Inflation{br}09/11{br}3.43377588561402{br}CPI Aug"
+     },
+     {
+      "value": "3.43377588561402",
+      "tooltext": "CPI Inflation{br}09/14{br}3.43377588561402{br}"
+     },
+     {
+      "value": "3.43377588561402",
+      "tooltext": "CPI Inflation{br}09/15{br}3.43377588561402{br}"
+     },
+     {
+      "value": "3.50197907808085",
+      "tooltext": "CPI Inflation{br}09/16{br}3.50197907808085{br}"
+     },
+     {
+      "value": "3.50197907808085",
+      "tooltext": "CPI Inflation{br}09/17{br}3.50197907808085{br}"
+     },
+     {
+      "value": "3.50197907808085",
+      "tooltext": "CPI Inflation{br}09/18{br}3.50197907808085{br}"
+     },
+     {
+      "value": "3.50197907808085",
+      "tooltext": "CPI Inflation{br}09/21{br}3.50197907808085{br}"
+     },
+     {
+      "value": "3.50197907808085",
+      "tooltext": "CPI Inflation{br}09/22{br}3.50197907808085{br}"
+     },
+     {
+      "value": "3.56876137070461",
+      "tooltext": "CPI Inflation{br}09/23{br}3.56876137070461{br}"
+     },
+     {
+      "value": "3.56876137070461",
+      "tooltext": "CPI Inflation{br}09/24{br}3.56876137070461{br}"
+     },
+     {
+      "value": "3.56876137070461",
+      "tooltext": "CPI Inflation{br}09/25{br}3.56876137070461{br}"
+     },
+     {
+      "value": "3.56876137070461",
+      "tooltext": "CPI Inflation{br}09/28{br}3.56876137070461{br}"
+     },
+     {
+      "value": "3.56876137070461",
+      "tooltext": "CPI Inflation{br}09/29{br}3.56876137070461{br}"
+     },
+     {
+      "value": "3.60066057218129",
+      "tooltext": "CPI Inflation{br}09/30{br}3.60066057218129{br}PCE Aug"
+     },
+     {
+      "value": "3.60066057218129",
+      "tooltext": "CPI Inflation{br}10/01{br}3.60066057218129{br}"
+     },
+     {
+      "value": "3.60066057218129",
+      "tooltext": "CPI Inflation{br}10/02{br}3.60066057218129{br}"
+     },
+     {
+      "value": "3.60066057218129",
+      "tooltext": "CPI Inflation{br}10/05{br}3.60066057218129{br}"
+     },
+     {
+      "value": "3.60066057218129",
+      "tooltext": "CPI Inflation{br}10/06{br}3.60066057218129{br}"
+     },
+     {
+      "value": "3.60066057218129",
+      "tooltext": "CPI Inflation{br}10/07{br}3.60066057218129{br}"
+     },
+     {
+      "value": "3.60066057218129",
+      "tooltext": "CPI Inflation{br}10/08{br}3.60066057218129{br}"
+     },
+     {
+      "value": "3.60066057218129",
+      "tooltext": "CPI Inflation{br}10/09{br}3.60066057218129{br}"
+     },
+     {
+      "value": "3.60066057218129",
+      "tooltext": "CPI Inflation{br}10/13{br}3.60066057218129{br}"
+     },
+     {
+      "value": "",
+      "tooltext": "CPI Inflation{br}10/14{br}{br}CPI Sep"
+     },
+     {
+      "value": "",
+      "tooltext": "CPI Inflation{br}10/15{br}{br}"
+     },
+     {
+      "value": "",
+      "tooltext": "CPI Inflation{br}10/16{br}{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Core CPI Inflation",
+    "color": "478ec7",
+    "data": [
+     {
+      "value": "2.32049800492051",
+      "tooltext": "Core CPI{br}09/01{br}2.32049800492051{br}"
+     },
+     {
+      "value": "2.32049800492051",
+      "tooltext": "Core CPI{br}09/02{br}2.32049800492051{br}"
+     },
+     {
+      "value": "2.32049800492051",
+      "tooltext": "Core CPI{br}09/03{br}2.32049800492051{br}"
+     },
+     {
+      "value": "2.32049800492051",
+      "tooltext": "Core CPI{br}09/04{br}2.32049800492051{br}"
+     },
+     {
+      "value": "2.32049800492051",
+      "tooltext": "Core CPI{br}09/08{br}2.32049800492051{br}"
+     },
+     {
+      "value": "2.32049800492051",
+      "tooltext": "Core CPI{br}09/09{br}2.32049800492051{br}"
+     },
+     {
+      "value": "2.32049800492051",
+      "tooltext": "Core CPI{br}09/10{br}2.32049800492051{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/11{br}2.39023925044117{br}CPI Aug"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/14{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/15{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/16{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/17{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/18{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/21{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/22{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/23{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/24{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/25{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/28{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/29{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}09/30{br}2.39023925044117{br}PCE Aug"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}10/01{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}10/02{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}10/05{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}10/06{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}10/07{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}10/08{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}10/09{br}2.39023925044117{br}"
+     },
+     {
+      "value": "2.39023925044117",
+      "tooltext": "Core CPI{br}10/13{br}2.39023925044117{br}"
+     },
+     {
+      "value": "",
+      "tooltext": "Core CPI{br}10/14{br}{br}CPI Sep"
+     },
+     {
+      "value": "",
+      "tooltext": "Core CPI{br}10/15{br}{br}"
+     },
+     {
+      "value": "",
+      "tooltext": "Core CPI{br}10/16{br}{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "PCE Inflation",
+    "color": "f5932a",
+    "data": [
+     {
+      "value": "3.84065714130666",
+      "tooltext": "PCE Inflation{br}09/01{br}3.84065714130666{br}"
+     },
+     {
+      "value": "3.90497183031497",
+      "tooltext": "PCE Inflation{br}09/02{br}3.90497183031497{br}"
+     },
+     {
+      "value": "3.91254735858759",
+      "tooltext": "PCE Inflation{br}09/03{br}3.91254735858759{br}"
+     },
+     {
+      "value": "3.91450565841316",
+      "tooltext": "PCE Inflation{br}09/04{br}3.91450565841316{br}"
+     },
+     {
+      "value": "3.92299849555144",
+      "tooltext": "PCE Inflation{br}09/08{br}3.92299849555144{br}"
+     },
+     {
+      "value": "3.92841989401593",
+      "tooltext": "PCE Inflation{br}09/09{br}3.92841989401593{br}"
+     },
+     {
+      "value": "3.90390063141293",
+      "tooltext": "PCE Inflation{br}09/10{br}3.90390063141293{br}"
+     },
+     {
+      "value": "3.89239374559418",
+      "tooltext": "PCE Inflation{br}09/11{br}3.89239374559418{br}CPI Aug"
+     },
+     {
+      "value": "3.89239374559418",
+      "tooltext": "PCE Inflation{br}09/14{br}3.89239374559418{br}"
+     },
+     {
+      "value": "3.89239374559418",
+      "tooltext": "PCE Inflation{br}09/15{br}3.89239374559418{br}"
+     },
+     {
+      "value": "3.93184350805866",
+      "tooltext": "PCE Inflation{br}09/16{br}3.93184350805866{br}"
+     },
+     {
+      "value": "3.93184350805866",
+      "tooltext": "PCE Inflation{br}09/17{br}3.93184350805866{br}"
+     },
+     {
+      "value": "3.93184350805866",
+      "tooltext": "PCE Inflation{br}09/18{br}3.93184350805866{br}"
+     },
+     {
+      "value": "3.93184350805866",
+      "tooltext": "PCE Inflation{br}09/21{br}3.93184350805866{br}"
+     },
+     {
+      "value": "3.93184350805866",
+      "tooltext": "PCE Inflation{br}09/22{br}3.93184350805866{br}"
+     },
+     {
+      "value": "3.9704714004718",
+      "tooltext": "PCE Inflation{br}09/23{br}3.9704714004718{br}"
+     },
+     {
+      "value": "3.9704714004718",
+      "tooltext": "PCE Inflation{br}09/24{br}3.9704714004718{br}"
+     },
+     {
+      "value": "3.9704714004718",
+      "tooltext": "PCE Inflation{br}09/25{br}3.9704714004718{br}"
+     },
+     {
+      "value": "3.9704714004718",
+      "tooltext": "PCE Inflation{br}09/28{br}3.9704714004718{br}"
+     },
+     {
+      "value": "3.9704714004718",
+      "tooltext": "PCE Inflation{br}09/29{br}3.9704714004718{br}"
+     },
+     {
+      "value": "3.55702165193708",
+      "tooltext": "PCE Inflation{br}09/30{br}3.55702165193708{br}PCE Aug"
+     },
+     {
+      "value": "3.55702165193708",
+      "tooltext": "PCE Inflation{br}10/01{br}3.55702165193708{br}"
+     },
+     {
+      "value": "3.55702165193708",
+      "tooltext": "PCE Inflation{br}10/02{br}3.55702165193708{br}"
+     },
+     {
+      "value": "3.55702165193708",
+      "tooltext": "PCE Inflation{br}10/05{br}3.55702165193708{br}"
+     },
+     {
+      "value": "3.55702165193708",
+      "tooltext": "PCE Inflation{br}10/06{br}3.55702165193708{br}"
+     },
+     {
+      "value": "3.55702165193708",
+      "tooltext": "PCE Inflation{br}10/07{br}3.55702165193708{br}"
+     },
+     {
+      "value": "3.55702165193708",
+      "tooltext": "PCE Inflation{br}10/08{br}3.55702165193708{br}"
+     },
+     {
+      "value": "3.55702165193708",
+      "tooltext": "PCE Inflation{br}10/09{br}3.55702165193708{br}"
+     },
+     {
+      "value": "3.55702165193708",
+      "tooltext": "PCE Inflation{br}10/13{br}3.55702165193708{br}"
+     },
+     {
+      "value": "3.59886850197091",
+      "tooltext": "PCE Inflation{br}10/14{br}3.59886850197091{br}CPI Sep"
+     },
+     {
+      "value": "3.59886850197091",
+      "tooltext": "PCE Inflation{br}10/15{br}3.59886850197091{br}"
+     },
+     {
+      "value": "3.59886850197091",
+      "tooltext": "PCE Inflation{br}10/16{br}3.59886850197091{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Core PCE Inflation",
+    "color": "54a215",
+    "data": [
+     {
+      "value": "3.48774858889809",
+      "tooltext": "Core PCE{br}09/01{br}3.48774858889809{br}"
+     },
+     {
+      "value": "3.48774858889809",
+      "tooltext": "Core PCE{br}09/02{br}3.48774858889809{br}"
+     },
+     {
+      "value": "3.48774858889809",
+      "tooltext": "Core PCE{br}09/03{br}3.48774858889809{br}"
+     },
+     {
+      "value": "3.48774858889809",
+      "tooltext": "Core PCE{br}09/04{br}3.48774858889809{br}"
+     },
+     {
+      "value": "3.48774858889809",
+      "tooltext": "Core PCE{br}09/08{br}3.48774858889809{br}"
+     },
+     {
+      "value": "3.48774858889809",
+      "tooltext": "Core PCE{br}09/09{br}3.48774858889809{br}"
+     },
+     {
+      "value": "3.48774858889809",
+      "tooltext": "Core PCE{br}09/10{br}3.48774858889809{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/11{br}3.48760844248255{br}CPI Aug"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/14{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/15{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/16{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/17{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/18{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/21{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/22{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/23{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/24{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/25{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/28{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.48760844248255",
+      "tooltext": "Core PCE{br}09/29{br}3.48760844248255{br}"
+     },
+     {
+      "value": "3.02314853728072",
+      "tooltext": "Core PCE{br}09/30{br}3.02314853728072{br}PCE Aug"
+     },
+     {
+      "value": "3.02314853728072",
+      "tooltext": "Core PCE{br}10/01{br}3.02314853728072{br}"
+     },
+     {
+      "value": "3.02314853728072",
+      "tooltext": "Core PCE{br}10/02{br}3.02314853728072{br}"
+     },
+     {
+      "value": "3.02314853728072",
+      "tooltext": "Core PCE{br}10/05{br}3.02314853728072{br}"
+     },
+     {
+      "value": "3.02314853728072",
+      "tooltext": "Core PCE{br}10/06{br}3.02314853728072{br}"
+     },
+     {
+      "value": "3.02314853728072",
+      "tooltext": "Core PCE{br}10/07{br}3.02314853728072{br}"
+     },
+     {
+      "value": "3.02314853728072",
+      "tooltext": "Core PCE{br}10/08{br}3.02314853728072{br}"
+     },
+     {
+      "value": "3.02314853728072",
+      "tooltext": "Core PCE{br}10/09{br}3.02314853728072{br}"
+     },
+     {
+      "value": "3.02314853728072",
+      "tooltext": "Core PCE{br}10/13{br}3.02314853728072{br}"
+     },
+     {
+      "value": "3.05229804051583",
+      "tooltext": "Core PCE{br}10/14{br}3.05229804051583{br}CPI Sep"
+     },
+     {
+      "value": "3.05229804051583",
+      "tooltext": "Core PCE{br}10/15{br}3.05229804051583{br}"
+     },
+     {
+      "value": "3.05229804051583",
+      "tooltext": "Core PCE{br}10/16{br}3.05229804051583{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Actual CPI Inflation",
+    "color": "e03430",
+    "data": [
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/03{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/04{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/10{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/11{br}{br}CPI Aug"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/14{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/16{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/17{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/18{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/21{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/22{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/23{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/24{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/25{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/28{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/29{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}09/30{br}{br}PCE Aug"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/05{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/06{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/07{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/13{br}{br}"
+     },
+     {
+      "value": "3.73768472906404",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/14{br}3.73768472906404{br}CPI Sep"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/16{br}{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Actual Core CPI Inflation",
+    "color": "478ec7",
+    "data": [
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/03{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/04{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/10{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/11{br}{br}CPI Aug"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/14{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/16{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/17{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/18{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/21{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/22{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/23{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/24{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/25{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/28{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/29{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}09/30{br}{br}PCE Aug"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/05{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/06{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/07{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/13{br}{br}"
+     },
+     {
+      "value": "2.56435835116866",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/14{br}2.56435835116866{br}CPI Sep"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/16{br}{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Actual PCE Inflation",
+    "color": "f5832a",
+    "data": [
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/03{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/04{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/10{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/11{br}{br}CPI Aug"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/14{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/16{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/17{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/18{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/21{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/22{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/23{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/24{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/25{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/28{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/29{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}09/30{br}{br}PCE Aug"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/05{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/06{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/07{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/13{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/14{br}{br}CPI Sep"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/16{br}{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Actual Core PCE Inflation",
+    "color": "54a215",
+    "data": [
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/03{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/04{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/10{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/11{br}{br}CPI Aug"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/14{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/16{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/17{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/18{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/21{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/22{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/23{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/24{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/25{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/28{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/29{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}09/30{br}{br}PCE Aug"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/05{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/06{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/07{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/13{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/14{br}{br}CPI Sep"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/16{br}{br}"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "chart": {
+   "_comment": "2026-10-16 00:00",
+   "caption": "Inflation Nowcasting",
+   "subcaption": "2026-10",
+   "yaxisname": "Year-over-year percent change",
+   "legendnumcolumns": "4",
+   "labelpadding": "10",
+   "showvalues": "0",
+   "showexportdatamenuitem": "1",
+   "showtooltip": "1",
+   "basefont": "Helvetica",
+   "bgalpha": "0",
+   "showborder": "0"
+  },
+  "categories": [
+   {
+    "category": [
+     {
+      "label": "10/01"
+     },
+     {
+      "label": "10/02"
+     },
+     {
+      "label": "10/05"
+     },
+     {
+      "label": "10/06"
+     },
+     {
+      "label": "10/07"
+     },
+     {
+      "label": "10/08"
+     },
+     {
+      "label": "10/09"
+     },
+     {
+      "label": "10/13"
+     },
+     {
+      "label": "10/14"
+     },
+     {
+      "label": "CPI Sep",
+      "labelposition": "0",
+      "lineposition": "0",
+      "color": "666666",
+      "vline": "true"
+     },
+     {
+      "label": "10/15"
+     },
+     {
+      "label": "10/16"
+     }
+    ]
+   }
+  ],
+  "dataset": [
+   {
+    "seriesname": "CPI Inflation",
+    "color": "e03430",
+    "data": [
+     {
+      "value": "3.61328104935934",
+      "tooltext": "CPI Inflation{br}10/01{br}3.61328104935934{br}"
+     },
+     {
+      "value": "3.58240857747993",
+      "tooltext": "CPI Inflation{br}10/02{br}3.58240857747993{br}"
+     },
+     {
+      "value": "3.58164941833536",
+      "tooltext": "CPI Inflation{br}10/05{br}3.58164941833536{br}"
+     },
+     {
+      "value": "3.6330049944524",
+      "tooltext": "CPI Inflation{br}10/06{br}3.6330049944524{br}"
+     },
+     {
+      "value": "3.6330049944524",
+      "tooltext": "CPI Inflation{br}10/07{br}3.6330049944524{br}"
+     },
+     {
+      "value": "3.6330049944524",
+      "tooltext": "CPI Inflation{br}10/08{br}3.6330049944524{br}"
+     },
+     {
+      "value": "3.6330049944524",
+      "tooltext": "CPI Inflation{br}10/09{br}3.6330049944524{br}"
+     },
+     {
+      "value": "3.6330049944524",
+      "tooltext": "CPI Inflation{br}10/13{br}3.6330049944524{br}"
+     },
+     {
+      "value": "3.77955475607954",
+      "tooltext": "CPI Inflation{br}10/14{br}3.77955475607954{br}CPI Sep"
+     },
+     {
+      "value": "3.76952169608455",
+      "tooltext": "CPI Inflation{br}10/15{br}3.76952169608455{br}"
+     },
+     {
+      "value": "3.76952169608455",
+      "tooltext": "CPI Inflation{br}10/16{br}3.76952169608455{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Core CPI Inflation",
+    "color": "478ec7",
+    "data": [
+     {
+      "value": "2.29751877767275",
+      "tooltext": "Core CPI{br}10/01{br}2.29751877767275{br}"
+     },
+     {
+      "value": "2.29751877767275",
+      "tooltext": "Core CPI{br}10/02{br}2.29751877767275{br}"
+     },
+     {
+      "value": "2.29751877767275",
+      "tooltext": "Core CPI{br}10/05{br}2.29751877767275{br}"
+     },
+     {
+      "value": "2.29751877767275",
+      "tooltext": "Core CPI{br}10/06{br}2.29751877767275{br}"
+     },
+     {
+      "value": "2.29751877767275",
+      "tooltext": "Core CPI{br}10/07{br}2.29751877767275{br}"
+     },
+     {
+      "value": "2.29751877767275",
+      "tooltext": "Core CPI{br}10/08{br}2.29751877767275{br}"
+     },
+     {
+      "value": "2.29751877767275",
+      "tooltext": "Core CPI{br}10/09{br}2.29751877767275{br}"
+     },
+     {
+      "value": "2.29751877767275",
+      "tooltext": "Core CPI{br}10/13{br}2.29751877767275{br}"
+     },
+     {
+      "value": "2.48284216554884",
+      "tooltext": "Core CPI{br}10/14{br}2.48284216554884{br}CPI Sep"
+     },
+     {
+      "value": "2.48284216554884",
+      "tooltext": "Core CPI{br}10/15{br}2.48284216554884{br}"
+     },
+     {
+      "value": "2.48284216554884",
+      "tooltext": "Core CPI{br}10/16{br}2.48284216554884{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "PCE Inflation",
+    "color": "f5932a",
+    "data": [
+     {
+      "value": "3.68049328666908",
+      "tooltext": "PCE Inflation{br}10/01{br}3.68049328666908{br}"
+     },
+     {
+      "value": "3.66295573114712",
+      "tooltext": "PCE Inflation{br}10/02{br}3.66295573114712{br}"
+     },
+     {
+      "value": "3.66252447978181",
+      "tooltext": "PCE Inflation{br}10/05{br}3.66252447978181{br}"
+     },
+     {
+      "value": "3.69169775981693",
+      "tooltext": "PCE Inflation{br}10/06{br}3.69169775981693{br}"
+     },
+     {
+      "value": "3.69169775981693",
+      "tooltext": "PCE Inflation{br}10/07{br}3.69169775981693{br}"
+     },
+     {
+      "value": "3.69169775981693",
+      "tooltext": "PCE Inflation{br}10/08{br}3.69169775981693{br}"
+     },
+     {
+      "value": "3.69169775981693",
+      "tooltext": "PCE Inflation{br}10/09{br}3.69169775981693{br}"
+     },
+     {
+      "value": "3.69169775981693",
+      "tooltext": "PCE Inflation{br}10/13{br}3.69169775981693{br}"
+     },
+     {
+      "value": "3.73670524170329",
+      "tooltext": "PCE Inflation{br}10/14{br}3.73670524170329{br}CPI Sep"
+     },
+     {
+      "value": "3.73098071015574",
+      "tooltext": "PCE Inflation{br}10/15{br}3.73098071015574{br}"
+     },
+     {
+      "value": "3.73098071015574",
+      "tooltext": "PCE Inflation{br}10/16{br}3.73098071015574{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Core PCE Inflation",
+    "color": "54a215",
+    "data": [
+     {
+      "value": "3.09646243319499",
+      "tooltext": "Core PCE{br}10/01{br}3.09646243319499{br}"
+     },
+     {
+      "value": "3.09646243319499",
+      "tooltext": "Core PCE{br}10/02{br}3.09646243319499{br}"
+     },
+     {
+      "value": "3.09646243319499",
+      "tooltext": "Core PCE{br}10/05{br}3.09646243319499{br}"
+     },
+     {
+      "value": "3.09646243319499",
+      "tooltext": "Core PCE{br}10/06{br}3.09646243319499{br}"
+     },
+     {
+      "value": "3.09646243319499",
+      "tooltext": "Core PCE{br}10/07{br}3.09646243319499{br}"
+     },
+     {
+      "value": "3.09646243319499",
+      "tooltext": "Core PCE{br}10/08{br}3.09646243319499{br}"
+     },
+     {
+      "value": "3.09646243319499",
+      "tooltext": "Core PCE{br}10/09{br}3.09646243319499{br}"
+     },
+     {
+      "value": "3.09646243319499",
+      "tooltext": "Core PCE{br}10/13{br}3.09646243319499{br}"
+     },
+     {
+      "value": "3.12806419105607",
+      "tooltext": "Core PCE{br}10/14{br}3.12806419105607{br}CPI Sep"
+     },
+     {
+      "value": "3.12806419105607",
+      "tooltext": "Core PCE{br}10/15{br}3.12806419105607{br}"
+     },
+     {
+      "value": "3.12806419105607",
+      "tooltext": "Core PCE{br}10/16{br}3.12806419105607{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Actual CPI Inflation",
+    "color": "e03430",
+    "data": [
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/05{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/06{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/07{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/13{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/14{br}{br}CPI Sep"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "e03430",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual CPI Inflation{br}10/16{br}{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Actual Core CPI Inflation",
+    "color": "478ec7",
+    "data": [
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/05{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/06{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/07{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/13{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/14{br}{br}CPI Sep"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "478ec7",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core CPI{br}10/16{br}{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Actual PCE Inflation",
+    "color": "f5832a",
+    "data": [
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/05{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/06{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/07{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/13{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/14{br}{br}CPI Sep"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "f5832a",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual PCE Inflation{br}10/16{br}{br}"
+     }
+    ]
+   },
+   {
+    "seriesname": "Actual Core PCE Inflation",
+    "color": "54a215",
+    "data": [
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/01{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/02{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/05{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/06{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/07{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/08{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/09{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/13{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/14{br}{br}CPI Sep"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/15{br}{br}"
+     },
+     {
+      "value": "",
+      "anchorradius": "6",
+      "anchorbgcolor": "54a215",
+      "anchorbordercolor": "cccccc",
+      "anchorborderthickness": "1",
+      "tooltext": "Actual Core PCE{br}10/16{br}{br}"
+     }
+    ]
+   }
+  ]
+ }
+]

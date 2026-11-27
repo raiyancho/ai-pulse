@@ -1,0 +1,19 @@
+.demand-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:inherit}
+.demand-regions{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 0 8px}
+.share-col{width:28%}
+.share-bar{display:block;height:8px;background:var(--chart-line);opacity:.55}
+@media(max-width:900px){.demand-pair{grid-template-columns:minmax(0,1fr)}}
+.inline-bar{display:inline-block;height:8px;margin-right:6px;background:var(--chart-line);opacity:.55;vertical-align:middle}
+.key-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.milestone-filters{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 6px}
+.milestone-search{border:1px solid var(--field-border);background:var(--field);color:var(--ink);padding:1px 6px;font-size:12px;width:170px}
+.milestone-key{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;margin:0 0 4px}
+.milestone-key>span{display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
+.milestone-scroll{max-height:560px;overflow:auto}
+.tbl td.milestone-what{white-space:normal;min-width:320px;max-width:520px;vertical-align:top}
+.milestone-what>span{display:block}
+.milestone-head{font-weight:600}
+.tbl td.milestone-who{white-space:normal;min-width:110px;max-width:200px}
+.milestone-picked>td{background:var(--hover)}
+.milestone-table td{vertical-align:top}
+.milestone-domain{display:block}

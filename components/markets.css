@@ -1,0 +1,12 @@
+/* Markets: two pickers side by side in a box title, and a chart key whose funds are toggles. */
+.box-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.pick-key{flex-wrap:wrap;row-gap:4px}
+.pick-key .pick{all:unset;display:flex;align-items:center;gap:5px;cursor:pointer;color:var(--muted)}
+.pick-key .pick[aria-pressed="true"]{color:var(--ink);font-weight:600}
+.pick-key .pick:disabled{cursor:default;opacity:.45}
+.pick-key .pick:focus-visible{outline:2px solid var(--link);outline-offset:1px}
+.pick-key .pick i{border:1px solid var(--line)}
+.pick-key .pick[aria-pressed="true"] i{border-color:transparent}
+.tbl td.note-col{min-width:220px}
+/* A fund you hold (from Portfolio Lab): its symbol in the link colour, beside the Held column. */
+.tbl tr.held>td:first-child strong{color:var(--link)}

@@ -1,0 +1,29 @@
+# dependencies
+/node_modules
+
+# next.js / vinext
+/.next/
+/.vinext/
+/out/
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+
+# env files: settings and contact details stay on this Mac
+.env*
+.dev.vars*
+!.dev.vars.example
+
+# typescript
+next-env.d.ts
+*.tsbuildinfo
+
+# build output and local tool state (the local database lives in .wrangler/state)
+/dist/
+/dist-live/
+/.wrangler/
+/.sites-runtime/
+# nightly database backups (scripts/backup.mjs): they hold Portfolio Lab's holdings and AI Pulse's data
+/backups/

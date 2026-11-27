@@ -1,0 +1,15 @@
+/* AI economy (components/economy.tsx): a control bar above each chart, chart keys whose entries are toggles, tooltip
+   swatches, and tables that scroll inside their box. Class names carry an econ- prefix so they never meet Tailwind's. */
+.econ-bar{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;padding:4px 8px;border-bottom:1px solid var(--line);background:var(--head);font-size:12px}
+.econ-bar select{max-width:100%;min-width:0}
+.econ-bar .econ-table-button{margin-left:auto}
+.econ .chart-key{flex-wrap:wrap;row-gap:4px}
+.econ-key button{display:flex;align-items:center;gap:5px;color:var(--ink)}
+.econ-key button:hover{text-decoration:underline}
+.econ-key button[aria-pressed="false"]{color:var(--muted)}
+.econ-key button[aria-pressed="false"] i{opacity:.25}
+.econ-key button:focus-visible{outline:2px solid var(--link);outline-offset:1px}
+.econ-swatch{display:inline-block;width:8px;height:8px;margin-right:5px}
+.econ-scroll{max-height:380px;overflow:auto;border-top:1px solid var(--line)}
+.econ-scroll .tbl thead th{position:sticky;top:0;z-index:1}
+@media(max-width:760px){.econ-bar .econ-table-button{margin-left:0}}

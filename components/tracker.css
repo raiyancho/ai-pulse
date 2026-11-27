@@ -1,0 +1,50 @@
+/* Compute tracker: lab colour dots, the lab comparison table, scrolling long tables, the filter boxes. */
+.lab-dot{display:inline-block;width:9px;height:9px;margin-right:6px;vertical-align:0}
+.lab-table td.indent{padding-left:22px;color:var(--ink-2)}
+.lab-table th:not(:first-child),.lab-table td:not(:first-child){min-width:220px}
+.tracker-scroll{max-height:440px;overflow:auto}
+.tracker-filter{border:1px solid var(--field-border);background:var(--field);color:var(--ink);padding:1px 6px;font-size:12px;width:150px}
+.tbl td.nowrap{white-space:nowrap}
+.methodology-text p{font-size:13px}
+@media(max-width:760px){.lab-table th:not(:first-child),.lab-table td:not(:first-child){min-width:150px}}
+.tbl td.sources-what{min-width:280px}
+/* Capacity by lab: one card per lab with a bar of identified sites, the rest of the estimate, its range and the target. */
+.lab-cards{display:grid;grid-template-columns:1fr 1fr}
+.lab-card{padding:8px 10px 10px;display:flex;flex-direction:column;gap:7px;min-width:0}
+.lab-card+.lab-card{border-left:1px solid var(--line)}
+.lab-card-head{display:flex;align-items:center;font-size:14px}
+.cap-meter{position:relative;height:12px;background:var(--track);margin-top:4px}
+.cap-meter i{position:absolute;top:0;bottom:0}
+.cap-meter .cap-rest{opacity:.35}
+.cap-meter .cap-range{top:-4px;bottom:-4px;border-left:1px solid var(--ink-2);border-right:1px solid var(--ink-2);border-top:1px solid var(--ink-2)}
+.cap-meter .cap-target{width:2px;top:-5px;bottom:-5px;background:var(--ink)}
+.cap-scale{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.lab-card-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-top:1px solid var(--line);padding-top:7px}
+.lab-card-stats div{display:flex;flex-direction:column;gap:1px;min-width:0}
+.lab-card-stats strong{font-size:15px}
+.lab-card-stats span{font-size:11px;color:var(--muted)}
+.bridge-caption{margin-top:4px;line-height:1.45;color:var(--ink-2)}
+@media(max-width:760px){.lab-cards{grid-template-columns:1fr}.lab-card+.lab-card{border-left:0;border-top:1px solid var(--line)}}
+/* The bridge written out. */
+.writeup{gap:6px;max-width:1100px}
+.writeup h3{margin-top:6px}
+.writeup p,.writeup li{line-height:1.5}
+.writeup ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px}
+.writeup-checks{list-style:none;padding-left:0!important}
+.writeup-checks li.ok strong{color:var(--pos)}
+.writeup-checks li.bad strong{color:var(--neg)}
+/* US compute: ranges on one scale. */
+.range-rows{display:flex;flex-direction:column;gap:8px}
+.range-row{display:grid;grid-template-columns:minmax(180px,1.2fr) minmax(160px,2fr) minmax(130px,auto);gap:12px;align-items:center}
+.range-label{display:flex;flex-direction:column;min-width:0}
+.range-track{position:relative;height:12px;background:var(--track)}
+.range-track i{position:absolute;top:0;bottom:0}
+.range-bar{background:var(--chart-line);opacity:.45}
+.range-mid{width:2px;margin-left:-1px;background:var(--chart-line);top:-3px!important;bottom:-3px!important}
+.range-row.best .range-bar{opacity:.8}
+.range-row.floor .range-bar,.range-row.floor .range-mid{background:var(--chart-alt)}
+.range-row.study .range-bar,.range-row.study .range-mid{background:var(--faint)}
+.range-value{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:760px){.range-row{grid-template-columns:1fr}}
+.projections{display:flex;flex-direction:column;gap:14px}
+.projections h3{margin:0 0 6px}
